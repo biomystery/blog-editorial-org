@@ -90,7 +90,8 @@ flowchart TD
     PLAY[("playbooks/")]
     subgraph Private["External Persistence Layer: &lt;EDITORIAL_LIBRARY&gt;/drafts/&lt;slug&gt;/"]
         C["1 Collect"] --> D["2 Distill"] --> S["3 Structure<br/>reader + promise, outline backed by evidence pack"]
-        S --> G1{{"Human gate 1<br/>Pre-draft 3-item lock"}}
+        S --> G1{{"Human gate 1<br/>Human interrupt: finalize outline.md"}}
+        G1 -.->|"revise outline until owner agrees"| S
         G1 --> DR["4 Draft & Illustrate"] --> RV["5 Independent cross-model review"]
         RV -.->|"revise"| DR
         RV -.->|"rethink structure"| S

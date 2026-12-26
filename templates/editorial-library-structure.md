@@ -18,7 +18,8 @@ Placeholder: `<EDITORIAL_LIBRARY>` is the root of the library. It is always **pr
 ├── drafts/
 │   ├── idea-inbox.md               Candidate topics with angle and evidence links
 │   └── <slug>/
-│       ├── gate.md                 Locked core judgment, reader + promise, outline backed by a verified evidence pack
+│       ├── gate.md                 Locked core judgment, reader + promise, and outline sign-off
+│       ├── outline.md              Section-by-section outline; iterated until the owner finalizes it at Gate 1
 │       ├── evidence-pack.md        Verified sources and first-hand measurements
 │       ├── draft.md                Current working draft
 │       ├── review-<model>.md       Independent review files (one per reviewer model)
@@ -31,6 +32,8 @@ Placeholder: `<EDITORIAL_LIBRARY>` is the root of the library. It is always **pr
         ├── x-post.md               Social copy as posted
         ├── linkedin-post.md
         ├── evidence-pack.md
+        ├── outline.md              Finalized outline signed off at the pre-draft gate
+        ├── gate.md                 Gate record, including the outline sign-off
         ├── attribution-ledger.md   Exact model + version per step (mirrors contributions:)
         ├── revisions.md            Post-publish changes (mirrors revisions:)
         ├── day7-analytics.md       Pageviews, referrers, second-wave decision

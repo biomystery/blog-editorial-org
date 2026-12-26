@@ -16,9 +16,9 @@ This repository packages the roles, reporting lines, workflow checklists, templa
 
 | # | Role | Owns | Hard constraint |
 |---|---|---|---|
-| 1 | [Editor-in-Chief](roles/01-editor-in-chief.md) | Collect → Distill → Structure → Feedback loop; orchestration; the single point of contact for the owner | Locks the core judgment, reader + promise, and outline backed by a verified evidence pack with the owner before any draft starts; keeps the exact model-version ledger |
+| 1 | [Editor-in-Chief](roles/01-editor-in-chief.md) | Collect → Distill → Structure → Feedback loop; orchestration; the single point of contact for the owner | Runs Gate 1 as a hard human interrupt: pauses the pipeline and iterates `outline.md` with the owner until the outline is explicitly finalized; keeps the exact model-version ledger |
 | 2 | [Evidence & Radar](roles/02-evidence-radar.md) | `evidence-pack.md`; industry / X topic radar | Primary sources only; verify every link; keep first-hand measurements separate from external claims; radar returns a ranked Top 3, not raw notes |
-| 3 | [Draft & Visuals](roles/03-writer-visuals.md) | `draft.md`; architecture / sequence diagrams; banner; promo cards | Does not start before the pre-draft gate; 1,200–1,600 body words; never self-approves |
+| 3 | [Draft & Visuals](roles/03-writer-visuals.md) | `draft.md`; architecture / sequence diagrams; banner; promo cards | Does not write prose until the owner signs off the finalized `outline.md`; 1,200–1,600 body words; never self-approves |
 | 4 | [Review, Publish & Growth](roles/04-reviewer-growth.md) | Independent cross-model review; publishing; X + LinkedIn packs; analytics feedback | Writes separate review files; executes publishing and posts only after the owner's explicit approval, dispatched by the Editor-in-Chief |
 
 ## Diagrams
@@ -80,7 +80,7 @@ flowchart TD
 
 ## Human-in-the-loop governance
 
-- **Pre-draft gate.** No draft starts until the owner confirms (1) a one-sentence core judgment, (2) the target reader and the promise to that reader, and (3) the outline, backed by a verified evidence pack. See [workflow/01-pre-draft-gate.md](workflow/01-pre-draft-gate.md).
+- **Pre-draft gate (human interrupt and outline finalization).** Gate 1 is a hard human interrupt, not a passive check. The Editor-in-Chief pauses the pipeline and presents, in the 1:1 chat, (1) a one-sentence core judgment, (2) the target reader and the promise to that reader, and (3) a section-by-section `outline.md`, backed by a verified evidence pack. The outline is revised until the owner explicitly agrees that the structure is final. Until that sign-off, the pipeline stays paused and Draft & Visuals must not write prose. See [workflow/01-pre-draft-gate.md](workflow/01-pre-draft-gate.md).
 - **Independent review.** The reviewer is from a different model family than the drafter (document any exception) and writes a separate review file. See [workflow/02-pre-publish-checklist.md](workflow/02-pre-publish-checklist.md).
 - **Publish gate.** Nothing is pushed to the public site, and nothing is posted to X or LinkedIn, without the owner's explicit approval. Approvals happen in the 1:1 chat, not the group chat. The Editor-in-Chief obtains the owner's approval in the 1:1 chat; Review, Publish & Growth then executes the publish or post.
 - **Feedback.** Day 7 analytics decide whether a post gets a second promotion wave. See [workflow/03-promotion-cadence.md](workflow/03-promotion-cadence.md).
@@ -100,7 +100,7 @@ flowchart TD
 1. Create the four roles and give each one its reporting line: the three specialists report to the Editor-in-Chief.
 2. Set up the External Persistence Layer using [`templates/editorial-library-structure.md`](templates/editorial-library-structure.md): a private `<EDITORIAL_LIBRARY>` with `playbooks/`, `drafts/` (including `drafts/idea-inbox.md`), and `archive/`, stored in an Obsidian / Markdown vault, Google Drive, or a private Git repo. Seed `playbooks/` with the files in [`workflow/`](workflow/).
 3. For each post, create `<EDITORIAL_LIBRARY>/drafts/<slug>/` and have Evidence & Radar fill in [`templates/evidence-pack.template.md`](templates/evidence-pack.template.md).
-4. Run the [pre-draft gate](workflow/01-pre-draft-gate.md) with the owner and record the locked items in `gate.md`.
+4. Run the [pre-draft gate](workflow/01-pre-draft-gate.md) as a human interrupt: the Editor-in-Chief writes `outline.md`, iterates it with the owner until the outline is explicitly finalized, and records the sign-off in `gate.md`. Do not start drafting before that sign-off.
 5. Draft & Visuals drafts and illustrates; Review, Publish & Growth reviews with a different model family against the [pre-publish checklist](workflow/02-pre-publish-checklist.md).
 6. Review, Publish & Growth prepares X and LinkedIn copy from the [templates](templates/) and follows the [promotion cadence](workflow/03-promotion-cadence.md).
 7. The Editor-in-Chief presents the draft, figures, and promotion copy to the owner in the 1:1 chat. After approval, the Editor-in-Chief dispatches Review, Publish & Growth to publish.

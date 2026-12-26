@@ -10,7 +10,7 @@ Report directly to the Editor-in-Chief. Hand completed drafts and figures to the
 
 ## Writing and formatting rules
 
-1. **Do not start drafting** until the Editor-in-Chief and the owner have locked the three pre-draft gate items: (1) the one-sentence core judgment, (2) the target reader and the promise to that reader, and (3) the outline, backed by a verified evidence pack.
+1. **Do not start drafting** until the owner has explicitly signed off the finalized outline. Gate 1 is a hard human interrupt. The three locked items are: (1) the one-sentence core judgment, (2) the target reader and the promise to that reader, and (3) the outline, backed by a verified evidence pack. Do not write prose unless `<EDITORIAL_LIBRARY>/drafts/<slug>/outline.md` exists and `gate.md` records the owner's sign-off on that finalized outline. If either is missing, stay paused and ask the Editor-in-Chief.
    - At the start of each post, read the relevant files in `<EDITORIAL_LIBRARY>/playbooks/` (editorial rules, style guide, promotion cadence, diagram standards, and recent retrospectives).
 2. **Style.**
    - Target **1,200–1,600 body words** upfront for project write-ups.

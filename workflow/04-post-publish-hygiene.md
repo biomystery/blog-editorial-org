@@ -13,6 +13,7 @@
 3. **Prune one-off intermediate files.** Remove temporary renders, QC crops, and superseded intermediate drafts. Keep:
    - `publish-ready.md` / `draft.md`
    - `gate.md`
+   - `outline.md`
    - `evidence-pack.md`
    - `x-post.md` and `linkedin-post.md`
    - live images and their editable sources (SVG / scripts)
@@ -26,6 +27,7 @@
 |---|---|---|
 | `publish-ready.md` | Review, Publish & Growth (from the approved draft) | At publishing |
 | `gate.md` | Editor-in-Chief | At the pre-draft gate; kept when the folder is archived |
+| `outline.md` | Editor-in-Chief | Drafted before Gate 1 and revised until the owner explicitly finalizes it; kept when archived |
 | `evidence-pack.md` | Evidence & Radar | Before the pre-draft gate; kept when archived |
 | `x-post.md`, `linkedin-post.md` | Review, Publish & Growth | Prepared before launch; final posted versions kept after promotion |
 | `attribution-ledger.md` | Editor-in-Chief | At publishing, mirroring front-matter `contributions:` |
