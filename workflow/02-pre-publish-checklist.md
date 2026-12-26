@@ -1,11 +1,11 @@
 # Workflow 02 — Pre-publish Checklist
 
-**Owner:** Reviewer & Growth (independent, cross-model).
-**Rule:** block publishing until every item passes. Record findings in `review-<model>.md`; never edit `draft.md` directly during review.
+**Owner:** Review, Publish & Growth (independent, cross-model).
+**Rule:** block publishing until every item passes. At the start of the review, read the relevant files in `<EDITORIAL_LIBRARY>/playbooks/` (editorial rules, style guide, and recent retrospectives). Record findings in `review-<model>.md`; never edit `draft.md` directly during review.
 
 ## Reviewer independence
 
-- [ ] The reviewer model is different from the drafting model (ideally a different model family).
+- [ ] The reviewer model is from a **different model family** than the drafting model. If only one model family is available, the exception is documented in the review file.
 - [ ] Review findings are in a separate `review-<model>.md` file.
 - [ ] If the draft was condensed by more than about 20%, a fresh independent review checked factual qualifiers and definitions.
 
@@ -46,7 +46,7 @@
 ## 5. Privacy and IP
 
 - [ ] No work or client secrets, internal domains, or confidential details.
-- [ ] No family, student, or third-party personal details, and no personal names that should stay private.
+- [ ] No personal or third-party personal details, and no personal names that should stay private.
 - [ ] No private paths, hostnames, private network domains, vault identifiers, tokens, or keys.
 - [ ] Images contain no private information (check screenshots and diagram labels).
 
@@ -60,3 +60,4 @@
 
 - [ ] The Editor-in-Chief presented the final draft, figures, and promotion copy to the owner in the 1:1 chat (with the `.md` attached for phone review).
 - [ ] The owner explicitly approved publishing.
+- [ ] After approval, Review, Publish & Growth (dispatched by the Editor-in-Chief) executes the publish.

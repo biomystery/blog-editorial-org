@@ -45,7 +45,7 @@ Downgrade any claim the evidence does not fully support.
 ## 7. Privacy and IP checklist
 
 - [ ] No work or client secrets or internal domains
-- [ ] No personal, family, or third-party details
+- [ ] No personal or third-party details
 - [ ] No private paths, hostnames, vault identifiers, or internal IDs
 - [ ] Ownership of described work stated accurately
 

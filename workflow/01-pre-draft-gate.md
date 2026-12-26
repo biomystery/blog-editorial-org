@@ -9,7 +9,7 @@
 |---|---|---|
 | 1 | **One-sentence core judgment** | A single sentence stating the post's main claim. It opens the post and is echoed in the closing section. |
 | 2 | **Target reader + promise** | Who the post is for, and what that reader will be able to understand, decide, or do after reading it. |
-| 3 | **Research-article outline** | Section-by-section structure with an approximate word budget per section, planned tables and figures, and the total body-word target (1,200–1,600 words for project write-ups). |
+| 3 | **Outline, backed by a verified evidence pack** | Section-by-section structure with an approximate word budget per section, planned tables and figures, and the total body-word target (1,200–1,600 words for project write-ups). |
 
 ## Inputs
 
@@ -18,11 +18,11 @@
 
 ## Procedure
 
-1. Evidence & Radar prepares `evidence-pack.md` in `<EDITORIAL_LIBRARY>/drafts/<slug>/`.
+1. At the start of the post, the team reads the relevant files in `<EDITORIAL_LIBRARY>/playbooks/`. Evidence & Radar prepares `evidence-pack.md` in `<EDITORIAL_LIBRARY>/drafts/<slug>/`, drawing candidate topics from the idea inbox at `<EDITORIAL_LIBRARY>/drafts/idea-inbox.md`.
 2. The Editor-in-Chief drafts the three items from the evidence pack.
 3. The Editor-in-Chief presents the three items to the owner **in the 1:1 chat**, together with any open questions (for example an unverified model version or an unclear ownership claim).
 4. The owner confirms or adjusts each item.
-5. Only then does the Editor-in-Chief dispatch Writer & Visuals, passing file paths and the locked items.
+5. Only then does the Editor-in-Chief dispatch Draft & Visuals, passing file paths and the locked items.
 
 ## Gate record template
 
@@ -43,7 +43,7 @@ Locked on: YYYY-MM-DD
 - Reader: <who>
 - Promise: <what the reader gets>
 
-### 3. Outline and word budget
+### 3. Outline, backed by a verified evidence pack (with word budget)
 1. Opening — core judgment (~150 words)
 2. <section> (~N words) — Figure 1: <planned diagram>
 3. <section> (~N words) — Table 1: <planned table>

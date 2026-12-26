@@ -1,6 +1,6 @@
 # Workflow 04 — Post-publish Hygiene
 
-**Owner:** Reviewer & Growth, reporting to the Editor-in-Chief.
+**Owner:** Review, Publish & Growth, reporting to the Editor-in-Chief.
 
 ## After the site deploy
 
@@ -9,15 +9,30 @@
    - [ ] The banner appears once (only from front-matter `image:`).
    - [ ] Figures, tables, captions, and code blocks render correctly on desktop and mobile.
    - [ ] The revision history and contributions sections render if present.
-2. **Archive the private draft folder.** Move `<EDITORIAL_LIBRARY>/drafts/<slug>/` to `<EDITORIAL_LIBRARY>/archive/<slug>/` only after publishing succeeded.
+2. **Archive the private draft folder.** After publishing succeeded, Review, Publish & Growth moves `<EDITORIAL_LIBRARY>/drafts/<slug>/` to `<EDITORIAL_LIBRARY>/archive/<slug>/`.
 3. **Prune one-off intermediate files.** Remove temporary renders, QC crops, and superseded intermediate drafts. Keep:
    - `publish-ready.md` / `draft.md`
+   - `gate.md`
    - `evidence-pack.md`
    - `x-post.md` and `linkedin-post.md`
    - live images and their editable sources (SVG / scripts)
    - review files that document decisions, if the owner wants them retained
 4. **Confirm the public repository is clean.** `<PUBLIC_BLOG_REPO>` contains only the published post and `assets/posts/<slug>/`; no drafts, reviews, or promotion files.
 5. **Log the work.** Record publication, promotion status, and open follow-ups in the owner's work journal.
+
+## Archive file lifecycle
+
+| File in `archive/<slug>/` | Created by | When |
+|---|---|---|
+| `publish-ready.md` | Review, Publish & Growth (from the approved draft) | At publishing |
+| `gate.md` | Editor-in-Chief | At the pre-draft gate; kept when the folder is archived |
+| `evidence-pack.md` | Evidence & Radar | Before the pre-draft gate; kept when archived |
+| `x-post.md`, `linkedin-post.md` | Review, Publish & Growth | Prepared before launch; final posted versions kept after promotion |
+| `attribution-ledger.md` | Editor-in-Chief | At publishing, mirroring front-matter `contributions:` |
+| `revisions.md` | Review, Publish & Growth | Whenever a published post is updated, mirroring `revisions:` |
+| `day7-analytics.md` | Review, Publish & Growth | Day 7 analytics review |
+| `post-mortem.md` | Review, Publish & Growth | After the Day 7 review |
+| `playbooks/retrospectives/YYYY-MM-DD-<topic>.md` | Editor-in-Chief | After the post-mortem, when lessons should change team rules; playbook updates need owner approval |
 
 ## Updating a published post
 

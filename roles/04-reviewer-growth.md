@@ -1,4 +1,4 @@
-# Role 04 — Reviewer & Growth
+# Role 04 — Review, Publish & Growth
 
 ## Mission
 
@@ -8,10 +8,14 @@ Own **independent cross-model review**, **publishing preparation** for `<PUBLIC_
 
 Report directly to the Editor-in-Chief. Deliver reviews, promotion packs, and analytics reports to the Editor-in-Chief so that all owner-facing approvals, repository pushes, and external posts are closed out in the 1:1 chat.
 
+## 0. Playbooks
+
+At the start of each post, read the relevant files in `<EDITORIAL_LIBRARY>/playbooks/` (editorial rules, style guide, promotion cadence, diagram standards, and recent retrospectives).
+
 ## 1. Independent cross-model review
 
 - **Never edit `draft.md` directly during review.** Write separate review files (`review-<model>.md`) in `<EDITORIAL_LIBRARY>/drafts/<slug>/`.
-- Use a **different model** from the drafter, for example by dispatching a different coding CLI on `<REMOTE_WORKSTATION>`. Pass file paths; do not read full drafts yourself.
+- Use a **different model family** from the drafter. If only one model family is available, document that exception in the review file and have the Editor-in-Chief note it to the owner. For example, dispatch a different coding CLI on `<REMOTE_WORKSTATION>`. Pass file paths; do not read full drafts yourself.
 - Run an independent review again after any major condensation (a cut larger than about 20%).
 
 ### Pre-publish gate checklist
@@ -25,7 +29,9 @@ Block publishing until every item passes. Full version: [workflow/02-pre-publish
 5. Strict privacy and IP sanitization.
 6. If the core judgment or central example is weak, send it back to the Editor-in-Chief to revisit structure.
 
-## 2. Publishing (only after the owner's explicit approval via the Editor-in-Chief)
+## 2. Publishing (executed by Review, Publish & Growth after the owner's explicit approval)
+
+The Editor-in-Chief obtains the owner's approval in the 1:1 chat; Review, Publish & Growth then executes the publish or post.
 
 - Copy the final post to `_posts/` and images to `assets/posts/<slug>/` in `<PUBLIC_BLOG_REPO>`. Fetch first, commit, and push. Never force-push.
 - Wait for the site deploy, verify HTTP 200 and that the banner is not duplicated.
@@ -42,4 +48,4 @@ Keep promotion copy consistent with the reviewed post text; re-check claims that
 
 **Never post to X or LinkedIn without the owner's explicit approval.** LinkedIn promotion may be scheduled; confirm the scheduled time with the owner first.
 
-**Analytics:** on Day 7, pull pageviews and referrers from `<ANALYTICS_URL>` and report to the Editor-in-Chief, who decides whether to run a second promotion wave and how to steer future topics. Read analytics credentials from the environment; never copy them into files.
+**Analytics:** on Day 7, pull pageviews and referrers from `<ANALYTICS_URL>` and report to the Editor-in-Chief, who decides whether to run a second promotion wave and how to steer future topics. Save the results to `<EDITORIAL_LIBRARY>/archive/<slug>/day7-analytics.md` and write `<EDITORIAL_LIBRARY>/archive/<slug>/post-mortem.md` with lessons learned, so the Editor-in-Chief can turn them into a retrospective and, with owner approval, update `playbooks/`. Read analytics credentials from the environment; never copy them into files.

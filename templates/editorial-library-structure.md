@@ -18,7 +18,7 @@ Placeholder: `<EDITORIAL_LIBRARY>` is the root of the library. It is always **pr
 ├── drafts/
 │   ├── idea-inbox.md               Candidate topics with angle and evidence links
 │   └── <slug>/
-│       ├── gate.md                 Locked core judgment, reader + promise, outline
+│       ├── gate.md                 Locked core judgment, reader + promise, outline backed by a verified evidence pack
 │       ├── evidence-pack.md        Verified sources and first-hand measurements
 │       ├── draft.md                Current working draft
 │       ├── review-<model>.md       Independent review files (one per reviewer model)
@@ -43,8 +43,8 @@ Placeholder: `<EDITORIAL_LIBRARY>` is the root of the library. It is always **pr
 | Bucket | Purpose | Written by | Read by |
 |---|---|---|---|
 | `playbooks/` | Current rules, style, cadence, and retrospectives that turn failures into rules | Editor-in-Chief, after the owner approves a rule change | All roles, at the start of each post |
-| `drafts/` | Idea inbox and everything in progress for each post | Evidence & Radar, Writer & Visuals, Reviewer & Growth | The next role in the pipeline; the owner during review |
-| `archive/` | Final record of each published post, its promotion, attribution, analytics, and lessons | Reviewer & Growth, after publishing | Future posts; retrospectives |
+| `drafts/` | Idea inbox (`drafts/idea-inbox.md`) and everything in progress for each post | Evidence & Radar, Draft & Visuals, Review, Publish & Growth | The next role in the pipeline; the owner during review |
+| `archive/` | Final record of each published post, its promotion, attribution, analytics, and lessons | Review, Publish & Growth, after publishing | Future posts; retrospectives |
 
 ## Conventions
 

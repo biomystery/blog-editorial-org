@@ -14,10 +14,10 @@ This repository packages the roles, reporting lines, workflow checklists, templa
 
 | # | Role | Owns | Hard constraint |
 |---|---|---|---|
-| 1 | [Editor-in-Chief](roles/01-editor-in-chief.md) | Collect → Distill → Structure → Feedback loop; orchestration; the single point of contact for the owner | Locks the core judgment, reader + promise, and outline with the owner before any draft starts; keeps the exact model-version ledger |
+| 1 | [Editor-in-Chief](roles/01-editor-in-chief.md) | Collect → Distill → Structure → Feedback loop; orchestration; the single point of contact for the owner | Locks the core judgment, reader + promise, and outline backed by a verified evidence pack with the owner before any draft starts; keeps the exact model-version ledger |
 | 2 | [Evidence & Radar](roles/02-evidence-radar.md) | `evidence-pack.md`; industry / X topic radar | Primary sources only; verify every link; keep first-hand measurements separate from external claims; radar returns a ranked Top 3, not raw notes |
-| 3 | [Writer & Visuals](roles/03-writer-visuals.md) | `draft.md`; architecture / sequence diagrams; banner; promo cards | Does not start before the pre-draft gate; 1,200–1,600 body words; never self-approves |
-| 4 | [Reviewer & Growth](roles/04-reviewer-growth.md) | Independent cross-model review; publishing prep; X + LinkedIn packs; analytics feedback | Writes separate review files; publishes and posts only after the owner's explicit approval |
+| 3 | [Draft & Visuals](roles/03-writer-visuals.md) | `draft.md`; architecture / sequence diagrams; banner; promo cards | Does not start before the pre-draft gate; 1,200–1,600 body words; never self-approves |
+| 4 | [Review, Publish & Growth](roles/04-reviewer-growth.md) | Independent cross-model review; publishing; X + LinkedIn packs; analytics feedback | Writes separate review files; executes publishing and posts only after the owner's explicit approval, dispatched by the Editor-in-Chief |
 
 ## Diagrams
 
@@ -25,7 +25,7 @@ This repository packages the roles, reporting lines, workflow checklists, templa
 
 ![4-bot editorial organization: reporting and approval topology](docs/org-architecture.png)
 
-*Reporting and approval topology: the human owner works with one Editor-in-Chief; the three specialists coordinate in the group chat and report up; all roles read rules from and write files to the External Persistence Layer (Shared Editorial Library); external targets are reached only after human approval. Editable source: [docs/org-architecture.svg](docs/org-architecture.svg).*
+*Reporting and approval topology: the human owner works with one Editor-in-Chief; the three specialists coordinate in the group chat and report up; all roles read rules from and write files to the External Persistence Layer (Shared Editorial Library); external targets are reached only after human approval; Review, Publish & Growth executes the publish or post. Editable source: [docs/org-architecture.svg](docs/org-architecture.svg).*
 
 ### Standard editorial workflow
 
@@ -43,18 +43,20 @@ flowchart TD
     Owner(["Human owner"])
     EIC["Editor-in-Chief<br/>single point of contact"]
     ER["Evidence & Radar"]
-    WV["Writer & Visuals"]
-    RG["Reviewer & Growth"]
+    WV["Draft & Visuals"]
+    RG["Review, Publish & Growth"]
     Group{{"Group chat<br/>parallel coordination"}}
     DM{{"1:1 chat with owner<br/>approvals and external actions"}}
     subgraph Library["External Persistence Layer — Shared Editorial Library (Obsidian Vault / Google Drive / Private Git)"]
         PB["playbooks/<br/>rules, style, cadence, retrospectives"]
-        DR["drafts/&lt;slug&gt;/<br/>idea inbox, evidence, drafts, reviews"]
+        IB["drafts/idea-inbox.md<br/>candidate topics"]
+        DR["drafts/&lt;slug&gt;/<br/>gate, evidence, drafts, reviews"]
+        IB -->|"topics"| DR
         AR["archive/&lt;slug&gt;/<br/>published copy, social copy,<br/>attribution, Day 7 analytics, lessons"]
         PB -->|"feeds"| DR -->|"after publish"| AR
         AR -.->|"lessons & Day 7 findings"| PB
     end
-    Public[("<PUBLIC_BLOG_REPO><br/>published posts and assets only")]
+    Public[("&lt;PUBLIC_BLOG_REPO&gt;<br/>published posts and assets only")]
     Ext["X / LinkedIn / live site"]
 
     Owner <-->|"decisions, approvals"| DM
@@ -70,27 +72,38 @@ flowchart TD
     WV <-->|"read rules / write files"| DR
     RG <-->|"read rules / write files"| DR
     EIC -->|"approved rule changes"| PB
-    RG -.->|"only after owner approval"| Public
-    RG -.->|"only after owner approval"| Ext
+    RG -.->|"executes after owner approval"| Public
+    RG -.->|"executes after owner approval"| Ext
 ```
 
 ## Human-in-the-loop governance
 
-- **Pre-draft gate.** No draft starts until the owner confirms (1) a one-sentence core judgment, (2) the target reader and the promise to that reader, and (3) the outline. See [workflow/01-pre-draft-gate.md](workflow/01-pre-draft-gate.md).
-- **Independent review.** The reviewer is a different model from the drafter and writes a separate review file. See [workflow/02-pre-publish-checklist.md](workflow/02-pre-publish-checklist.md).
-- **Publish gate.** Nothing is pushed to the public site, and nothing is posted to X or LinkedIn, without the owner's explicit approval. Approvals happen in the 1:1 chat, not the group chat.
+- **Pre-draft gate.** No draft starts until the owner confirms (1) a one-sentence core judgment, (2) the target reader and the promise to that reader, and (3) the outline, backed by a verified evidence pack. See [workflow/01-pre-draft-gate.md](workflow/01-pre-draft-gate.md).
+- **Independent review.** The reviewer is from a different model family than the drafter (document any exception) and writes a separate review file. See [workflow/02-pre-publish-checklist.md](workflow/02-pre-publish-checklist.md).
+- **Publish gate.** Nothing is pushed to the public site, and nothing is posted to X or LinkedIn, without the owner's explicit approval. Approvals happen in the 1:1 chat, not the group chat. The Editor-in-Chief obtains the owner's approval in the 1:1 chat; Review, Publish & Growth then executes the publish or post.
 - **Feedback.** Day 7 analytics decide whether a post gets a second promotion wave. See [workflow/03-promotion-cadence.md](workflow/03-promotion-cadence.md).
 
 ## Quick start
 
-1. Create four agents (or four system prompts) from the files in [`roles/`](roles/). Give each one its reporting line: the three specialists report to the Editor-in-Chief.
-2. Set up the External Persistence Layer using [`templates/editorial-library-structure.md`](templates/editorial-library-structure.md): a private `<EDITORIAL_LIBRARY>` with `playbooks/`, `drafts/`, and `archive/`, stored in an Obsidian / Markdown vault, Google Drive, or a private Git repo. Keep it separate from the public site repository, `<PUBLIC_BLOG_REPO>`.
-3. For each post, create `<slug>/` and have Evidence & Radar fill in [`templates/evidence-pack.template.md`](templates/evidence-pack.template.md).
-4. Run the [pre-draft gate](workflow/01-pre-draft-gate.md) with the owner.
-5. Writer & Visuals drafts and illustrates; Reviewer & Growth reviews with a different model against the [pre-publish checklist](workflow/02-pre-publish-checklist.md).
-6. The Editor-in-Chief presents the draft, figures, and promotion copy to the owner in the 1:1 chat. Publish only after approval.
-7. Prepare X and LinkedIn copy from the [templates](templates/) and follow the [promotion cadence](workflow/03-promotion-cadence.md).
+### Prerequisites
+
+- Four agents (or four system prompts), created from the files in [`roles/`](roles/).
+- A group chat for parallel coordination, and a 1:1 chat between the owner and the Editor-in-Chief for approvals.
+- A private editorial library that all four roles can read and write (see step 2).
+- Access to at least two model families, so review can use a different family from drafting.
+- A public static-site repository, `<PUBLIC_BLOG_REPO>`, kept separate from the library.
+
+### Steps
+
+1. Create the four roles and give each one its reporting line: the three specialists report to the Editor-in-Chief.
+2. Set up the External Persistence Layer using [`templates/editorial-library-structure.md`](templates/editorial-library-structure.md): a private `<EDITORIAL_LIBRARY>` with `playbooks/`, `drafts/` (including `drafts/idea-inbox.md`), and `archive/`, stored in an Obsidian / Markdown vault, Google Drive, or a private Git repo. Seed `playbooks/` with the files in [`workflow/`](workflow/).
+3. For each post, create `<EDITORIAL_LIBRARY>/drafts/<slug>/` and have Evidence & Radar fill in [`templates/evidence-pack.template.md`](templates/evidence-pack.template.md).
+4. Run the [pre-draft gate](workflow/01-pre-draft-gate.md) with the owner and record the locked items in `gate.md`.
+5. Draft & Visuals drafts and illustrates; Review, Publish & Growth reviews with a different model family against the [pre-publish checklist](workflow/02-pre-publish-checklist.md).
+6. Review, Publish & Growth prepares X and LinkedIn copy from the [templates](templates/) and follows the [promotion cadence](workflow/03-promotion-cadence.md).
+7. The Editor-in-Chief presents the draft, figures, and promotion copy to the owner in the 1:1 chat. After approval, the Editor-in-Chief dispatches Review, Publish & Growth to publish.
 8. After publishing, run [post-publish hygiene](workflow/04-post-publish-hygiene.md).
+9. On Day 7, Review, Publish & Growth runs the analytics review and writes `day7-analytics.md` and `post-mortem.md` in `archive/<slug>/`; the Editor-in-Chief turns lessons into retrospectives and updates `playbooks/` with owner approval.
 
 ## External Persistence Layer (Shared Editorial Library)
 
@@ -99,7 +112,7 @@ Bot chats are temporary, and models change. The editorial library keeps the team
 | Bucket | Holds |
 |---|---|
 | `playbooks/` | Editorial rules, style guide, promotion cadence, diagram standards, and retrospectives that turn failures into rules |
-| `drafts/<slug>/` | Idea inbox, gate record, `evidence-pack.md`, `draft.md`, independent `review-<model>.md` files, promotion drafts, working assets |
+| `drafts/idea-inbox.md` and `drafts/<slug>/` | Idea inbox, gate record, `evidence-pack.md`, `draft.md`, independent `review-<model>.md` files, promotion drafts, working assets |
 | `archive/<slug>/` | Final published copy, social copy, attribution ledger, revision notes, Day 7 analytics, and post-mortem lessons |
 
 Day 7 findings and post-mortems flow back into `playbooks/`, so each post leaves the team with better rules. Layout and conventions: [`templates/editorial-library-structure.md`](templates/editorial-library-structure.md).
@@ -117,6 +130,19 @@ flowchart LR
 ```
 
 Details: [workflow/03-promotion-cadence.md](workflow/03-promotion-cadence.md).
+
+## Placeholder glossary
+
+| Placeholder | Meaning |
+|---|---|
+| `<EDITORIAL_LIBRARY>` | Root of the private External Persistence Layer (Obsidian / Markdown vault, Google Drive, or private Git repo) |
+| `<PUBLIC_BLOG_REPO>` | Public static-site repository that holds only published posts and assets |
+| `<REMOTE_WORKSTATION>` | Machine where remote coding CLIs run |
+| `<ANALYTICS_URL>` | Analytics dashboard or API for the blog |
+| `<X_HANDLE>` | The owner's X account handle |
+| `<slug>` | Short folder name for one post, reused in `drafts/`, `archive/`, and `assets/posts/` |
+| `<title-slug>` | URL slug derived from the post title, used in `permalink` |
+| `<model>` | Reviewer model name, used in `review-<model>.md` |
 
 ## Repository layout
 

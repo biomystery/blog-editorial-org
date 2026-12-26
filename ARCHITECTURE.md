@@ -14,7 +14,7 @@ This document explains the design decisions behind the 4-bot editorial organizat
 
 ## 1. Single point of contact
 
-The human owner talks to one bot: the **Editor-in-Chief**. The three specialists — Evidence & Radar, Writer & Visuals, and Reviewer & Growth — report to the Editor-in-Chief.
+The human owner talks to one bot: the **Editor-in-Chief**. The three specialists — Evidence & Radar, Draft & Visuals, and Review, Publish & Growth — report to the Editor-in-Chief.
 
 - Specialists deliver research, drafts, figures, reviews, promotion packs, and analytics reports **to the Editor-in-Chief**.
 - The Editor-in-Chief reconciles disagreements and returns **one unified recommendation** to the owner.
@@ -29,8 +29,8 @@ flowchart TD
     Owner(["Human owner"])
     EIC["Editor-in-Chief"]
     ER["Evidence & Radar"]
-    WV["Writer & Visuals"]
-    RG["Reviewer & Growth"]
+    WV["Draft & Visuals"]
+    RG["Review, Publish & Growth"]
     Owner <-->|"1:1 chat: briefs, decisions, approvals"| EIC
     subgraph Library["External Persistence Layer — Shared Editorial Library (Obsidian Vault / Google Drive / Private Git)"]
         PB["playbooks/"]
@@ -43,11 +43,13 @@ flowchart TD
     EIC -->|"dispatch"| WV
     EIC -->|"dispatch"| RG
     ER -->|"report"| EIC
-    WV -->|"draft + figures"| RG
+    WV -->|"report"| EIC
+    WV -->|"handoff for review"| RG
     RG -->|"review + promotion pack"| EIC
     ER <-.->|"files"| DR
     WV <-.->|"files"| DR
     RG <-.->|"files"| DR
+    EIC <-.->|"reads rules / approves playbook updates"| PB
 ```
 
 ## 2. Group chat vs. 1:1 chat
@@ -66,7 +68,8 @@ The **External Persistence Layer** is a first-class architectural layer: a priva
 | Location | Holds | Never holds |
 |---|---|---|
 | `<EDITORIAL_LIBRARY>/playbooks/` | Editorial rules, style guide, promotion cadence, diagram standards, retrospectives | Secrets or credentials |
-| `<EDITORIAL_LIBRARY>/drafts/<slug>/` | Idea inbox entries, gate record, `evidence-pack.md`, `draft.md`, review files, figure sources, working images, `x-post.md`, `linkedin-post.md` | — |
+| `<EDITORIAL_LIBRARY>/drafts/idea-inbox.md` | Candidate topics with angle and evidence links | — |
+| `<EDITORIAL_LIBRARY>/drafts/<slug>/` | Gate record, `evidence-pack.md`, `draft.md`, review files, figure sources, working images, `x-post.md`, `linkedin-post.md` | — |
 | `<EDITORIAL_LIBRARY>/archive/<slug>/` | The draft folder, moved here only after the post is live, plus attribution ledger, Day 7 analytics, and post-mortem lessons | Unpublished work |
 | `<PUBLIC_BLOG_REPO>` (e.g. a GitHub Pages repo) | Published `_posts/` and `assets/posts/<slug>/` only | Drafts, outlines, evidence packs, reviews, promotion drafts, working assets |
 
@@ -80,13 +83,13 @@ Practical notes:
 - Layout and conventions: [templates/editorial-library-structure.md](templates/editorial-library-structure.md).
 - If the library syncs through a cloud file service, writes made over SSH can lag before they reach the owner's other devices. When sending a draft for review on a phone, attach the `.md` file in chat as well as saving it in the vault.
 
-## 3.1 End-to-end workflow (Mermaid)
+### 3.1 End-to-end workflow (Mermaid)
 
 ```mermaid
 flowchart TD
     PLAY[("playbooks/")]
     subgraph Private["External Persistence Layer: &lt;EDITORIAL_LIBRARY&gt;/drafts/&lt;slug&gt;/"]
-        C["1 Collect"] --> D["2 Distill"] --> S["3 Structure<br/>evidence pack, reader + promise, outline"]
+        C["1 Collect"] --> D["2 Distill"] --> S["3 Structure<br/>reader + promise, outline backed by evidence pack"]
         S --> G1{{"Human gate 1<br/>Pre-draft 3-item lock"}}
         G1 --> DR["4 Draft & Illustrate"] --> RV["5 Independent cross-model review"]
         RV -.->|"revise"| DR
@@ -94,7 +97,7 @@ flowchart TD
     end
     RV --> G2{{"Human gate 2<br/>Pre-publish approval (1:1)"}}
     subgraph Public["Public site repo and external channels"]
-        PB["6 Publish to blog"] --> G3{{"Human gate 3<br/>Promotion approval (per post)"}}
+        PB["6 Publish to blog<br/>executed by Review, Publish & Growth"] --> G3{{"Human gate 3<br/>Promotion approval (per post)"}}
         G3 --> PR["X (Day 0) + LinkedIn (Day 1–2)"] --> FB["7 Feedback (Day 7 analytics)"]
     end
     G2 --> PB
@@ -108,10 +111,10 @@ flowchart TD
 
 ## 4. Writer / reviewer separation
 
-- The **Writer & Visuals** role drafts. The **Reviewer & Growth** role reviews, using a **different model** (ideally a different model family) from the drafter.
+- The **Draft & Visuals** role drafts. The **Review, Publish & Growth** role reviews, using a model from a **different model family** than the drafter. If only one model family is available, document the exception in the review file.
 - The reviewer **never edits `draft.md` directly** during review. Findings go into a separate file, `review-<model>.md`, in the private draft folder.
 - No role approves its own work. The drafter does not sign off the draft; the reviewer does not publish without the owner's approval.
-- **Re-review after major condensation.** Any cut larger than about 20% gets a second independent review focused on factual qualifiers. Condensing tends to drop hedges ("independent of any agent vendor" becoming "vendor-independent") or edge cases in definitions.
+- **Re-review after major condensation.** Any cut larger than about 20% gets a second independent review focused on factual qualifiers. Condensing tends to drop hedges (for example, "tested on the two setups we used" becoming "works on any setup") or edge cases in definitions.
 - If the core judgment or central example is weak, the reviewer sends the post back to the Editor-in-Chief to revisit structure, not just wording.
 
 ## 5. Attribution ledger and revision history
@@ -143,7 +146,7 @@ When the Editor-in-Chief or a specialist hands reading, writing, or review work 
 Published content and this repository describe **patterns, decisions, and lessons only**. They must not contain:
 
 - employer or client secrets, internal domains, or confidential project details;
-- family, student, or third-party personal details, or personal names;
+- personal or third-party personal details, or personal names;
 - private paths, hostnames, private network domains, vault identifiers, SSH key paths, tokens, or API keys;
 - internal agent or chat identifiers.
 
