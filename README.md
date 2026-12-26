@@ -2,6 +2,8 @@
 
 # Blog Editorial Org
 
+This repository is a **platform-agnostic reference blueprint and Markdown template pack**. It has no code dependencies and does not require SSH or a local CLI setup. You can run the same roles, gates, and cross-model review in any multi-agent tool, or even across separate model chat windows.
+
 A small multi-agent **blog editorial organization**: four bots, one human owner, and a set of explicit gates that decide what gets drafted, reviewed, published, and promoted.
 
 This repository packages the roles, reporting lines, workflow checklists, templates, and diagram skill used to run a personal technical blog (a static site such as GitHub Pages) plus X and LinkedIn distribution. Everything here is a sanitized template: private paths, hostnames, account names, and identifiers are replaced with placeholders such as `<EDITORIAL_LIBRARY>`, `<PUBLIC_BLOG_REPO>`, `<REMOTE_WORKSTATION>`, `<ANALYTICS_URL>`, and `<X_HANDLE>`.
