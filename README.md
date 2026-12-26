@@ -1,3 +1,5 @@
+![Promo card: Building a 4-Bot Editorial Team for Technical Writing](docs/promo-card.png)
+
 # Blog Editorial Org
 
 A small multi-agent **blog editorial organization**: four bots, one human owner, and a set of explicit gates that decide what gets drafted, reviewed, published, and promoted.
@@ -169,6 +171,7 @@ Details: [workflow/03-promotion-cadence.md](workflow/03-promotion-cadence.md).
 ├── skills/
 │   └── blog-vector-diagrams/SKILL.md  Site-matched 2x SVG diagram skill
 ├── docs/
+│   ├── promo-card.png/.svg           16:9 promo card used as the README banner
 │   ├── org-architecture.png/.svg     Reporting, approval, and persistence topology (2x)
 │   └── editorial-workflow.png/.svg   Collect-to-feedback pipeline and library loop (2x)
 ├── LICENSE                           MIT
