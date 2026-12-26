@@ -166,7 +166,23 @@ Two durable layers compound across posts:
 | `drafts/<slug>/` | Gate record, `outline.md`, `evidence-pack.md`, `draft.md`, review files, working assets |
 | `archive/<slug>/` | Final published copy, attribution ledger, revision notes, and post-mortem lessons |
 
-Organization versions (`v1.0`, `v1.1`, `v2.0`) mark approved evolution of gates, roles, playbooks, or skills. Typo fixes are not versioned. See [CHANGELOG.md](CHANGELOG.md).
+Organization versions mark approved evolution of gates, roles, playbooks, or skills. New releases use three-part `vX.Y.Z` tags plus [CHANGELOG.md](CHANGELOG.md). See [Compounding Artifacts & Versioned Maintenance](docs/maintenance.md).
+
+## Compounding Artifacts & Versioned Maintenance
+
+Keeping state outside chat prevents silent drift only when every artifact has **one writable Single Source of Truth (SSOT)** and every downstream copy is strictly one-way.
+
+![Compounding artifacts and versioned maintenance: source-of-truth stores, Gate 3 exact-diff approval, and one-way targets](docs/artifacts-maintenance.png)
+
+*Edit only in the source of truth, evolve through Gate 3 exact-diff approval, and project strictly one-way to runtime and public targets.*
+
+- **Dual-repo separation.** Compounding assets (Layer 1 and Layer 2) live in a dedicated **Private Org Git Repo**. The **Private Vault** holds only unversioned per-post files (Layer 3) plus a pointer link to the Org Repo. The blueprint repository is a separate, allowlist-sanitized export and receives **zero private Git history**.
+- **Three-layer SSOT.** Layer 1 is the skeleton (`roles/` and `workflow/`). Layer 2 is the compounding toolbox (`playbooks/` and `skills/`). Layer 3 is per-post data (`drafts/<slug>/` → `archive/<slug>/`). Each layer has one writable home.
+- **`vX.Y.Z` tags + `CHANGELOG.md`.** Major for Layer 1 skeleton changes, Minor for Layer 2 playbook and skill changes, and Patch for fixes and typos. Each post pins its org `vX.Y.Z` tag at Collect.
+- **Gate 3 exact-diff approval.** After publication, the Editor-in-Chief brings one consolidated proposal. "No change" is valid. The owner approves the **exact Git diff** before the change is committed and tagged `vX.Y.Z`.
+- **One-way runtime deploy and rollback.** Approved tags deploy one way to runtime profiles and the skills store, then are read back and verified. Rollback is `git revert → new tag → redeploy`, without rewriting history.
+
+Full rules, the storage table, and the deploy checks: [docs/maintenance.md](docs/maintenance.md).
 
 ## Optional distribution notes
 
@@ -215,7 +231,9 @@ Distribution is optional and is **not** Gate 3. If the owner wants X or LinkedIn
 │   ├── promo-card.png/.svg
 │   ├── org-architecture.png/.svg
 │   ├── editorial-pipeline.png/.svg
-│   └── editorial-workflow.png/.svg   Same pipeline diagram, previous filename
+│   ├── editorial-workflow.png/.svg   Same pipeline diagram, previous filename
+│   ├── maintenance.md                Compounding artifacts and versioned maintenance
+│   └── artifacts-maintenance.png     Source-of-truth, Gate 3, and one-way deploy diagram
 └── LICENSE
 ```
 
