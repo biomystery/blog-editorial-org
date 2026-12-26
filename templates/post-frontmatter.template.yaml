@@ -1,0 +1,33 @@
+# Front matter for a published static-site post.
+# Replace placeholders. Never guess a model version; ask the owner.
+---
+layout: post
+title: "<Post title>"
+date: YYYY-MM-DD HH:MM:SS -0000
+permalink: /<title-slug>/
+tags: [<existing-site-tag>, <existing-site-tag>]
+image: /assets/posts/<slug>/banner.png   # text-free 3.6:1 banner; do not repeat it in the body
+excerpt: "<One- or two-sentence summary.>"
+
+contributions:
+  - role: "Idea and data"
+    by: "<Human owner>"
+  - role: "Draft"
+    by: "<Model name exact version>"
+  - role: "Review"
+    by: "<Different model name exact version>"
+  - role: "Figures"
+    by: "<Model or tool name exact version>"
+  - role: "Banner"
+    by: "<Model or tool name exact version>"
+
+# Optional. Append an entry whenever a published post is updated.
+# Rendered as a collapsible revision history if the post layout supports it.
+revisions:
+  - version: "1.0"
+    date: YYYY-MM-DD
+    summary: "Initial publication."
+  - version: "1.1"
+    date: YYYY-MM-DD
+    summary: "<What changed, e.g. upgraded Figure 1 to a site-matched vector diagram.>"
+---
