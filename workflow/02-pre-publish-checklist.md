@@ -1,10 +1,22 @@
-# Workflow 02 — Pre-publish Checklist
+# Workflow 02 — Pre-publish Checklist (Gate 2)
 
-**Owner:** Review, Publish & Growth (independent, cross-model).
-**Rule:** block publishing until every item passes. At the start of the review, read the relevant files in `<EDITORIAL_LIBRARY>/playbooks/` (editorial rules, style guide, and recent retrospectives). Record findings in `review-<model>.md`; never edit `draft.md` directly during review.
+**Owner:** Review, Publish & Growth packages the review. A **stateless External Reviewer** audits factual claims and qualifiers. The human owner approves publishing.
+**Rule:** block publishing until every item passes. Gate 2 order is mandatory. See [gates-and-approvals.md](gates-and-approvals.md).
+
+This blueprint is platform-agnostic and requires no SSH and no local coding CLI. Paste the locally redacted draft, the evidence pack, and this checklist into a fresh, memory-off chat window of a different model family.
+
+## Required order
+
+1. **Local privacy scan and redaction first.** Scan `draft.md`, figures, and `evidence-pack.md` before any external model sees them. Redact private paths, hostnames, personal details, secrets, and confidential material.
+2. **Bot #4 packages** the redacted draft, the evidence pack, and this checklist, and runs live URL validation and YAML validation.
+3. **Dispatch to a stateless External Reviewer:** fresh session, memory off, no project instructions, no connectors, different model family. It receives only those three packaged items and audits factual claims and qualifiers.
+4. **Fixes.** Record findings in `review-<model>.md`. Do not edit `draft.md` directly during review.
+5. **1:1 human publish approval.**
 
 ## Reviewer independence
 
+- [ ] Local privacy scan and redaction happened **before** the external review.
+- [ ] The External Reviewer ran in a fresh session, with memory off, and with no project instructions or connectors.
 - [ ] The reviewer model is from a **different model family** than the drafting model. If only one model family is available, the exception is documented in the review file.
 - [ ] Review findings are in a separate `review-<model>.md` file.
 - [ ] If the draft was condensed by more than about 20%, a fresh independent review checked factual qualifiers and definitions.
@@ -15,10 +27,11 @@
 - [ ] Repository tests pass where applicable.
 - [ ] If a public project README is referenced, its claims match the post with no drift.
 - [ ] Numbers in the text match the evidence pack.
+- [ ] Qualifiers were not strengthened beyond the evidence (for example, a limited test becoming a universal claim).
 
 ## 2. Links and facts
 
-- [ ] Every external URL was opened and returns a live page.
+- [ ] Every external URL was opened and returns a live page. Bot #4 does this before dispatch.
 - [ ] No fabricated statistics, quotes, or sources.
 - [ ] First-hand experience is clearly separated from external reports.
 
@@ -34,7 +47,7 @@
 - [ ] Copyable prompts and commands are in fenced code blocks.
 - [ ] `permalink` matches the title slug.
 - [ ] Tags come from the site's existing tags; no extra categories were added.
-- [ ] Front-matter YAML parses cleanly.
+- [ ] Front-matter YAML parses cleanly. Bot #4 checks this before dispatch.
 - [ ] Body length is within the agreed budget (typically 1,200–1,600 words for project write-ups).
 
 ## 4. Disclosure and attribution
@@ -43,12 +56,13 @@
 - [ ] `contributions:` lists the exact model name and verified version for every contributor, with Figures and Banner attributed separately.
 - [ ] No model version was guessed.
 
-## 5. Privacy and IP
+## 5. Privacy and IP (local, before external review)
 
 - [ ] No work or client secrets, internal domains, or confidential details.
 - [ ] No personal or third-party personal details, and no personal names that should stay private.
 - [ ] No private paths, hostnames, private network domains, vault identifiers, tokens, or keys.
 - [ ] Images contain no private information (check screenshots and diagram labels).
+- [ ] The copy sent to the External Reviewer is the redacted copy.
 
 ## 6. Structure
 
@@ -58,6 +72,6 @@
 
 ## 7. Owner approval
 
-- [ ] The Editor-in-Chief presented the final draft, figures, and promotion copy to the owner in the 1:1 chat (with the `.md` attached for phone review).
+- [ ] The Editor-in-Chief presented the final draft and figures to the owner in the 1:1 chat (with the `.md` attached for phone review).
 - [ ] The owner explicitly approved publishing.
 - [ ] After approval, Review, Publish & Growth (dispatched by the Editor-in-Chief) executes the publish.

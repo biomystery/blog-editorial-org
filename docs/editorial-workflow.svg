@@ -1,2 +1,160 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980"><defs><style>text{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;fill:#212529}.emoji{font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'}
-.mono{font-family:'JetBrains Mono', ui-monospace, Consolas, monospace}</style><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#003366"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#005CAB"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#b8860b"/></marker><marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#1F5C50"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#7c858e"/></marker></defs><rect width="1200" height="980" fill="#f8f9fa"/><text x="40" y="46" style="font-size:21px;font-weight:700;fill:#003366" >Collect-to-Feedback Editorial Pipeline &amp; Trust Boundaries</text><text x="40" y="72" style="font-size:14.5px;fill:#52585e" >File-backed handoffs inside the External Persistence Layer (drafts/), separated from the public static-site repository by three human gates.</text><rect x="40" y="98" width="1120" height="362" rx="12" fill="#ffffff" stroke="#1F5C50" stroke-width="1.8" stroke-dasharray="8 4"/><text x="82" y="124" style="font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#1F5C50" >EXTERNAL PERSISTENCE LAYER · drafts/&lt;slug&gt;/ — WORKING ARTIFACTS ONLY (NEVER COMMITTED TO PUBLIC REPO)</text><rect x="64" y="146" width="200" height="102" rx="10" fill="#f8f9fa" stroke="#003366" stroke-width="1.5" /><circle cx="86" cy="170" r="12" fill="#003366"/><text x="86" y="174.5" style="font-size:12.5px;font-weight:700;fill:#ffffff" text-anchor="middle">1</text><text x="106" y="175" style="font-size:15.5px;font-weight:700;fill:#003366" >Collect</text><text x="80" y="204" style="font-size:12.5px;fill:#52585e" >Logs, git commits,</text><text x="80" y="224" style="font-size:12.5px;fill:#52585e" >benchmarks &amp; notes</text><path d="M264,197 L298,197" fill="none" stroke="#003366" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/><rect x="304" y="146" width="200" height="102" rx="10" fill="#f8f9fa" stroke="#003366" stroke-width="1.5" /><circle cx="326" cy="170" r="12" fill="#003366"/><text x="326" y="174.5" style="font-size:12.5px;font-weight:700;fill:#ffffff" text-anchor="middle">2</text><text x="346" y="175" style="font-size:15.5px;font-weight:700;fill:#003366" >Distill</text><text x="320" y="204" style="font-size:12.5px;fill:#52585e" >Core judgment,</text><text x="320" y="224" style="font-size:12.5px;fill:#52585e" >first-hand vs external</text><path d="M504,197 L538,197" fill="none" stroke="#003366" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/><rect x="544" y="146" width="230" height="102" rx="10" fill="#f8f9fa" stroke="#003366" stroke-width="1.5" /><circle cx="566" cy="170" r="12" fill="#003366"/><text x="566" y="174.5" style="font-size:12.5px;font-weight:700;fill:#ffffff" text-anchor="middle">3</text><text x="586" y="175" style="font-size:15.5px;font-weight:700;fill:#003366" >Structure</text><text x="560" y="204" style="font-size:12.5px;fill:#52585e" >evidence-pack.md,</text><text x="560" y="224" style="font-size:12.5px;fill:#52585e" >reader promise &amp; outline</text><path d="M774,197 L818,197" fill="none" stroke="#b8860b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aha)"/><rect x="824" y="146" width="312" height="102" rx="10" fill="#fdf8e8" stroke="#b8860b" stroke-width="2" /><rect x="840" y="156" width="156" height="22" rx="11" fill="#b8860b" stroke="#b8860b" stroke-width="0" /><text x="926" y="171.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">HUMAN GATE 1</text><text x="840" y="198" style="font-size:14.5px;font-weight:700;fill:#003366" >Pre-draft 3-Item Lock (1:1)</text><text x="840" y="219" style="font-size:12px;fill:#212529" >1) Core judgment  2) Reader + promise</text><text x="840" y="236" style="font-size:12px;fill:#212529" >3) Outline, backed by a verified evidence pack</text><path d="M980,248 L980,274 L214,274 L214,322" fill="none" stroke="#003366" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/><path d="M680,326 L680,304 L340,304 L340,322" fill="none" stroke="#52585e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" marker-end="url(#ahg)"/><text x="510" y="297" style="font-size:11.5px;fill:#52585e" text-anchor="middle">Revision loop (Review → Draft / Structure)</text><rect x="64" y="326" width="380" height="112" rx="10" fill="#eef5fc" stroke="#005CAB" stroke-width="1.6" /><circle cx="86" cy="350" r="12" fill="#005CAB"/><text x="86" y="354.5" style="font-size:12.5px;font-weight:700;fill:#ffffff" text-anchor="middle">4</text><text x="106" y="355" style="font-size:15.5px;font-weight:700;fill:#003366" >Draft &amp; Illustrate</text><text x="80" y="380" style="font-size:12.5px;fill:#212529" >• Target 1,200–1,600 words; file-path CLI handoff</text><text x="80" y="400" style="font-size:12.5px;fill:#212529" >• 2x site-matched SVG diagrams + zoomed crop QC</text><text x="80" y="420" style="font-size:12.5px;fill:#212529" >• Text-free 3.6:1 banner + 16:9 dark X promo card</text><path d="M444,382 L504,382" fill="none" stroke="#003366" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/><rect x="510" y="326" width="626" height="112" rx="10" fill="#E6F1EE" stroke="#1F5C50" stroke-width="1.8" /><circle cx="532" cy="350" r="12" fill="#1F5C50"/><text x="532" y="354.5" style="font-size:12.5px;font-weight:700;fill:#ffffff" text-anchor="middle">5</text><text x="552" y="355" style="font-size:15.5px;font-weight:700;fill:#003366" >Independent Cross-Model Review</text><rect x="918" y="338" width="202" height="22" rx="11" fill="#1F5C50" stroke="#1F5C50" stroke-width="0" /><text x="1019" y="353.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">DIFFERENT MODEL FAMILY</text><text x="526" y="380" style="font-size:12.5px;fill:#212529" >• Audits claims against evidence-pack.md (re-review required after any &gt;20% cut)</text><text x="526" y="400" style="font-size:12.5px;fill:#212529" >• Verifies HTTP 200 on every URL, parses YAML front matter, checks figure/table alignment</text><text x="526" y="420" style="font-size:12.5px;fill:#212529" >• Privacy scan: blocks private paths, hostnames, internal IDs, or confidential or personal details</text><path d="M40,494 L410,494" fill="none" stroke="#b8860b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/><rect x="404" y="479" width="392" height="30" rx="15" fill="#b8860b" stroke="#b8860b" stroke-width="0" /><text x="610" y="498.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">HUMAN GATE 2 · PRE-PUBLISH APPROVAL (1:1 CHAT)</text><path d="M790,494 L1160,494" fill="none" stroke="#b8860b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/><path d="M600,438 L600,474" fill="none" stroke="#b8860b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aha)"/><path d="M600,509 L600,538" fill="none" stroke="#b8860b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aha)"/><rect x="40" y="544" width="1120" height="144" rx="12" fill="#ffffff" stroke="#003366" stroke-width="1.8" /><text x="82" y="570" style="font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#003366" >PUBLIC STATIC-SITE REPOSITORY &amp; EXTERNAL CHANNELS</text><rect x="64" y="586" width="244" height="84" rx="10" fill="#f8f9fa" stroke="#003366" stroke-width="1.5" /><circle cx="86" cy="609" r="12" fill="#003366"/><text x="86" y="613.5" style="font-size:12.5px;font-weight:700;fill:#ffffff" text-anchor="middle">6</text><text x="106" y="614" style="font-size:15px;font-weight:700;fill:#003366" >Publish to Blog</text><text x="80" y="638" style="font-size:12px;fill:#52585e" >Executed by Bot #4 after approval</text><text x="80" y="656" style="font-size:12px;fill:#52585e" >contributions: &amp; revisions: logged</text><path d="M308,628 L348,628" fill="none" stroke="#b8860b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aha)"/><rect x="354" y="586" width="456" height="84" rx="10" fill="#fdf8e8" stroke="#b8860b" stroke-width="1.8" /><rect x="368" y="595" width="140" height="21" rx="10.5" fill="#b8860b" stroke="#b8860b" stroke-width="0" /><text x="446" y="609.7" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">HUMAN GATE 3</text><text x="518" y="610" style="font-size:13.5px;font-weight:700;fill:#003366" >Dual-Platform Promotion (Per-Post)</text><text x="368" y="636" style="font-size:12px;fill:#212529" >• Day 0 X: pain hook + 3 lines + 16:9 card (link in self-reply)</text><text x="368" y="655" style="font-size:12px;fill:#212529" >• Day 1–2 LinkedIn: scheduled weekday morning post</text><path d="M810,628 L850,628" fill="none" stroke="#003366" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/><rect x="856" y="586" width="280" height="84" rx="10" fill="#eef5fc" stroke="#005CAB" stroke-width="1.5" /><circle cx="878" cy="609" r="12" fill="#005CAB"/><text x="878" y="613.5" style="font-size:12.5px;font-weight:700;fill:#ffffff" text-anchor="middle">7</text><text x="898" y="614" style="font-size:15px;font-weight:700;fill:#003366" >Feedback (Day 7)</text><text x="872" y="638" style="font-size:12px;fill:#52585e" >Analytics traffic &amp; reader signals</text><text x="872" y="656" style="font-size:12px;fill:#52585e" >Feeds next Collect / Distill cycle</text><rect x="40" y="712" width="1120" height="232" rx="12" fill="#ffffff" stroke="#1F5C50" stroke-width="1.8"/><text x="82" y="738" style="font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#1F5C50">EXTERNAL PERSISTENCE LAYER — SHARED EDITORIAL LIBRARY</text><text x="1140" y="738" style="font-size:12px;font-weight:600;fill:#52585e" text-anchor="end">Obsidian / Markdown vault · Google Drive · private Git repo</text><rect x="82" y="756" width="300" height="142" rx="10" fill="#f4f8f7" stroke="#cfdcd8" stroke-width="1.5"/><text x="100" y="783" style="font-size:15px;font-weight:700;fill:#003366">playbooks/</text><text x="100" y="803" style="font-size:12.5px;fill:#52585e">Rules and retrospectives</text><path d="M100,814 L364,814" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="100" y="836" style="font-size:12.5px;fill:#212529">• Editorial rules &amp; style guide</text><text x="100" y="858" style="font-size:12.5px;fill:#212529">• Promotion cadence</text><text x="100" y="880" style="font-size:12.5px;fill:#212529">• Retrospectives → new rules</text><rect x="458" y="756" width="300" height="142" rx="10" fill="#f4f8f7" stroke="#cfdcd8" stroke-width="1.5"/><text x="476" y="783" style="font-size:15px;font-weight:700;fill:#003366">drafts/&lt;slug&gt;/</text><text x="476" y="803" style="font-size:12.5px;fill:#52585e">Work in progress</text><path d="M476,814 L740,814" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="476" y="836" style="font-size:12.5px;fill:#212529">• evidence-pack.md &amp; gate.md</text><text x="476" y="858" style="font-size:12.5px;fill:#212529">• draft.md &amp; review-&lt;model&gt;.md</text><text x="476" y="880" style="font-size:12.5px;fill:#212529">• Working figures and assets</text><rect x="834" y="756" width="300" height="142" rx="10" fill="#f4f8f7" stroke="#cfdcd8" stroke-width="1.5"/><text x="852" y="783" style="font-size:15px;font-weight:700;fill:#003366">archive/&lt;slug&gt;/</text><text x="852" y="803" style="font-size:12.5px;fill:#52585e">Published record</text><path d="M852,814 L1116,814" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="852" y="836" style="font-size:12.5px;fill:#212529">• Final post &amp; social copy</text><text x="852" y="858" style="font-size:12.5px;fill:#212529">• Attribution ledger</text><text x="852" y="880" style="font-size:12.5px;fill:#212529">• Day 7 analytics &amp; post-mortem</text><path d="M386,820.0 L452,820.0" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aht)"/><path d="M762,820.0 L828,820.0" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aht)"/><text x="419.0" y="811.0" style="font-size:11px;font-weight:600;fill:#1F5C50" text-anchor="middle">feeds</text><text x="795.0" y="811.0" style="font-size:11px;font-weight:600;fill:#1F5C50" text-anchor="middle">after publish</text><path d="M984.0,898 L984.0,924 L232.0,924 L232.0,904" fill="none" stroke="#1F5C50" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" marker-end="url(#aht)"/><rect x="430" y="912" width="340" height="24" rx="12" fill="#E6F1EE" stroke="#1F5C50" stroke-width="1.1"/><text x="600" y="928.5" style="font-size:11.5px;font-weight:600;fill:#1F5C50" text-anchor="middle">Lessons &amp; Day 7 findings update the playbooks</text><text x="40" y="968" style="font-size:13px;fill:#52585e">Boundary rule: move drafts/&lt;slug&gt;/ to archive/&lt;slug&gt;/ only after Stage 6 succeeds; Day 7 findings flow back into playbooks/; every outbound send waits on 1:1 human confirmation.</text><text class="emoji" x="60" y="124" style="font-size:13px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🗂️</text><text class="emoji" x="60" y="738" style="font-size:13px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🗂️</text><text class="emoji" x="850" y="171.5" style="font-size:12px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🔒</text><text class="emoji" x="420" y="498.5" style="font-size:13px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🔒</text><text class="emoji" x="376" y="610" style="font-size:11.5px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🔒</text><text class="emoji" x="60" y="570" style="font-size:13px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🌐</text><path d="M660,304 L660,254" fill="none" stroke="#52585e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" marker-end="url(#ahg)"/></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1220" viewBox="0 0 1200 1220">
+<defs>
+<style>
+text{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;fill:#212529}
+.emoji{font-family:'Noto Color Emoji','Apple Color Emoji','Segoe UI Emoji'}
+</style>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#003366"/></marker>
+<marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#b8860b"/></marker>
+<marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#1F5C50"/></marker>
+<marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#6b4c9a"/></marker>
+</defs>
+<rect width="1200" height="1220" fill="#f8f9fa"/>
+<text x="36" y="42" style="font-size:22px;font-weight:700;fill:#003366">Collect-to-Feedback Editorial Pipeline</text>
+<text x="36" y="68" style="font-size:14px;fill:#52585e">Seven stages, three human gates, and a stateless External Reviewer. The external library is versioned after approved retrospectives.</text>
+
+<!-- private working area -->
+<rect x="28" y="88" width="1144" height="548" rx="14" fill="#ffffff" stroke="#1F5C50" stroke-width="1.8" stroke-dasharray="8 4"/>
+<text x="48" y="116" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#1F5C50">PRIVATE EDITORIAL LIBRARY · drafts/&lt;slug&gt;/ — WORKING FILES STAY OUT OF THE PUBLIC REPO</text>
+
+<!-- row 1 -->
+<rect x="48" y="136" width="200" height="108" rx="10" fill="#f8f9fa" stroke="#003366" stroke-width="1.5"/>
+<circle cx="70" cy="160" r="12" fill="#003366"/>
+<text x="70" y="164.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#ffffff">1</text>
+<text x="90" y="165" style="font-size:16px;font-weight:700;fill:#003366">Collect</text>
+<text x="64" y="194" style="font-size:13px;fill:#52585e">Notes, logs, commits,</text>
+<text x="64" y="214" style="font-size:13px;fill:#52585e">and source material</text>
+
+<path d="M248,190 L276,190" fill="none" stroke="#003366" stroke-width="2" marker-end="url(#ah)"/>
+
+<rect x="282" y="136" width="200" height="108" rx="10" fill="#f8f9fa" stroke="#003366" stroke-width="1.5"/>
+<circle cx="304" cy="160" r="12" fill="#003366"/>
+<text x="304" y="164.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#ffffff">2</text>
+<text x="324" y="165" style="font-size:16px;font-weight:700;fill:#003366">Distill</text>
+<text x="298" y="194" style="font-size:13px;fill:#52585e">Core judgment,</text>
+<text x="298" y="214" style="font-size:13px;fill:#52585e">first-hand vs external</text>
+
+<path d="M482,190 L510,190" fill="none" stroke="#003366" stroke-width="2" marker-end="url(#ah)"/>
+
+<rect x="516" y="136" width="210" height="108" rx="10" fill="#f8f9fa" stroke="#003366" stroke-width="1.5"/>
+<circle cx="538" cy="160" r="12" fill="#003366"/>
+<text x="538" y="164.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#ffffff">3</text>
+<text x="558" y="165" style="font-size:16px;font-weight:700;fill:#003366">Structure</text>
+<text x="532" y="194" style="font-size:13px;fill:#52585e">evidence-pack.md</text>
+<text x="532" y="214" style="font-size:13px;fill:#52585e">and draft outline.md</text>
+
+<path d="M726,190 L754,190" fill="none" stroke="#b8860b" stroke-width="2" marker-end="url(#aha)"/>
+
+<rect x="760" y="128" width="388" height="124" rx="10" fill="#fff8e8" stroke="#b8860b" stroke-width="1.8"/>
+<text x="778" y="154" style="font-size:12px;font-weight:700;letter-spacing:0.6px;fill:#8a6508">HUMAN GATE 1 · PRE-DRAFT</text>
+<text x="778" y="178" style="font-size:15.5px;font-weight:700;fill:#003366">Human interrupt · finalize outline.md</text>
+<text x="778" y="202" style="font-size:13px;fill:#52585e">1:1 chat: core judgment, reader + promise,</text>
+<text x="778" y="222" style="font-size:13px;fill:#52585e">section-by-section outline, until sign-off</text>
+
+<!-- down from gate 1 to draft row, routed left -->
+<path d="M954,252 L954,276 L188,276 L188,300" fill="none" stroke="#003366" stroke-width="2" marker-end="url(#ah)"/>
+<text x="470" y="270" style="font-size:12px;fill:#52585e">Only after the owner signs off the outline</text>
+
+<!-- row 2 -->
+<rect x="48" y="306" width="280" height="148" rx="10" fill="#f4f8fc" stroke="#005CAB" stroke-width="1.5"/>
+<circle cx="70" cy="330" r="12" fill="#005CAB"/>
+<text x="70" y="334.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#ffffff">4</text>
+<text x="90" y="335" style="font-size:16px;font-weight:700;fill:#003366">Draft &amp; Illustrate</text>
+<text x="64" y="364" style="font-size:13px;fill:#52585e">Follow the signed-off outline</text>
+<text x="64" y="386" style="font-size:13px;fill:#52585e">1,200–1,600 body words</text>
+<text x="64" y="408" style="font-size:13px;fill:#52585e">Site-matched SVG diagrams</text>
+<text x="64" y="430" style="font-size:13px;fill:#52585e">Handoff by file path</text>
+
+<path d="M328,380 L356,380" fill="none" stroke="#003366" stroke-width="2" marker-end="url(#ah)"/>
+
+<rect x="362" y="306" width="430" height="168" rx="10" fill="#f3faf7" stroke="#1F5C50" stroke-width="1.5"/>
+<circle cx="384" cy="330" r="12" fill="#1F5C50"/>
+<text x="384" y="334.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#ffffff">5</text>
+<text x="404" y="335" style="font-size:16px;font-weight:700;fill:#003366">Independent Review</text>
+<text x="378" y="364" style="font-size:13px;fill:#212529">1. Local privacy scan and redaction first</text>
+<text x="378" y="386" style="font-size:13px;fill:#52585e">2. Bot #4 packages the redacted draft,</text>
+<text x="394" y="406" style="font-size:13px;fill:#52585e">evidence pack, and checklist</text>
+<text x="378" y="428" style="font-size:13px;fill:#52585e">Checks live URLs and YAML</text>
+<text x="378" y="450" style="font-size:13px;fill:#52585e">4. Apply fixes from the review file</text>
+
+<path d="M792,380 L824,380" fill="none" stroke="#6b4c9a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ahp)"/>
+
+<rect x="830" y="306" width="318" height="168" rx="10" fill="#f7f4fb" stroke="#6b4c9a" stroke-width="1.8" stroke-dasharray="7 4"/>
+<text x="848" y="334" style="font-size:12px;font-weight:700;letter-spacing:0.5px;fill:#6b4c9a">EXTERNAL NODE · NOT A STANDING BOT</text>
+<text x="848" y="360" style="font-size:15.5px;font-weight:700;fill:#003366">Stateless External Reviewer</text>
+<text x="848" y="386" style="font-size:13px;fill:#52585e">Fresh session · memory off</text>
+<text x="848" y="408" style="font-size:13px;fill:#52585e">No project instructions or connectors</text>
+<text x="848" y="430" style="font-size:13px;fill:#52585e">Different model family</text>
+<text x="848" y="452" style="font-size:13px;fill:#52585e">Audits factual claims and qualifiers</text>
+
+<!-- return from external reviewer to fixes is implied by step 4 inside stage 5 -->
+<path d="M577,474 L577,498" fill="none" stroke="#b8860b" stroke-width="2" marker-end="url(#aha)"/>
+
+<rect x="250" y="504" width="700" height="52" rx="26" fill="#fff8e8" stroke="#b8860b" stroke-width="1.8"/>
+<text x="600" y="536" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#8a6508">HUMAN GATE 2 · PRE-PUBLISH APPROVAL IN THE 1:1 CHAT</text>
+
+<path d="M600,556 L600,646" fill="none" stroke="#b8860b" stroke-width="2" marker-end="url(#aha)"/>
+<text x="616" y="612" style="font-size:12px;fill:#52585e">after publish approval</text>
+
+<!-- publish and gate 3 -->
+<rect x="28" y="652" width="1144" height="196" rx="14" fill="#ffffff" stroke="#005CAB" stroke-width="1.6"/>
+<text x="48" y="678" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#005CAB">AFTER APPROVAL · PUBLIC SITE, THEN POST-PUBLISH EVOLUTION</text>
+
+<rect x="48" y="696" width="250" height="128" rx="10" fill="#f4f8fc" stroke="#005CAB" stroke-width="1.5"/>
+<circle cx="70" cy="720" r="12" fill="#005CAB"/>
+<text x="70" y="724.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#ffffff">6</text>
+<text x="90" y="725" style="font-size:16px;font-weight:700;fill:#003366">Publish</text>
+<text x="64" y="754" style="font-size:13px;fill:#52585e">Bot #4 publishes only</text>
+<text x="64" y="774" style="font-size:13px;fill:#52585e">after owner approval</text>
+<text x="64" y="794" style="font-size:13px;fill:#52585e">Public repo: posts + assets</text>
+
+<path d="M298,760 L326,760" fill="none" stroke="#003366" stroke-width="2" marker-end="url(#ah)"/>
+
+<rect x="332" y="696" width="270" height="128" rx="10" fill="#f4f8fc" stroke="#005CAB" stroke-width="1.5"/>
+<circle cx="354" cy="720" r="12" fill="#005CAB"/>
+<text x="354" y="724.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#ffffff">7</text>
+<text x="374" y="725" style="font-size:16px;font-weight:700;fill:#003366">Feedback</text>
+<text x="348" y="754" style="font-size:13px;fill:#52585e">After publishing, the</text>
+<text x="348" y="774" style="font-size:13px;fill:#52585e">Editor-in-Chief leads a</text>
+<text x="348" y="794" style="font-size:13px;fill:#52585e">four-bot retrospective</text>
+
+<path d="M602,760 L630,760" fill="none" stroke="#b8860b" stroke-width="2" marker-end="url(#aha)"/>
+
+<rect x="636" y="692" width="512" height="136" rx="10" fill="#fff8e8" stroke="#b8860b" stroke-width="1.8"/>
+<text x="654" y="718" style="font-size:12px;font-weight:700;letter-spacing:0.5px;fill:#8a6508">HUMAN GATE 3 · POST-PUBLISH EVOLUTION</text>
+<text x="654" y="744" style="font-size:15px;font-weight:700;fill:#003366">One consolidated proposal → 1:1 approval</text>
+<text x="654" y="768" style="font-size:13px;fill:#52585e">Add or prune playbooks, or add a reusable skill</text>
+<text x="654" y="790" style="font-size:13px;fill:#52585e">“No change” is a valid outcome</text>
+<text x="654" y="812" style="font-size:13px;fill:#52585e">Approved changes can bump v1 → v2</text>
+
+<!-- library -->
+<rect x="28" y="910" width="1144" height="250" rx="14" fill="#ffffff" stroke="#1F5C50" stroke-width="1.8"/>
+<text x="268" y="938" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#1F5C50">EXTERNAL EDITORIAL LIBRARY · VERSIONED v1 → v2</text>
+<text x="860" y="938" style="font-size:12.5px;fill:#52585e">Vault · Drive · private Git</text>
+
+<rect x="48" y="956" width="360" height="150" rx="10" fill="#f3faf7" stroke="#1F5C50" stroke-width="1.4"/>
+<text x="66" y="984" style="font-size:15px;font-weight:700;fill:#1F5C50">playbooks/</text>
+<text x="66" y="1010" style="font-size:13px;fill:#52585e">Decoupled rules, tailored</text>
+<text x="66" y="1030" style="font-size:13px;fill:#52585e">to each author’s habits</text>
+<text x="66" y="1056" style="font-size:13px;fill:#52585e">Retrospectives → approved rules</text>
+<text x="66" y="1082" style="font-size:13px;fill:#52585e">Memory layer</text>
+
+<rect x="424" y="956" width="352" height="150" rx="10" fill="#f3faf7" stroke="#1F5C50" stroke-width="1.4"/>
+<text x="442" y="984" style="font-size:15px;font-weight:700;fill:#1F5C50">Reusable skills / toolbox</text>
+<text x="442" y="1010" style="font-size:13px;fill:#52585e">Repeatable procedures</text>
+<text x="442" y="1030" style="font-size:13px;fill:#52585e">blog-vector-diagrams skill</text>
+<text x="442" y="1056" style="font-size:13px;fill:#52585e">SVG · 2× render · visual QC</text>
+<text x="442" y="1082" style="font-size:13px;fill:#52585e">Updated only after approval</text>
+
+<rect x="792" y="956" width="356" height="150" rx="10" fill="#f8f9fa" stroke="#003366" stroke-width="1.4"/>
+<text x="810" y="984" style="font-size:15px;font-weight:700;fill:#003366">drafts/ and archive/</text>
+<text x="810" y="1010" style="font-size:13px;fill:#52585e">outline.md, evidence, drafts,</text>
+<text x="810" y="1030" style="font-size:13px;fill:#52585e">and review-&lt;model&gt;.md</text>
+<text x="810" y="1056" style="font-size:13px;fill:#52585e">Published record and post-mortem</text>
+<text x="810" y="1082" style="font-size:13px;fill:#52585e">Files are the handoff</text>
+
+<text x="36" y="1194" style="font-size:12.5px;fill:#52585e">Optional X / LinkedIn distribution is not a gate. Every public publish and every library update waits for 1:1 human approval.</text>
+<path d="M892,828 L892,878 L228,878 L228,950" fill="none" stroke="#1F5C50" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aht)"/>
+<text x="360" y="872" style="font-size:12.5px;fill:#1F5C50">Approved Gate 3 updates return to playbooks/ and skills</text>
+</svg>

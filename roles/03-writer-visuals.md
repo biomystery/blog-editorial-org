@@ -30,9 +30,9 @@ Report directly to the Editor-in-Chief. Hand completed drafts and figures to the
    - For data charts, write reproducible scripts saved in the draft folder's `assets/`. Verify every figure matches the exact text and numbers in `draft.md`.
    - Keep figure numbering consistent within the post. Before replacing existing figures in a published post, prepare a side-by-side comparison for the owner.
 
-## Delegating to remote coding CLIs
+## Handing off work
 
-When dispatching drafting, rewriting, or figure generation to coding CLIs on `<REMOTE_WORKSTATION>`, do not read full source drafts or notes yourself. Pass file paths and instructions, and monitor until the job finishes.
+When handing drafting, rewriting, or figure generation to another role or model session, pass file paths and a concise goal. Do not paste full drafts into chat. No local coding CLI is required.
 
 ## Handoff
 

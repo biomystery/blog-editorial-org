@@ -1,7 +1,7 @@
 # Workflow 01 — Pre-draft Gate
 
 **Owner of the gate:** Editor-in-Chief, with the human owner.
-**Rule:** Gate 1 is a hard **human interrupt**, not a passive check. The pipeline stays paused, and Draft & Visuals (Bot #3) must not write any prose, until the owner explicitly agrees that the section-by-section outline is final.
+**Rule:** Gate 1 is a hard **human interrupt**, not a passive check. See also [gates-and-approvals.md](gates-and-approvals.md). The pipeline stays paused, and Draft & Visuals (Bot #3) must not write any prose, until the owner explicitly agrees that the section-by-section outline is final.
 
 ## Human interrupt and outline finalization
 
@@ -9,10 +9,11 @@ Gate 1 is not a rubber stamp. It is a hard stop before any prose is drafted.
 
 1. The Editor-in-Chief pauses the pipeline and drafts the three gate items.
 2. The Editor-in-Chief writes a section-by-section outline to `<EDITORIAL_LIBRARY>/drafts/<slug>/outline.md`, backed by `evidence-pack.md`, and presents it in the 1:1 chat together with the core judgment and the target reader + promise.
-3. The owner and the Editor-in-Chief iterate on `outline.md` until the structure is explicitly finalized. Each revision stays in `outline.md`; the pipeline does not move on because the outline merely looks reasonable.
-4. The owner signs off the finalized outline. Record that sign-off in `gate.md` (`Status: locked`, with the date).
-5. Until that explicit agreement, the pipeline stays paused. Draft & Visuals is forbidden from writing prose, and the Editor-in-Chief does not dispatch the draft.
-6. Only after the finalized `outline.md` is signed off does Draft & Visuals receive the brief to start writing, following that outline.
+3. Optional external outline review: the Editor-in-Chief may send `outline.md` and the evidence pack to a stateless External Reviewer (fresh session, memory off, no project instructions or connectors, different model family) after a local privacy scan. This review does not replace the owner's sign-off.
+4. The owner and the Editor-in-Chief iterate on `outline.md` until the structure is explicitly finalized. Each revision stays in `outline.md`; the pipeline does not move on because the outline merely looks reasonable.
+5. The owner signs off the finalized outline. Record that sign-off in `gate.md` (`Status: locked`, with the date).
+6. Until that explicit agreement, the pipeline stays paused. Draft & Visuals is forbidden from writing prose, and the Editor-in-Chief does not dispatch the draft.
+7. Only after the finalized `outline.md` is signed off does Draft & Visuals receive the brief to start writing, following that outline.
 
 Reshaping a short outline takes minutes; fixing a structural flaw after a full draft is expensive. A strong idea still stays paused at the outline stage until the structure is final.
 

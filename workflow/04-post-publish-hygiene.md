@@ -2,6 +2,20 @@
 
 **Owner:** Review, Publish & Growth, reporting to the Editor-in-Chief.
 
+
+## Gate 3 — Post-publish Evolution Gate
+
+After the post is published and the live page is verified:
+
+1. The Editor-in-Chief leads a short retrospective with the four bots in the group chat.
+2. The team asks what stalled, what review caught, and whether any lesson should become a playbook rule or a reusable skill.
+3. The Editor-in-Chief writes one consolidated proposal. **"No change" is a valid outcome.**
+4. The Editor-in-Chief brings that proposal to the owner in the 1:1 chat.
+5. Only approved updates are written to `playbooks/` or to the skills / toolbox.
+6. If the approved change meets the [version-bump criteria](../CHANGELOG.md), bump the organization version (`v1.0` → `v1.1`, or a major bump such as `v2.0`) and record it in the changelog.
+
+Bots do not update the external library on their own.
+
 ## After the site deploy
 
 1. **Verify the live post.**
@@ -33,8 +47,8 @@
 | `attribution-ledger.md` | Editor-in-Chief | At publishing, mirroring front-matter `contributions:` |
 | `revisions.md` | Review, Publish & Growth | Whenever a published post is updated, mirroring `revisions:` |
 | `day7-analytics.md` | Review, Publish & Growth | Day 7 analytics review |
-| `post-mortem.md` | Review, Publish & Growth | After the Day 7 review |
-| `playbooks/retrospectives/YYYY-MM-DD-<topic>.md` | Editor-in-Chief | After the post-mortem, when lessons should change team rules; playbook updates need owner approval |
+| `post-mortem.md` | Editor-in-Chief, from the Gate 3 retrospective | After publishing |
+| `playbooks/retrospectives/YYYY-MM-DD-<topic>.md` | Editor-in-Chief | After Gate 3, only when the owner approves a rule or skill change |
 
 ## Updating a published post
 

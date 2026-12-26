@@ -8,9 +8,9 @@ This document explains the design decisions behind the 4-bot editorial organizat
 
 *Figure A. Reporting and approval topology, including the External Persistence Layer ([SVG source](docs/org-architecture.svg)).*
 
-![Collect-to-feedback editorial pipeline and trust boundaries](docs/editorial-workflow.png)
+![Collect-to-feedback editorial pipeline, three human gates, and stateless external reviewer](docs/editorial-pipeline.png)
 
-*Figure B. Standard editorial workflow with human gates, the External Persistence Layer and its lessons loop, and the private / public boundary ([SVG source](docs/editorial-workflow.svg)).*
+*Figure B. Seven-stage pipeline with Gate 1 outline sign-off, a stateless External Reviewer at Gate 2 after the local privacy scan, and Gate 3 post-publish retrospective and evolution ([SVG source](docs/editorial-pipeline.svg)).*
 
 ## 1. Single point of contact
 
@@ -37,7 +37,7 @@ flowchart TD
         DR["drafts/&lt;slug&gt;/"]
         AR["archive/&lt;slug&gt;/"]
         PB -->|"feeds"| DR -->|"after publish"| AR
-        AR -.->|"lessons & Day 7 findings"| PB
+        AR -.->|"approved Gate 3 lessons"| PB
     end
     EIC -->|"dispatch"| ER
     EIC -->|"dispatch"| WV
@@ -79,40 +79,38 @@ Practical notes:
 
 - Publish-ready Markdown must not contain vault-only syntax (for example Obsidian `![[...]]` embeds) or private paths.
 - **Why external:** chat context decays between sessions, and a team may switch or mix models. Files let any role, on any model, resume work and let reviewers audit each handoff.
-- **Feedback loop:** Day 7 analytics and post-mortems are saved in `archive/<slug>/`. Lessons that should change team behavior become retrospectives, and owner-approved changes update `playbooks/`.
+- **Feedback loop:** after publishing, the Gate 3 retrospective is saved in `archive/<slug>/`. Lessons that should change team behavior become a consolidated proposal. Owner-approved changes update `playbooks/` or reusable skills and can bump the organization version.
 - Layout and conventions: [templates/editorial-library-structure.md](templates/editorial-library-structure.md).
-- If the library syncs through a cloud file service, writes made over SSH can lag before they reach the owner's other devices. When sending a draft for review on a phone, attach the `.md` file in chat as well as saving it in the vault.
+- If the library syncs through a cloud file service, remote writes can lag before they reach the owner's other devices. When sending a draft for review on a phone, attach the `.md` file in chat as well as saving it in the library.
 
 ### 3.1 End-to-end workflow (Mermaid)
 
 ```mermaid
 flowchart TD
-    PLAY[("playbooks/")]
-    subgraph Private["External Persistence Layer: &lt;EDITORIAL_LIBRARY&gt;/drafts/&lt;slug&gt;/"]
-        C["1 Collect"] --> D["2 Distill"] --> S["3 Structure<br/>reader + promise, outline backed by evidence pack"]
-        S --> G1{{"Human gate 1<br/>Human interrupt: finalize outline.md"}}
-        G1 -.->|"revise outline until owner agrees"| S
-        G1 --> DR["4 Draft & Illustrate"] --> RV["5 Independent cross-model review"]
-        RV -.->|"revise"| DR
-        RV -.->|"rethink structure"| S
+    subgraph Library["External Editorial Library — playbooks/ + reusable skills, versioned v1 → v2"]
+        PLAY[("playbooks/ and skills/")]
     end
-    RV --> G2{{"Human gate 2<br/>Pre-publish approval (1:1)"}}
-    subgraph Public["Public site repo and external channels"]
-        PB["6 Publish to blog<br/>executed by Review, Publish & Growth"] --> G3{{"Human gate 3<br/>Promotion approval (per post)"}}
-        G3 --> PR["X (Day 0) + LinkedIn (Day 1–2)"] --> FB["7 Feedback (Day 7 analytics)"]
-    end
-    G2 --> PB
-    FB -.->|"next cycle"| C
-    ARCV[("archive/&lt;slug&gt;/")]
-    PLAY -->|"rules"| S
-    PLAY -->|"rules"| RV
-    PB -.->|"move to archive after publish"| ARCV
-    FB -.->|"Day 7 findings & post-mortem"| PLAY
+    C["1 Collect"] --> D["2 Distill"] --> S["3 Structure"]
+    S --> G1{{"Gate 1<br/>Human interrupt: finalize outline.md"}}
+    G1 -.->|"revise until owner signs off"| S
+    G1 --> DR["4 Draft & Illustrate"]
+    DR --> PS["Local privacy scan and redaction"]
+    PS --> PK["Bot #4 packages redacted draft,<br/>evidence pack, checklist;<br/>checks live URLs and YAML"]
+    PK --> XR["Stateless External Reviewer<br/>fresh session, memory off,<br/>different model family"]
+    XR --> FX["Fixes"]
+    FX --> G2{{"Gate 2<br/>1:1 human publish approval"}}
+    G2 --> PB["6 Publish"]
+    PB --> FB["7 Feedback: post-publish retrospective"]
+    FB --> G3{{"Gate 3<br/>Owner approves evolution proposal<br/>no change is valid"}}
+    G3 -.->|"approved playbook or skill update"| PLAY
+    PLAY -->|"rules and skills"| S
+    PLAY -->|"rules and skills"| DR
 ```
 
 ## 4. Writer / reviewer separation
 
-- The **Draft & Visuals** role drafts. The **Review, Publish & Growth** role reviews, using a model from a **different model family** than the drafter. If only one model family is available, document the exception in the review file.
+- The **Draft & Visuals** role drafts. Review is split: **Review, Publish & Growth** runs the local privacy scan, packages the redacted draft, evidence pack, and checklist, and checks live URLs and YAML. A **stateless External Reviewer** from a **different model family** then audits factual claims and qualifiers. Stateless means a fresh session, memory off, no project instructions, and no connectors. If only one model family is available, document the exception in the review file.
+- The External Reviewer is not a fifth standing bot.
 - The reviewer **never edits `draft.md` directly** during review. Findings go into a separate file, `review-<model>.md`, in the private draft folder.
 - No role approves its own work. The drafter does not sign off the draft; the reviewer does not publish without the owner's approval.
 - **Re-review after major condensation.** Any cut larger than about 20% gets a second independent review focused on factual qualifiers. Condensing tends to drop hedges (for example, "tested on the two setups we used" becoming "works on any setup") or edge cases in definitions.
@@ -129,7 +127,7 @@ See [templates/post-frontmatter.template.yaml](templates/post-frontmatter.templa
 
 ## 6. Token discipline when delegating
 
-When the Editor-in-Chief or a specialist hands reading, writing, or review work to remote coding CLIs on `<REMOTE_WORKSTATION>` (for example Claude Code, Codex, or Antigravity) or to teammate bots:
+This blueprint is platform-agnostic and requires no SSH and no local coding CLI. When the Editor-in-Chief or a specialist hands reading, writing, or review work to teammate bots or to another model session:
 
 - Pass **exact file paths and a concise goal**. Do not paste or pre-read full drafts and notes.
 - Ask the worker to write its output to a named file and report a short summary.
@@ -148,12 +146,14 @@ Published content and this repository describe **patterns, decisions, and lesson
 
 - employer or client secrets, internal domains, or confidential project details;
 - personal or third-party personal details, or personal names;
-- private paths, hostnames, private network domains, vault identifiers, SSH key paths, tokens, or API keys;
+- private paths, hostnames, private network domains, vault identifiers, credential paths, tokens, or API keys;
 - internal agent or chat identifiers.
 
-Use placeholders such as `<EDITORIAL_LIBRARY>`, `<PUBLIC_BLOG_REPO>`, `<REMOTE_WORKSTATION>`, `<ANALYTICS_URL>`, and `<X_HANDLE>`.
+Use placeholders such as `<EDITORIAL_LIBRARY>`, `<PUBLIC_BLOG_REPO>`, `<ANALYTICS_URL>`, and `<X_HANDLE>`.
 
-## 9. Promotion flow (Mermaid)
+## 9. Optional distribution notes (Mermaid)
+
+Distribution is optional and is not Gate 3. Gate 3 is the post-publish evolution gate.
 
 ```mermaid
 flowchart LR

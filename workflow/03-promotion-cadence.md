@@ -1,4 +1,6 @@
-# Workflow 03 — Promotion Cadence (X + LinkedIn)
+# Workflow 03 — Optional Distribution Notes (X + LinkedIn)
+
+**Not a gate.** These notes are optional distribution guidance. Gate 3 is the post-publish evolution gate: team retrospective plus human approval before playbook or skill changes. See [gates-and-approvals.md](gates-and-approvals.md).
 
 **Owner:** Review, Publish & Growth prepares; the Editor-in-Chief presents; the human owner approves every post. Before preparing promotion copy, read the promotion cadence and recent retrospectives in `<EDITORIAL_LIBRARY>/playbooks/`.
 
@@ -36,7 +38,7 @@ flowchart LR
 |---|---|---|
 | **Day 0** (launch day) | X main post + first self-reply | Main post has no link. The self-reply promotes the blog and must not repeat the main post or its card. Do not attach an image to a reply that carries a link, so the link preview card stays visible. |
 | **Day 1–2** | LinkedIn post | Schedule for a Tuesday–Thursday morning; if Day 1–2 falls outside that window, use the next Tuesday–Thursday slot. Confirm the scheduled time with the owner first; do not post immediately. Put the best-performing X hook in the first two lines. |
-| **Day 7** | Analytics review | Pull pageviews and referrers from `<ANALYTICS_URL>`. Strong long-tail posts can get a second wave with a new figure; weak posts are left alone. Review, Publish & Growth saves the results to `<EDITORIAL_LIBRARY>/archive/<slug>/day7-analytics.md` and writes `archive/<slug>/post-mortem.md`; the Editor-in-Chief turns lessons into a retrospective in `playbooks/retrospectives/` and updates `playbooks/` only with owner approval. |
+| **Day 7** | Analytics review | Pull pageviews and referrers from `<ANALYTICS_URL>`. Strong long-tail posts can get a second wave with a new figure; weak posts are left alone. If analytics are collected, Review, Publish & Growth may save them to `<EDITORIAL_LIBRARY>/archive/<slug>/day7-analytics.md`. The post-publish retrospective itself is Gate 3 and happens after publishing, not only on Day 7. Playbook updates still require owner approval. |
 
 ## Approval
 
