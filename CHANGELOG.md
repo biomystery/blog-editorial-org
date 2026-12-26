@@ -2,7 +2,9 @@
 
 Organization versions describe the editorial blueprint itself: gates, roles, playbooks, and reusable skills. They are separate from a single post's front-matter `revisions:`.
 
-## v2.0 — 2026-12-25
+New releases use three-part `vX.Y.Z` tags. The earlier entries below were first recorded with two-part labels; `v1.0` corresponds to `v1.0.0`, and `v2.0` corresponds to `v2.0.0`.
+
+## v2.0.0 — 2026-12-25
 
 Formalized 3-gate editorial organization blueprint.
 
@@ -13,7 +15,13 @@ Formalized 3-gate editorial organization blueprint.
 - Gate 3 is the post-publish evolution gate: the Editor-in-Chief leads a team retrospective, brings one consolidated proposal, and writes approved playbook or skill changes only after human approval. "No change" is a valid outcome.
 - Platform-agnostic operation: no SSH and no local coding CLI are required. Cross-model review can be done by pasting the redacted materials into a fresh chat window of a different model family.
 
-## v1.0 — 2026-12-24
+Documentation update — 2026-12-26 (no new version tag):
+
+- Added [Compounding Artifacts & Versioned Maintenance](docs/maintenance.md): dual-repo separation (Private Org Git Repo for Layer 1 and Layer 2, Private Vault for unversioned Layer 3), the three-layer SSOT, `vX.Y.Z` tags plus this changelog, Gate 3 exact-diff approval, and one-way runtime deploy with rollback.
+- Added the maintenance diagram [docs/artifacts-maintenance.png](docs/artifacts-maintenance.png).
+- Aligned Figure 1 ([docs/org-architecture.png](docs/org-architecture.png)) and Figure 2 ([docs/editorial-pipeline.png](docs/editorial-pipeline.png), also kept under the previous filename `docs/editorial-workflow.png`) with the same model: Private Org Git Repo and Private Vault, Layer 1–3, `vX.Y.Z` pinning at Collect, Gate 3 exact-diff approval, and one-way deploy. Their SVG sources were updated to match.
+
+## v1.0.0 — 2026-12-24
 
 Initial 4-bot baseline, including the first post-publish retrospective.
 
@@ -21,14 +29,14 @@ Initial 4-bot baseline, including the first post-publish retrospective.
 - Private working files kept apart from the public blog repository.
 - First post-publish retrospective after the initial published post, used as the baseline for later rule changes.
 
-The `v1.0` baseline is recorded here. The repository tag for the formalized blueprint is `v2.0`.
+The `v1.0.0` baseline is recorded here. The repository tag for the formalized blueprint is `v2.0` (equivalent to `v2.0.0`).
 
 ## Version-bump criteria
 
 | Change | Version |
 |---|---|
-| Structural change to a gate, a role, the reporting line, or the pipeline | Major bump, for example `v1.0` → `v2.0` |
-| Approved playbook addition or pruning, or a reusable skill change, that changes how the team works but keeps the same structure | Minor bump, for example `v2.0` → `v2.1` |
-| Typo fixes and wording clarifications that do not change behavior | No version bump |
+| Major (`X`): structural change to Layer 1 (`roles/` and `workflow/`), such as role boundaries, the reporting line, gates, or hard prohibitions | For example `v1.0.0` → `v2.0.0` |
+| Minor (`Y`): Layer 2 change (`playbooks/` and `skills/`), such as adding, updating, or pruning a rule or skill | For example `v2.0.0` → `v2.1.0` |
+| Patch (`Z`): fixes and typos | For example `v2.0.0` → `v2.0.1` |
 
 A version bump happens only after the owner approves the Gate 3 proposal, or after the owner approves an equivalent blueprint change. Record the new version in this file.

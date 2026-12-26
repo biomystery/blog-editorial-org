@@ -1,2 +1,174 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="952" viewBox="0 0 1200 952"><defs><style>text{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;fill:#212529}.emoji{font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'}
-.mono{font-family:'JetBrains Mono', ui-monospace, Consolas, monospace}</style><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#003366"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#005CAB"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#b8860b"/></marker><marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#1F5C50"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#7c858e"/></marker></defs><rect width="1200" height="952" fill="#f8f9fa"/><text x="40" y="46" style="font-size:21px;font-weight:700;fill:#003366" >4-Bot Editorial Organization: Reporting &amp; Approval Topology</text><text x="40" y="72" style="font-size:14.5px;fill:#52585e" >One reporting line through the Editor-in-Chief; parallel coordination in group chat; all human approvals in 1:1 chat.</text><rect x="40" y="98" width="720" height="198" rx="12" fill="#ffffff" stroke="#005CAB" stroke-width="1.6" /><text x="60" y="124" style="font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#005CAB" >1:1 CHAT LANE — SINGLE REPORTING LINE</text><rect x="506" y="108" width="236" height="24" rx="12" fill="#e8f1fa" stroke="#e8f1fa" stroke-width="0" /><text x="624" y="124.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#005CAB" text-anchor="middle">APPROVAL CARDS SURFACE HERE</text><rect x="64" y="146" width="240" height="126" rx="10" fill="#eef2f5" stroke="#003366" stroke-width="1.8" /><text x="108" y="174" style="font-size:16px;font-weight:700;fill:#003366" >Human Owner</text><text x="84" y="196" style="font-size:13px;fill:#52585e" >Final editorial authority</text><text x="84" y="222" style="font-size:12.5px;fill:#212529" >• Approves 3-item Pre-draft Gate</text><text x="84" y="241" style="font-size:12.5px;fill:#212529" >• Approves publish &amp; social posts</text><text x="84" y="260" style="font-size:12.5px;fill:#212529" >• Talks to one editor only</text><path d="M310,209 L426,209" fill="none" stroke="#003366" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-start="url(#ah)" marker-end="url(#ah)"/><text x="368" y="197" style="font-size:12px;font-weight:600;fill:#003366" text-anchor="middle">Unified briefs</text><text x="368" y="228" style="font-size:12px;font-weight:600;fill:#003366" text-anchor="middle">&amp; approvals</text><rect x="434" y="146" width="304" height="126" rx="10" fill="#eef5fc" stroke="#003366" stroke-width="2" /><rect x="654" y="156" width="72" height="22" rx="11" fill="#003366" stroke="#003366" stroke-width="0" /><text x="690" y="171.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">BOT #1</text><text x="478" y="174" style="font-size:16px;font-weight:700;fill:#003366" >Editor-in-Chief</text><text x="454" y="196" style="font-size:13px;fill:#005CAB" >Single Point of Contact &amp; Orchestrator</text><text x="454" y="222" style="font-size:12.5px;fill:#212529" >• Owns Collect, Distill, Structure, Feedback</text><text x="454" y="241" style="font-size:12.5px;fill:#212529" >• Resolves specialist overlap privately</text><text x="454" y="260" style="font-size:12.5px;fill:#212529" >• Maintains exact model-version ledger</text><rect x="804" y="98" width="356" height="198" rx="12" fill="#fdf8e8" stroke="#b8860b" stroke-width="1.8" stroke-dasharray="7 4"/><text x="818" y="124" style="font-size:10px;font-weight:700;letter-spacing:0.2px;fill:#b8860b" >EXTERNAL TARGETS (AFTER APPROVAL · BY BOT #4)</text><rect x="824" y="142" width="316" height="40" rx="8" fill="#ffffff" stroke="#b8860b" stroke-width="1.2" /><text x="838" y="159" style="font-size:13px;font-weight:700;fill:#003366" >Public Static-Site Repo</text><text x="838" y="174" style="font-size:11.5px;fill:#52585e" >Published _posts/ &amp; assets/ only</text><rect x="824" y="190" width="316" height="40" rx="8" fill="#ffffff" stroke="#b8860b" stroke-width="1.2" /><text x="838" y="207" style="font-size:13px;font-weight:700;fill:#003366" >X (&lt;X_HANDLE&gt;)</text><text x="838" y="222" style="font-size:11.5px;fill:#52585e" >Day 0 card post + blog self-reply</text><rect x="824" y="238" width="316" height="40" rx="8" fill="#ffffff" stroke="#b8860b" stroke-width="1.2" /><text x="838" y="255" style="font-size:13px;font-weight:700;fill:#003366" >LinkedIn</text><text x="838" y="270" style="font-size:11.5px;fill:#52585e" >Day 1–2 scheduled short post</text><path d="M760,209 L798,209" fill="none" stroke="#b8860b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aha)"/><path d="M586,272 L586,342" fill="none" stroke="#1F5C50" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-start="url(#aht)" marker-end="url(#aht)"/><rect x="474" y="304" width="224" height="26" rx="13" fill="#E6F1EE" stroke="#1F5C50" stroke-width="1.2" /><text x="586" y="321.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#1F5C50" text-anchor="middle">DISPATCH DOWN · REPORT UP</text><rect x="40" y="348" width="1120" height="294" rx="12" fill="#ffffff" stroke="#1F5C50" stroke-width="1.6" /><text x="60" y="374" style="font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#1F5C50" >GROUP CHAT COORDINATION LANE — THREE SPECIALIST BOTS</text><rect x="902" y="358" width="238" height="24" rx="12" fill="#E6F1EE" stroke="#E6F1EE" stroke-width="0" /><text x="1021" y="374.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#1F5C50" text-anchor="middle">NO UNAPPROVED EXTERNAL SENDS</text><path d="M224,398 L964,398" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" /><path d="M586,348 L586,398" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" /><path d="M224,398 L224,418" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aht)"/><path d="M586,398 L586,418" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aht)"/><path d="M964,398 L964,418" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aht)"/><rect x="64" y="422" width="320" height="198" rx="10" fill="#f8f9fa" stroke="#dfe5ea" stroke-width="1.5" /><rect x="302" y="434" width="68" height="22" rx="11" fill="#1F5C50" stroke="#1F5C50" stroke-width="0" /><text x="336" y="449.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">BOT #2</text><text x="106" y="450" style="font-size:15.5px;font-weight:700;fill:#003366" >Evidence &amp; Radar</text><text x="82" y="470" style="font-size:12.5px;fill:#52585e" >Research &amp; live verification</text><path d="M82,484 L366,484" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" /><text x="82" y="508" style="font-size:12.5px;fill:#212529" >• Builds file-backed evidence-pack.md</text><text x="82" y="533" style="font-size:12.5px;fill:#212529" >• Verifies every external URL (HTTP 200)</text><text x="82" y="558" style="font-size:12.5px;fill:#212529" >• Separates first-hand vs reported claims</text><text x="82" y="583" style="font-size:12.5px;fill:#212529" >• Industry/X radar capped at Top 3 items</text><rect x="426" y="422" width="320" height="198" rx="10" fill="#f8f9fa" stroke="#dfe5ea" stroke-width="1.5" /><rect x="664" y="434" width="68" height="22" rx="11" fill="#1F5C50" stroke="#1F5C50" stroke-width="0" /><text x="698" y="449.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">BOT #3</text><text x="468" y="450" style="font-size:15.5px;font-weight:700;fill:#003366" >Draft &amp; Visuals</text><text x="444" y="470" style="font-size:12.5px;fill:#52585e" >Prose &amp; publication graphics</text><path d="M444,484 L728,484" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" /><text x="444" y="508" style="font-size:12.5px;fill:#212529" >• Hands off work by file path</text><text x="444" y="533" style="font-size:12.5px;fill:#212529" >• Keeps full drafts out of chat context</text><text x="444" y="558" style="font-size:12.5px;fill:#212529" >• Builds 2x site-matched SVG diagrams</text><text x="444" y="583" style="font-size:12.5px;fill:#212529" >• Generates text-free banner post-title</text><rect x="788" y="422" width="352" height="198" rx="10" fill="#f8f9fa" stroke="#dfe5ea" stroke-width="1.5" /><rect x="1058" y="434" width="68" height="22" rx="11" fill="#1F5C50" stroke="#1F5C50" stroke-width="0" /><text x="1092" y="449.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">BOT #4</text><text x="830" y="450" style="font-size:15.5px;font-weight:700;fill:#003366" >Review, Publish &amp; Growth</text><text x="806" y="470" style="font-size:12.5px;fill:#52585e" >Independent QC &amp; distribution</text><path d="M806,484 L1122,484" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" /><text x="806" y="508" style="font-size:12.5px;fill:#212529" >• Cross-model independent review</text><text x="806" y="533" style="font-size:12.5px;fill:#212529" >• YAML, link, table &amp; privacy-boundary scan</text><text x="806" y="558" style="font-size:12.5px;fill:#212529" >• Prepares X + LinkedIn promotion pack</text><text x="806" y="583" style="font-size:12.5px;fill:#212529" >• Runs Day 7 analytics traffic review</text><path d="M224,620 L224,678" fill="none" stroke="#1F5C50" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" marker-start="url(#aht)" marker-end="url(#aht)"/><path d="M586,620 L586,678" fill="none" stroke="#1F5C50" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" marker-start="url(#aht)" marker-end="url(#aht)"/><path d="M964,620 L964,678" fill="none" stroke="#1F5C50" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" marker-start="url(#aht)" marker-end="url(#aht)"/><rect x="286" y="640" width="268" height="24" rx="12" fill="#E6F1EE" stroke="#1F5C50" stroke-width="1.1"/><text x="420" y="656.5" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#1F5C50" text-anchor="middle">ALL 4 ROLES: READ RULES · WRITE FILES</text><rect x="40" y="684" width="1120" height="232" rx="12" fill="#ffffff" stroke="#1F5C50" stroke-width="1.8"/><text x="82" y="710" style="font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#1F5C50">EXTERNAL PERSISTENCE LAYER — SHARED EDITORIAL LIBRARY</text><text x="1140" y="710" style="font-size:12px;font-weight:600;fill:#52585e" text-anchor="end">Obsidian / Markdown vault · Google Drive · private Git repo</text><rect x="82" y="728" width="300" height="142" rx="10" fill="#f4f8f7" stroke="#cfdcd8" stroke-width="1.5"/><text x="100" y="755" style="font-size:15px;font-weight:700;fill:#003366">playbooks/</text><text x="100" y="775" style="font-size:12.5px;fill:#52585e">Rules and retrospectives</text><path d="M100,786 L364,786" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="100" y="808" style="font-size:12.5px;fill:#212529">• Editorial rules &amp; style guide</text><text x="100" y="830" style="font-size:12.5px;fill:#212529">• Promotion cadence</text><text x="100" y="852" style="font-size:12.5px;fill:#212529">• Retrospectives → new rules</text><rect x="458" y="728" width="300" height="142" rx="10" fill="#f4f8f7" stroke="#cfdcd8" stroke-width="1.5"/><text x="476" y="755" style="font-size:15px;font-weight:700;fill:#003366">drafts/&lt;slug&gt;/</text><text x="476" y="775" style="font-size:12.5px;fill:#52585e">Work in progress</text><path d="M476,786 L740,786" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="476" y="808" style="font-size:12.5px;fill:#212529">• evidence-pack.md &amp; gate.md</text><text x="476" y="830" style="font-size:12.5px;fill:#212529">• draft.md &amp; review-&lt;model&gt;.md</text><text x="476" y="852" style="font-size:12.5px;fill:#212529">• Working figures and assets</text><rect x="834" y="728" width="300" height="142" rx="10" fill="#f4f8f7" stroke="#cfdcd8" stroke-width="1.5"/><text x="852" y="755" style="font-size:15px;font-weight:700;fill:#003366">archive/&lt;slug&gt;/</text><text x="852" y="775" style="font-size:12.5px;fill:#52585e">Published record</text><path d="M852,786 L1116,786" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="852" y="808" style="font-size:12.5px;fill:#212529">• Final post &amp; social copy</text><text x="852" y="830" style="font-size:12.5px;fill:#212529">• Attribution ledger</text><text x="852" y="852" style="font-size:12.5px;fill:#212529">• Day 7 analytics &amp; post-mortem</text><path d="M386,792.0 L452,792.0" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aht)"/><path d="M762,792.0 L828,792.0" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aht)"/><text x="419.0" y="783.0" style="font-size:11px;font-weight:600;fill:#1F5C50" text-anchor="middle">feeds</text><text x="795.0" y="783.0" style="font-size:11px;font-weight:600;fill:#1F5C50" text-anchor="middle">after publish</text><path d="M984.0,870 L984.0,896 L232.0,896 L232.0,876" fill="none" stroke="#1F5C50" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" marker-end="url(#aht)"/><rect x="430" y="884" width="340" height="24" rx="12" fill="#E6F1EE" stroke="#1F5C50" stroke-width="1.1"/><text x="600" y="900.5" style="font-size:11.5px;font-weight:600;fill:#1F5C50" text-anchor="middle">Lessons &amp; Day 7 findings update the playbooks</text><text x="40" y="940" style="font-size:13px;fill:#52585e">Shared handoff layer: the External Persistence Layer holds playbooks, drafts, evidence, reviews, and archives. The public static-site repo receives published files only.</text><text class="emoji" x="84" y="174" style="font-size:16px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">👤</text><text class="emoji" x="454" y="174" style="font-size:16px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🧭</text><text class="emoji" x="82" y="450" style="font-size:15.5px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🔎</text><text class="emoji" x="444" y="450" style="font-size:15.5px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">✍️</text><text class="emoji" x="806" y="450" style="font-size:15.5px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🚀</text><text class="emoji" x="60" y="710" style="font-size:13px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🗂️</text><text class="emoji" x="630" y="172.5" style="font-size:15px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🤖</text><text class="emoji" x="278" y="450.5" style="font-size:15px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🤖</text><text class="emoji" x="640" y="450.5" style="font-size:15px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🤖</text><text class="emoji" x="1034" y="450.5" style="font-size:15px;font-family:'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'">🤖</text><path d="M738,236 L767,236 L767,664 L1150,664 L1150,680" fill="none" stroke="#1F5C50" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" marker-start="url(#aht)" marker-end="url(#aht)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <style>
+      text { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #212529; }
+      .emoji { font-family: 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#003366"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#005CAB"/></marker>
+    <marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#b8860b"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#1F5C50"/></marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="900" fill="#f8f9fa"/>
+
+  <!-- Header -->
+  <text x="40" y="46" style="font-size:21px;font-weight:700;fill:#003366">Figure 1 — 4-Bot Editorial Organization: Reporting &amp; Approval Topology</text>
+  <text x="40" y="72" style="font-size:14.5px;fill:#52585e">One reporting line through the Editor-in-Chief; parallel coordination in group chat; all human approvals in 1:1 chat.</text>
+
+  <!-- Row 1 Left: 1:1 Chat Lane -->
+  <rect x="40" y="98" width="720" height="198" rx="12" fill="#ffffff" stroke="#005CAB" stroke-width="1.6"/>
+  <text x="60" y="124" style="font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#005CAB">1:1 CHAT LANE — SINGLE REPORTING LINE</text>
+  <rect x="506" y="108" width="236" height="24" rx="12" fill="#e8f1fa"/>
+  <text x="624" y="124.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#005CAB" text-anchor="middle">APPROVAL CARDS SURFACE HERE</text>
+
+  <!-- Human Owner -->
+  <rect x="64" y="146" width="240" height="126" rx="10" fill="#eef2f5" stroke="#003366" stroke-width="1.8"/>
+  <text x="82" y="175" class="emoji" style="font-size:16px">👤</text>
+  <text x="108" y="174" style="font-size:16px;font-weight:700;fill:#003366">Human Owner</text>
+  <text x="84" y="196" style="font-size:13px;fill:#52585e">Final editorial authority</text>
+  <text x="84" y="222" style="font-size:12.5px;fill:#212529">• Approves Gate 1 outline sign-off</text>
+  <text x="84" y="241" style="font-size:12.5px;fill:#212529">• Approves Gate 2 publish</text>
+  <text x="84" y="260" style="font-size:12.5px;fill:#212529">• Approves Gate 3 exact Git diff</text>
+
+  <!-- Bidirectional arrow -->
+  <path d="M310,209 L426,209" fill="none" stroke="#003366" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <text x="368" y="197" style="font-size:12px;font-weight:600;fill:#003366" text-anchor="middle">Unified briefs</text>
+  <text x="368" y="228" style="font-size:12px;font-weight:600;fill:#003366" text-anchor="middle">&amp; approvals</text>
+
+  <!-- Bot #1: Editor-in-Chief -->
+  <rect x="434" y="146" width="304" height="126" rx="10" fill="#eef5fc" stroke="#003366" stroke-width="2"/>
+  <rect x="654" y="156" width="72" height="22" rx="11" fill="#003366"/>
+  <text x="690" y="171.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">BOT #1</text>
+  <text x="626" y="173" class="emoji" style="font-size:17px">🤖</text>
+  <text x="452" y="175" class="emoji" style="font-size:16px">🧭</text>
+  <text x="478" y="174" style="font-size:16px;font-weight:700;fill:#003366">Editor-in-Chief</text>
+  <text x="454" y="196" style="font-size:13px;fill:#005CAB;font-weight:600">Single Point of Contact &amp; Orchestrator</text>
+  <text x="454" y="222" style="font-size:12.5px;fill:#212529">• Owns Collect, Distill, Structure, Feedback</text>
+  <text x="454" y="241" style="font-size:12.5px;fill:#212529">• Resolves specialist overlap privately</text>
+  <text x="454" y="260" style="font-size:12.5px;fill:#212529">• Maintains exact model-version ledger</text>
+
+  <!-- Arrow to One-Way Targets -->
+  <path d="M760,209 L798,209" fill="none" stroke="#b8860b" stroke-width="2.2" marker-end="url(#aha)"/>
+
+  <!-- Row 1 Right: One-Way Targets (Human-Gated) -->
+  <rect x="804" y="98" width="356" height="198" rx="12" fill="#fdfaf0" stroke="#b8860b" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="822" y="124" style="font-size:12px;font-weight:700;letter-spacing:1.1px;fill:#9a6f08">ONE-WAY TARGETS (HUMAN-GATED)</text>
+
+  <rect x="822" y="138" width="320" height="44" rx="8" fill="#ffffff" stroke="#d4a72c" stroke-width="1.2"/>
+  <text x="836" y="157" style="font-size:13px;font-weight:700;fill:#003366">Public Blog Repo</text>
+  <text x="836" y="174" style="font-size:11.8px;fill:#52585e">Published <tspan class="mono">_posts/</tspan> &amp; <tspan class="mono">assets/</tspan> only (Gate 2)</text>
+
+  <rect x="822" y="190" width="320" height="44" rx="8" fill="#ffffff" stroke="#d4a72c" stroke-width="1.2"/>
+  <text x="836" y="209" style="font-size:13px;font-weight:700;fill:#003366">Runtime (Outside Git)</text>
+  <text x="836" y="226" style="font-size:11.8px;fill:#52585e">Bot profiles &amp; skills synced from tag (Gate 3)</text>
+
+  <rect x="822" y="242" width="320" height="44" rx="8" fill="#ffffff" stroke="#d4a72c" stroke-width="1.2"/>
+  <text x="836" y="261" style="font-size:13px;font-weight:700;fill:#003366">Public Blueprint Repo</text>
+  <text x="836" y="278" style="font-size:11.8px;fill:#52585e">Allowlist sanitized export · zero private history</text>
+
+  <!-- Left return line: Editor-in-Chief <-> Persistence Layer -->
+  <path d="M434,250 L418,250 L418,288 L18,288 L18,774 L36,774" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aht)"/>
+
+  <!-- Dispatch Down / Report Up Connector -->
+  <path d="M586,274 L586,344" fill="none" stroke="#1F5C50" stroke-width="2" marker-start="url(#aht)" marker-end="url(#aht)"/>
+  <rect x="472" y="302" width="228" height="26" rx="13" fill="#e6f2ef" stroke="#1F5C50" stroke-width="1.2"/>
+  <text x="586" y="319.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.8px;fill:#1F5C50" text-anchor="middle">DISPATCH DOWN · REPORT UP</text>
+
+  <!-- Row 2: Group Chat Coordination Lane -->
+  <rect x="40" y="348" width="1120" height="292" rx="12" fill="#ffffff" stroke="#1F5C50" stroke-width="1.6"/>
+  <text x="60" y="374" style="font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#1F5C50">GROUP CHAT COORDINATION LANE — THREE SPECIALIST BOTS</text>
+  <rect x="904" y="358" width="236" height="24" rx="12" fill="#e6f2ef"/>
+  <text x="1022" y="374.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#1F5C50" text-anchor="middle">NO EXTERNAL SENDS FROM HERE</text>
+
+  <!-- Branch arrows to 3 specialist bots -->
+  <path d="M586,348 L586,416" fill="none" stroke="#1F5C50" stroke-width="1.8" marker-end="url(#aht)"/>
+  <path d="M586,396 L232,396 L232,416" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aht)"/>
+  <path d="M586,396 L968,396 L968,416" fill="none" stroke="#1F5C50" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aht)"/>
+
+  <!-- Bot #2: Evidence & Radar -->
+  <rect x="64" y="420" width="336" height="200" rx="10" fill="#f8fafb" stroke="#ced4da" stroke-width="1.3"/>
+  <rect x="314" y="432" width="72" height="22" rx="11" fill="#1F5C50"/>
+  <text x="350" y="447.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">BOT #2</text>
+  <text x="286" y="449" class="emoji" style="font-size:17px">🤖</text>
+  <text x="80" y="451" class="emoji" style="font-size:16px">🔎</text>
+  <text x="104" y="450" style="font-size:16px;font-weight:700;fill:#003366">Evidence &amp; Radar</text>
+  <text x="82" y="472" style="font-size:13px;fill:#52585e">Research &amp; live verification</text>
+  <line x1="82" y1="484" x2="382" y2="484" stroke="#e9ecef" stroke-width="1"/>
+  <text x="82" y="508" style="font-size:12.5px;fill:#212529">• Builds file-backed <tspan class="mono">evidence-pack.md</tspan></text>
+  <text x="82" y="534" style="font-size:12.5px;fill:#212529">• Verifies every external URL (HTTP 200)</text>
+  <text x="82" y="560" style="font-size:12.5px;fill:#212529">• Separates first-hand vs reported claims</text>
+  <text x="82" y="586" style="font-size:12.5px;fill:#212529">• Industry radar capped at Top 3 items</text>
+
+  <!-- Bot #3: Draft & Visuals -->
+  <rect x="432" y="420" width="336" height="200" rx="10" fill="#f8fafb" stroke="#ced4da" stroke-width="1.3"/>
+  <rect x="682" y="432" width="72" height="22" rx="11" fill="#1F5C50"/>
+  <text x="718" y="447.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">BOT #3</text>
+  <text x="654" y="449" class="emoji" style="font-size:17px">🤖</text>
+  <text x="448" y="451" class="emoji" style="font-size:16px">✍️</text>
+  <text x="472" y="450" style="font-size:16px;font-weight:700;fill:#003366">Draft &amp; Visuals</text>
+  <text x="450" y="472" style="font-size:13px;fill:#52585e">Prose &amp; publication graphics</text>
+  <line x1="450" y1="484" x2="750" y2="484" stroke="#e9ecef" stroke-width="1"/>
+  <text x="450" y="508" style="font-size:12.5px;fill:#212529">• Dispatches CLIs by file path</text>
+  <text x="450" y="534" style="font-size:12.5px;fill:#212529">• Keeps full drafts out of chat context</text>
+  <text x="450" y="560" style="font-size:12.5px;fill:#212529">• Builds 2x site-matched SVG diagrams</text>
+  <text x="450" y="586" style="font-size:12.5px;fill:#212529">• Generates text-free banner post-title</text>
+
+  <!-- Bot #4: Review & Publish -->
+  <rect x="800" y="420" width="336" height="200" rx="10" fill="#f8fafb" stroke="#ced4da" stroke-width="1.3"/>
+  <rect x="1050" y="432" width="72" height="22" rx="11" fill="#1F5C50"/>
+  <text x="1086" y="447.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.6px;fill:#ffffff" text-anchor="middle">BOT #4</text>
+  <text x="1022" y="449" class="emoji" style="font-size:17px">🤖</text>
+  <text x="816" y="451" class="emoji" style="font-size:16px">🚀</text>
+  <text x="840" y="450" style="font-size:16px;font-weight:700;fill:#003366">Review &amp; Publish</text>
+  <text x="818" y="472" style="font-size:13px;fill:#52585e">Independent QC &amp; release gate</text>
+  <line x1="818" y1="484" x2="1118" y2="484" stroke="#e9ecef" stroke-width="1"/>
+  <text x="818" y="508" style="font-size:12.5px;fill:#212529">• Local privacy scan before dispatch</text>
+  <text x="818" y="534" style="font-size:12.5px;fill:#212529">• Cross-model independent review</text>
+  <text x="818" y="560" style="font-size:12.5px;fill:#212529">• YAML, link &amp; table verification</text>
+  <text x="818" y="586" style="font-size:12.5px;fill:#212529">• Gate 2 publish &amp; Gate 3 retro support</text>
+
+  <!-- Boundary Pill between Row 2 and Row 3 -->
+  <rect x="410" y="647" width="380" height="26" rx="13" fill="#e6f2ef" stroke="#1F5C50" stroke-width="1.2"/>
+  <text x="600" y="664.2" style="font-size:11.5px;font-weight:700;letter-spacing:0.7px;fill:#1F5C50" text-anchor="middle">READ TAGS · WRITE LAYER 3 · PROPOSE DIFFS</text>
+
+  <!-- Row 3 Left: Private Org Git Repo (SSOT Layers 1-2) -->
+  <rect x="40" y="682" width="544" height="184" rx="12" fill="#ffffff" stroke="#1F5C50" stroke-width="1.6"/>
+  <text x="58" y="709" class="emoji" style="font-size:15px">🗂️</text>
+  <text x="82" y="709" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#1F5C50">PRIVATE ORG GIT REPO</text>
+  <rect x="358" y="693" width="210" height="22" rx="11" fill="#e6f2ef"/>
+  <text x="463" y="708" style="font-size:11px;font-weight:700;letter-spacing:0.5px;fill:#1F5C50" text-anchor="middle">SSOT · LAYERS 1–2 · vX.Y.Z</text>
+
+  <rect x="58" y="728" width="246" height="90" rx="8" fill="#f8fafb" stroke="#dee2e6" stroke-width="1.2"/>
+  <text x="72" y="752" style="font-size:13.5px;font-weight:700;fill:#003366">Layer 1 · <tspan class="mono">roles/</tspan> &amp; <tspan class="mono">workflow/</tspan></text>
+  <text x="72" y="775" style="font-size:12px;fill:#52585e">Reusable org skeleton &amp; gates</text>
+  <text x="72" y="799" style="font-size:11.5px;font-weight:600;fill:#1F5C50">Major version bump</text>
+
+  <rect x="320" y="728" width="246" height="90" rx="8" fill="#f8fafb" stroke="#dee2e6" stroke-width="1.2"/>
+  <text x="334" y="752" style="font-size:13.5px;font-weight:700;fill:#003366">Layer 2 · <tspan class="mono">playbooks/</tspan> &amp; <tspan class="mono">skills/</tspan></text>
+  <text x="334" y="775" style="font-size:12px;fill:#52585e">Decoupled rules &amp; callable tools</text>
+  <text x="334" y="799" style="font-size:11.5px;font-weight:600;fill:#1F5C50">Minor bump · Patch for fixes/typos</text>
+
+  <text x="58" y="846" style="font-size:12px;fill:#52585e">Git tags + <tspan class="mono">CHANGELOG.md</tspan> · edited only via Gate 3 approved exact diff.</text>
+
+  <!-- Row 3 Right: Private Vault (SSOT Layer 3) -->
+  <rect x="616" y="682" width="544" height="184" rx="12" fill="#ffffff" stroke="#005CAB" stroke-width="1.6"/>
+  <text x="634" y="709" class="emoji" style="font-size:15px">📁</text>
+  <text x="658" y="709" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#005CAB">PRIVATE VAULT</text>
+  <rect x="926" y="693" width="218" height="22" rx="11" fill="#e8f1fa"/>
+  <text x="1035" y="708" style="font-size:11px;font-weight:700;letter-spacing:0.5px;fill:#005CAB" text-anchor="middle">SSOT · LAYER 3 · UNVERSIONED</text>
+
+  <rect x="634" y="728" width="246" height="90" rx="8" fill="#f8fafb" stroke="#dee2e6" stroke-width="1.2"/>
+  <text x="648" y="752" style="font-size:13.5px;font-weight:700;fill:#003366"><tspan class="mono">drafts/</tspan> → <tspan class="mono">archive/</tspan></text>
+  <text x="648" y="775" style="font-size:12px;fill:#52585e">Evidence, outline, drafts, reviews</text>
+  <text x="648" y="799" style="font-size:11.5px;font-weight:600;fill:#005CAB">Each post pins org vX.Y.Z at Collect</text>
+
+  <rect x="896" y="728" width="246" height="90" rx="8" fill="#f8fafb" stroke="#dee2e6" stroke-width="1.2"/>
+  <text x="910" y="752" style="font-size:13.5px;font-weight:700;fill:#003366">Pointer link → Org Repo</text>
+  <text x="910" y="775" style="font-size:12px;fill:#52585e">Zero duplicated rules in vault</text>
+  <text x="910" y="799" style="font-size:11.5px;font-weight:600;fill:#005CAB">Post-mortem lessons feed Gate 3</text>
+
+  <text x="634" y="846" style="font-size:12px;fill:#52585e">Bots write per-post working files here; <tspan class="mono">archive/</tspan> frozen after Gate 2 publish.</text>
+</svg>
