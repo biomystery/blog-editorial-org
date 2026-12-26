@@ -13,6 +13,14 @@ This blueprint is platform-agnostic and requires no SSH and no local coding CLI.
 4. **Fixes.** Record findings in `review-<model>.md`. Do not edit `draft.md` directly during review.
 5. **1:1 human publish approval.**
 
+## Pre-review hard gates
+
+Run these before the draft is packaged for review. Any failure blocks the handoff to Gate 2.
+
+- [ ] **Canonical Facts anchor table.** `notes/evidence-pack.md` starts with a 5–8 row Canonical Facts anchor table. Every number, version, date, and fact in the draft, figures, and promotion copy is checked against this single reference.
+- [ ] **Full visual asset sync and QC.** After any change to the core architecture or terminology, re-render every affected PNG, its editable `.svg` source, and `x-promo-card.png` before review. Inspect each image visually and confirm: zero edge crossings, zero text overflow, zero redline terms, strictly ascending Figure numbering, and English-only role names in the public `contributions:`.
+- [ ] **Controlled tags and working layout.** Tags follow the controlled tag list in section 3 below. Each post's private working folder uses the three-subfolder layout: `assets/` (figure sources and working images), `notes/` (evidence pack, outline, reviews, and other notes), and `promo/` (promotion drafts such as `x-post.md` and `linkedin-post.md`).
+
 ## Reviewer independence
 
 - [ ] Local privacy scan and redaction happened **before** the external review.
@@ -46,7 +54,7 @@ This blueprint is platform-agnostic and requires no SSH and no local coding CLI.
 - [ ] Table captions sit below their tables.
 - [ ] Copyable prompts and commands are in fenced code blocks.
 - [ ] `permalink` matches the title slug.
-- [ ] Tags come from the site's existing tags; no extra categories were added.
+- [ ] Tags come from the site's small, fixed controlled tag list (at most 3 tags per post); no orphan tags outside that list and no extra categories were added.
 - [ ] Front-matter YAML parses cleanly. Bot #4 checks this before dispatch.
 - [ ] Body length is within the agreed budget (typically 1,200–1,600 words for project write-ups).
 

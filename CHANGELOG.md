@@ -4,6 +4,13 @@ Organization versions describe the editorial blueprint itself: gates, roles, pla
 
 New releases use three-part `vX.Y.Z` tags. The earlier entries below were first recorded with two-part labels; `v1.0` corresponds to `v1.0.0`, and `v2.0` corresponds to `v2.0.0`.
 
+## v2.1.0 — 2026-12-26
+
+Minor release: Layer 2 checklist update and figure caption alignment, approved after the post-publish Gate 3 retrospective.
+
+- Added three pre-review hard gates to [workflow/02-pre-publish-checklist.md](workflow/02-pre-publish-checklist.md): a 5–8 row Canonical Facts anchor table at the top of `notes/evidence-pack.md`; full visual asset sync and QC after any core architecture or terminology change (re-render affected PNGs, editable `.svg` sources, and `x-promo-card.png`, then visually verify zero edge crossings, zero text overflow, zero redline terms, strictly ascending Figure numbering, and English-only role names in public `contributions:`); and a controlled tag list (at most 3 tags per post, no orphan tags) together with the three-subfolder per-post working layout (`assets/`, `notes/`, `promo/`).
+- Aligned the Figure 1 and Figure 2 captions in [README.md](README.md) and [ARCHITECTURE.md](ARCHITECTURE.md) with the updated diagrams: dual-repo SSOT (Private Org Git Repo for Layers 1–2, Private Vault for Layer 3) and `vX.Y.Z` tags with Gate 3 exact-diff approval and one-way deploy.
+
 ## v2.0.0 — 2026-12-25
 
 Formalized 3-gate editorial organization blueprint.

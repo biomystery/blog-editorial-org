@@ -43,13 +43,13 @@ It may also review `outline.md` at Gate 1, optionally, under the same isolation.
 
 ![4-bot editorial organization: reporting and approval topology](docs/org-architecture.png)
 
-*Reporting and approval topology: the human owner works with one Editor-in-Chief; the three specialists coordinate in the group chat and report up; all roles read rules from and write files to the External Persistence Layer (Shared Editorial Library); external targets are reached only after human approval. Editable source: [docs/org-architecture.svg](docs/org-architecture.svg).*
+*Reporting and approval topology: the human owner works with one Editor-in-Chief; the three specialists coordinate in the group chat and report up; all roles read tagged rules from the Private Org Git Repo (Layers 1–2 SSOT, `vX.Y.Z`) and write per-post files to the Private Vault (Layer 3 SSOT); one-way targets are reached only after human approval. Editable source: [docs/org-architecture.svg](docs/org-architecture.svg).*
 
 ### Standard editorial workflow
 
 ![Collect-to-feedback editorial pipeline, three human gates, and stateless external reviewer](docs/editorial-pipeline.png)
 
-*Seven stages: Collect → Distill → Structure → Draft & Illustrate → Independent Review → Publish → Feedback. Gate 1 finalizes `outline.md` before drafting. Gate 2 runs a local privacy scan, then a stateless External Reviewer, then 1:1 publish approval. Gate 3 is the post-publish retrospective and evolution gate: approved playbook or skill changes bump the organization version (`v1` → `v2`). Optional distribution is not a gate. Editable sources: [docs/editorial-pipeline.svg](docs/editorial-pipeline.svg) and [docs/editorial-workflow.svg](docs/editorial-workflow.svg).*
+*Seven stages: Collect → Distill → Structure → Draft & Illustrate → Independent Review → Publish → Feedback. Gate 1 finalizes `outline.md` before drafting. Gate 2 runs a local privacy scan, then a stateless External Reviewer, then 1:1 publish approval. Gate 3 is the post-publish retrospective and evolution gate: the owner approves the exact Git diff, and approved playbook or skill changes are committed and tagged `vX.Y.Z`, then deployed one-way to runtime. Optional distribution is not a gate. Editable sources: [docs/editorial-pipeline.svg](docs/editorial-pipeline.svg) and [docs/editorial-workflow.svg](docs/editorial-workflow.svg).*
 
 ## Reporting and approval topology
 

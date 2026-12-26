@@ -6,7 +6,7 @@ This document explains the design decisions behind the 4-bot editorial organizat
 
 ![4-bot editorial organization: reporting and approval topology](docs/org-architecture.png)
 
-*Figure A. Reporting and approval topology, including the External Persistence Layer ([SVG source](docs/org-architecture.svg)).*
+*Figure A. Reporting and approval topology across the dual-repo SSOT: the Private Org Git Repo (Layers 1–2, `vX.Y.Z`) and the Private Vault (Layer 3, unversioned) ([SVG source](docs/org-architecture.svg)).*
 
 ![Collect-to-feedback editorial pipeline, three human gates, and stateless external reviewer](docs/editorial-pipeline.png)
 
