@@ -2,11 +2,13 @@
 
 A small multi-agent **blog editorial organization**: four bots, one human owner, and a set of explicit gates that decide what gets drafted, reviewed, published, and promoted.
 
-This repository packages the roles, reporting lines, workflow checklists, templates, and diagram skill used to run a personal technical blog (a static site such as GitHub Pages) plus X and LinkedIn distribution. Everything here is a sanitized template: private paths, hostnames, account names, and identifiers are replaced with placeholders such as `<PRIVATE_VAULT_DIR>`, `<PUBLIC_BLOG_REPO>`, `<REMOTE_WORKSTATION>`, `<ANALYTICS_URL>`, and `<X_HANDLE>`.
+This repository packages the roles, reporting lines, workflow checklists, templates, and diagram skill used to run a personal technical blog (a static site such as GitHub Pages) plus X and LinkedIn distribution. Everything here is a sanitized template: private paths, hostnames, account names, and identifiers are replaced with placeholders such as `<EDITORIAL_LIBRARY>`, `<PUBLIC_BLOG_REPO>`, `<REMOTE_WORKSTATION>`, `<ANALYTICS_URL>`, and `<X_HANDLE>`.
 
 ## The core idea
 
 > A multi-bot editorial team works well not because it has many bots, but because roles are few and clear, writing and review are separated, there is a single reporting outlet to the human owner, and every external publishing action is approved by a human.
+>
+> Anyone comfortable working in an agentic style can run this setup alone: four clear roles, one reporting line, separate writing and review, human approval gates, and an external persistence layer that keeps the team's memory outside any single chat or model vendor.
 
 ## The four roles
 
@@ -29,13 +31,13 @@ Consider a fifth bot only when the workload genuinely changes shape, for example
 
 ![4-bot editorial organization: reporting and approval topology](docs/org-architecture.png)
 
-*Reporting and approval topology: the human owner works with one Editor-in-Chief; the three specialists coordinate in the group chat and report up; external targets are reached only after human approval. Editable source: [docs/org-architecture.svg](docs/org-architecture.svg).*
+*Reporting and approval topology: the human owner works with one Editor-in-Chief; the three specialists coordinate in the group chat and report up; all roles read rules from and write files to the External Persistence Layer (Shared Editorial Library); external targets are reached only after human approval. Editable source: [docs/org-architecture.svg](docs/org-architecture.svg).*
 
 ### Standard editorial workflow
 
 ![Collect-to-feedback editorial pipeline and trust boundaries](docs/editorial-workflow.png)
 
-*Collect → Distill → Structure → pre-draft gate → Draft & Illustrate → independent cross-model review → publish → X / LinkedIn promotion → Day 7 feedback, with three human gates and the private vault vs. public repository boundary. Editable source: [docs/editorial-workflow.svg](docs/editorial-workflow.svg).*
+*Collect → Distill → Structure → pre-draft gate → Draft & Illustrate → independent cross-model review → publish → X / LinkedIn promotion → Day 7 feedback, with three human gates, the External Persistence Layer (playbooks, drafts, archive) and its lessons loop, and the private library vs. public repository boundary. Editable source: [docs/editorial-workflow.svg](docs/editorial-workflow.svg).*
 
 ## Reporting and approval topology
 
@@ -51,7 +53,13 @@ flowchart TD
     RG["Reviewer & Growth"]
     Group{{"Group chat<br/>parallel coordination"}}
     DM{{"1:1 chat with owner<br/>approvals and external actions"}}
-    Vault[("<PRIVATE_VAULT_DIR><br/>drafts, evidence, reviews")]
+    subgraph Library["External Persistence Layer — Shared Editorial Library (Obsidian Vault / Google Drive / Private Git)"]
+        PB["playbooks/<br/>rules, style, cadence, retrospectives"]
+        DR["drafts/&lt;slug&gt;/<br/>idea inbox, evidence, drafts, reviews"]
+        AR["archive/&lt;slug&gt;/<br/>published copy, social copy,<br/>attribution, Day 7 analytics, lessons"]
+        PB -->|"feeds"| DR -->|"after publish"| AR
+        AR -.->|"lessons & Day 7 findings"| PB
+    end
     Public[("<PUBLIC_BLOG_REPO><br/>published posts and assets only")]
     Ext["X / LinkedIn / live site"]
 
@@ -64,9 +72,10 @@ flowchart TD
     ER -->|"reports"| EIC
     WV -->|"reports"| EIC
     RG -->|"reports"| EIC
-    ER --> Vault
-    WV --> Vault
-    RG --> Vault
+    ER <-->|"read rules / write files"| DR
+    WV <-->|"read rules / write files"| DR
+    RG <-->|"read rules / write files"| DR
+    EIC -->|"approved rule changes"| PB
     RG -.->|"only after owner approval"| Public
     RG -.->|"only after owner approval"| Ext
 ```
@@ -81,13 +90,25 @@ flowchart TD
 ## Quick start
 
 1. Create four agents (or four system prompts) from the files in [`roles/`](roles/). Give each one its reporting line: the three specialists report to the Editor-in-Chief.
-2. Choose a private working location, `<PRIVATE_VAULT_DIR>/Blog drafts/<slug>/`, and a public site repository, `<PUBLIC_BLOG_REPO>`. Keep them separate.
+2. Set up the External Persistence Layer using [`templates/editorial-library-structure.md`](templates/editorial-library-structure.md): a private `<EDITORIAL_LIBRARY>` with `playbooks/`, `drafts/`, and `archive/`, stored in an Obsidian / Markdown vault, Google Drive, or a private Git repo. Keep it separate from the public site repository, `<PUBLIC_BLOG_REPO>`.
 3. For each post, create `<slug>/` and have Evidence & Radar fill in [`templates/evidence-pack.template.md`](templates/evidence-pack.template.md).
 4. Run the [pre-draft gate](workflow/01-pre-draft-gate.md) with the owner.
 5. Writer & Visuals drafts and illustrates; Reviewer & Growth reviews with a different model against the [pre-publish checklist](workflow/02-pre-publish-checklist.md).
 6. The Editor-in-Chief presents the draft, figures, and promotion copy to the owner in the 1:1 chat. Publish only after approval.
 7. Prepare X and LinkedIn copy from the [templates](templates/) and follow the [promotion cadence](workflow/03-promotion-cadence.md).
 8. After publishing, run [post-publish hygiene](workflow/04-post-publish-hygiene.md).
+
+## External Persistence Layer (Shared Editorial Library)
+
+Bot chats are temporary, and models change. The editorial library keeps the team's durable memory in ordinary files, independent of any chat session or model vendor:
+
+| Bucket | Holds |
+|---|---|
+| `playbooks/` | Editorial rules, style guide, promotion cadence, diagram standards, and retrospectives that turn failures into rules |
+| `drafts/<slug>/` | Idea inbox, gate record, `evidence-pack.md`, `draft.md`, independent `review-<model>.md` files, promotion drafts, working assets |
+| `archive/<slug>/` | Final published copy, social copy, attribution ledger, revision notes, Day 7 analytics, and post-mortem lessons |
+
+Day 7 findings and post-mortems flow back into `playbooks/`, so each post leaves the team with better rules. Layout and conventions: [`templates/editorial-library-structure.md`](templates/editorial-library-structure.md).
 
 ## Promotion flow
 
@@ -120,6 +141,7 @@ Details: [workflow/03-promotion-cadence.md](workflow/03-promotion-cadence.md).
 │   ├── 03-promotion-cadence.md
 │   └── 04-post-publish-hygiene.md
 ├── templates/
+│   ├── editorial-library-structure.md External Persistence Layer layout
 │   ├── evidence-pack.template.md
 │   ├── post-frontmatter.template.yaml
 │   ├── x-post.template.md
@@ -127,8 +149,8 @@ Details: [workflow/03-promotion-cadence.md](workflow/03-promotion-cadence.md).
 ├── skills/
 │   └── blog-vector-diagrams/SKILL.md  Site-matched 2x SVG diagram skill
 ├── docs/
-│   ├── org-architecture.png/.svg     Reporting and approval topology (2x)
-│   └── editorial-workflow.png/.svg   Collect-to-feedback pipeline (2x)
+│   ├── org-architecture.png/.svg     Reporting, approval, and persistence topology (2x)
+│   └── editorial-workflow.png/.svg   Collect-to-feedback pipeline and library loop (2x)
 ├── LICENSE                           MIT
 └── .gitignore
 ```

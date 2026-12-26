@@ -6,11 +6,11 @@ This document explains the design decisions behind the 4-bot editorial organizat
 
 ![4-bot editorial organization: reporting and approval topology](docs/org-architecture.png)
 
-*Figure A. Reporting and approval topology ([SVG source](docs/org-architecture.svg)).*
+*Figure A. Reporting and approval topology, including the External Persistence Layer ([SVG source](docs/org-architecture.svg)).*
 
 ![Collect-to-feedback editorial pipeline and trust boundaries](docs/editorial-workflow.png)
 
-*Figure B. Standard editorial workflow with human gates and the private / public boundary ([SVG source](docs/editorial-workflow.svg)).*
+*Figure B. Standard editorial workflow with human gates, the External Persistence Layer and its lessons loop, and the private / public boundary ([SVG source](docs/editorial-workflow.svg)).*
 
 ## 1. Single point of contact
 
@@ -32,12 +32,22 @@ flowchart TD
     WV["Writer & Visuals"]
     RG["Reviewer & Growth"]
     Owner <-->|"1:1 chat: briefs, decisions, approvals"| EIC
+    subgraph Library["External Persistence Layer — Shared Editorial Library (Obsidian Vault / Google Drive / Private Git)"]
+        PB["playbooks/"]
+        DR["drafts/&lt;slug&gt;/"]
+        AR["archive/&lt;slug&gt;/"]
+        PB -->|"feeds"| DR -->|"after publish"| AR
+        AR -.->|"lessons & Day 7 findings"| PB
+    end
     EIC -->|"dispatch"| ER
     EIC -->|"dispatch"| WV
     EIC -->|"dispatch"| RG
     ER -->|"report"| EIC
     WV -->|"draft + figures"| RG
     RG -->|"review + promotion pack"| EIC
+    ER <-.->|"files"| DR
+    WV <-.->|"files"| DR
+    RG <-.->|"files"| DR
 ```
 
 ## 2. Group chat vs. 1:1 chat
@@ -49,12 +59,15 @@ flowchart TD
 
 **Why:** approval and confirmation prompts may not surface inside group chats. Anything that needs the owner's decision, or that sends something outside the private workspace, is closed out in the 1:1 chat.
 
-## 3. Private prep vault vs. public site repository
+## 3. External Persistence Layer (Shared Editorial Library) vs. public site repository
+
+The **External Persistence Layer** is a first-class architectural layer: a private, file-backed editorial library that decouples durable team memory from ephemeral bot chats and from any specific model vendor. It can be stored in an Obsidian / Markdown vault, Google Drive, or a private Git repository; only the folder conventions matter.
 
 | Location | Holds | Never holds |
 |---|---|---|
-| `<PRIVATE_VAULT_DIR>/Blog drafts/<slug>/` | Outlines, `evidence-pack.md`, `draft.md`, review files, figure sources, working images, `x-post.md`, `linkedin-post.md` | — |
-| `<PRIVATE_VAULT_DIR>/Blog drafts/published/<slug>/` | The same folder, moved here only after the post is live | Unpublished work |
+| `<EDITORIAL_LIBRARY>/playbooks/` | Editorial rules, style guide, promotion cadence, diagram standards, retrospectives | Secrets or credentials |
+| `<EDITORIAL_LIBRARY>/drafts/<slug>/` | Idea inbox entries, gate record, `evidence-pack.md`, `draft.md`, review files, figure sources, working images, `x-post.md`, `linkedin-post.md` | — |
+| `<EDITORIAL_LIBRARY>/archive/<slug>/` | The draft folder, moved here only after the post is live, plus attribution ledger, Day 7 analytics, and post-mortem lessons | Unpublished work |
 | `<PUBLIC_BLOG_REPO>` (e.g. a GitHub Pages repo) | Published `_posts/` and `assets/posts/<slug>/` only | Drafts, outlines, evidence packs, reviews, promotion drafts, working assets |
 
 **Why:** draft material committed to a public repository is public even if it is deleted later, because git history keeps it. Keeping prep private also keeps internal notes, paths, and unfinished claims out of the published site.
@@ -62,13 +75,17 @@ flowchart TD
 Practical notes:
 
 - Publish-ready Markdown must not contain vault-only syntax (for example Obsidian `![[...]]` embeds) or private paths.
-- If the private vault syncs through a cloud file service, writes made over SSH can lag before they reach the owner's other devices. When sending a draft for review on a phone, attach the `.md` file in chat as well as saving it in the vault.
+- **Why external:** chat context decays between sessions, and a team may switch or mix models. Files let any role, on any model, resume work and let reviewers audit each handoff.
+- **Feedback loop:** Day 7 analytics and post-mortems are saved in `archive/<slug>/`. Lessons that should change team behavior become retrospectives, and owner-approved changes update `playbooks/`.
+- Layout and conventions: [templates/editorial-library-structure.md](templates/editorial-library-structure.md).
+- If the library syncs through a cloud file service, writes made over SSH can lag before they reach the owner's other devices. When sending a draft for review on a phone, attach the `.md` file in chat as well as saving it in the vault.
 
 ## 3.1 End-to-end workflow (Mermaid)
 
 ```mermaid
 flowchart TD
-    subgraph Private["Private vault: &lt;PRIVATE_VAULT_DIR&gt;/Blog drafts/&lt;slug&gt;/"]
+    PLAY[("playbooks/")]
+    subgraph Private["External Persistence Layer: &lt;EDITORIAL_LIBRARY&gt;/drafts/&lt;slug&gt;/"]
         C["1 Collect"] --> D["2 Distill"] --> S["3 Structure<br/>evidence pack, reader + promise, outline"]
         S --> G1{{"Human gate 1<br/>Pre-draft 3-item lock"}}
         G1 --> DR["4 Draft & Illustrate"] --> RV["5 Independent cross-model review"]
@@ -82,6 +99,11 @@ flowchart TD
     end
     G2 --> PB
     FB -.->|"next cycle"| C
+    ARCV[("archive/&lt;slug&gt;/")]
+    PLAY -->|"rules"| S
+    PLAY -->|"rules"| RV
+    PB -.->|"move to archive after publish"| ARCV
+    FB -.->|"Day 7 findings & post-mortem"| PLAY
 ```
 
 ## 4. Writer / reviewer separation
@@ -125,7 +147,7 @@ Published content and this repository describe **patterns, decisions, and lesson
 - private paths, hostnames, private network domains, vault identifiers, SSH key paths, tokens, or API keys;
 - internal agent or chat identifiers.
 
-Use placeholders such as `<PRIVATE_VAULT_DIR>`, `<PUBLIC_BLOG_REPO>`, `<REMOTE_WORKSTATION>`, `<ANALYTICS_URL>`, and `<X_HANDLE>`.
+Use placeholders such as `<EDITORIAL_LIBRARY>`, `<PUBLIC_BLOG_REPO>`, `<REMOTE_WORKSTATION>`, `<ANALYTICS_URL>`, and `<X_HANDLE>`.
 
 ## 9. Promotion flow (Mermaid)
 

@@ -18,7 +18,7 @@ Report directly to the Editor-in-Chief. Hand completed drafts and figures to the
    - Write like a research article.
    - Keep first-hand experience separate from external reports.
    - Match safety and capability claims strictly to verified code and data.
-3. **Private prep only.** Save `draft.md`, figure sources, and working images in `<PRIVATE_VAULT_DIR>/Blog drafts/<slug>/`.
+3. **Private prep only.** Save `draft.md`, figure sources, and working images in `<EDITORIAL_LIBRARY>/drafts/<slug>/`.
    - Never put vault-only syntax (such as Obsidian `![[...]]`) or vault-only paths in publish-ready Markdown.
    - The banner belongs only in front-matter `image:`; never duplicate it in the body.
 4. **Attribution.** Prepare front-matter `contributions:` listing the exact role, agent / model name, and exact version for every contributor, with **Figures** and **Banner** attributed separately. Never guess a version; ask the owner through the Editor-in-Chief.

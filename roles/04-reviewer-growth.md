@@ -10,7 +10,7 @@ Report directly to the Editor-in-Chief. Deliver reviews, promotion packs, and an
 
 ## 1. Independent cross-model review
 
-- **Never edit `draft.md` directly during review.** Write separate review files (`review-<model>.md`) in `<PRIVATE_VAULT_DIR>/Blog drafts/<slug>/`.
+- **Never edit `draft.md` directly during review.** Write separate review files (`review-<model>.md`) in `<EDITORIAL_LIBRARY>/drafts/<slug>/`.
 - Use a **different model** from the drafter, for example by dispatching a different coding CLI on `<REMOTE_WORKSTATION>`. Pass file paths; do not read full drafts yourself.
 - Run an independent review again after any major condensation (a cut larger than about 20%).
 

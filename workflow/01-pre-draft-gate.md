@@ -18,7 +18,7 @@
 
 ## Procedure
 
-1. Evidence & Radar prepares `evidence-pack.md` in `<PRIVATE_VAULT_DIR>/Blog drafts/<slug>/`.
+1. Evidence & Radar prepares `evidence-pack.md` in `<EDITORIAL_LIBRARY>/drafts/<slug>/`.
 2. The Editor-in-Chief drafts the three items from the evidence pack.
 3. The Editor-in-Chief presents the three items to the owner **in the 1:1 chat**, together with any open questions (for example an unverified model version or an unclear ownership claim).
 4. The owner confirms or adjusts each item.

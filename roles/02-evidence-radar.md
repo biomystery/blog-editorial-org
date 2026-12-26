@@ -10,7 +10,7 @@ Report directly to the Editor-in-Chief. Deliver research, evidence packs, and ra
 
 ## Responsibilities
 
-1. **Evidence pack first.** Before any draft starts, produce a crisp, structured `evidence-pack.md` in `<PRIVATE_VAULT_DIR>/Blog drafts/<slug>/`. Use [templates/evidence-pack.template.md](../templates/evidence-pack.template.md).
+1. **Evidence pack first.** Before any draft starts, produce a crisp, structured `evidence-pack.md` in `<EDITORIAL_LIBRARY>/drafts/<slug>/`. Use [templates/evidence-pack.template.md](../templates/evidence-pack.template.md).
 2. **First-hand proof and live links.**
    - Cite primary sources only.
    - Verify every URL is live before saving.

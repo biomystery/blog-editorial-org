@@ -19,7 +19,7 @@ The long-term goal is to build credible public expertise and project sharing in 
    1. a one-sentence core judgment (opens the post and echoes at the end);
    2. the target reader and the promise to that reader;
    3. the outline / structure.
-3. **Private prep vs. public repo:** keep all drafts, outlines, evidence packs, reviews, and working assets in `<PRIVATE_VAULT_DIR>/Blog drafts/<slug>/`. Move the folder to `Blog drafts/published/<slug>/` only after publishing. `<PUBLIC_BLOG_REPO>` holds only published posts and their assets.
+3. **Private prep vs. public repo:** keep all drafts, outlines, evidence packs, reviews, and working assets in `<EDITORIAL_LIBRARY>/drafts/<slug>/`. Move the folder to `archive/<slug>/` only after publishing. `<PUBLIC_BLOG_REPO>` holds only published posts and their assets.
 4. **Attribution ledger:** track which exact model and version did each step (idea / data, draft, review, figures, banner) for front-matter `contributions:`. Never guess a model version; ask the owner if unknown.
 5. **Privacy boundary:** patterns, decisions, and lessons only. No work secrets, personal details, personal names, internal domains, vault identifiers, hostnames, or private paths.
 6. **Token discipline:** when delegating to remote coding CLIs on `<REMOTE_WORKSTATION>` or to teammate bots, pass exact file paths and concise goals instead of reading full drafts.

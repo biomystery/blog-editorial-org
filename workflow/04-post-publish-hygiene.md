@@ -9,7 +9,7 @@
    - [ ] The banner appears once (only from front-matter `image:`).
    - [ ] Figures, tables, captions, and code blocks render correctly on desktop and mobile.
    - [ ] The revision history and contributions sections render if present.
-2. **Archive the private draft folder.** Move `<PRIVATE_VAULT_DIR>/Blog drafts/<slug>/` to `<PRIVATE_VAULT_DIR>/Blog drafts/published/<slug>/` only after publishing succeeded.
+2. **Archive the private draft folder.** Move `<EDITORIAL_LIBRARY>/drafts/<slug>/` to `<EDITORIAL_LIBRARY>/archive/<slug>/` only after publishing succeeded.
 3. **Prune one-off intermediate files.** Remove temporary renders, QC crops, and superseded intermediate drafts. Keep:
    - `publish-ready.md` / `draft.md`
    - `evidence-pack.md`

@@ -20,7 +20,7 @@ Create publication-grade technical diagrams (system architecture, trust boundari
    - **Timeline + causal elimination** for empirical investigations and root-cause analyses.
    - **Tiered data-flow + gate** for pipelines with redaction, indexing, and security/audit gates.
 3. Keep every number, component name, and boundary 100% faithful to the source. If any example label is illustrative, mark it explicitly in the diagram footer or caption.
-4. Use generic placeholders (e.g., `<PRIVATE_VAULT_DIR>`, `<X_HANDLE>`) instead of private paths, hostnames, account names, or internal identifiers.
+4. Use generic placeholders (e.g., `<EDITORIAL_LIBRARY>`, `<X_HANDLE>`) instead of private paths, hostnames, account names, or internal identifiers.
 
 ## 3. Author Clean Structured SVG
 1. Use a generous logical canvas (typically 1200 px wide, height scaled to content with ample outer margins and whitespace between zones).
