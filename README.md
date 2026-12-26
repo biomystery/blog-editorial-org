@@ -19,12 +19,6 @@ This repository packages the roles, reporting lines, workflow checklists, templa
 | 3 | [Writer & Visuals](roles/03-writer-visuals.md) | `draft.md`; architecture / sequence diagrams; banner; promo cards | Does not start before the pre-draft gate; 1,200–1,600 body words; never self-approves |
 | 4 | [Reviewer & Growth](roles/04-reviewer-growth.md) | Independent cross-model review; publishing prep; X + LinkedIn packs; analytics feedback | Writes separate review files; publishes and posts only after the owner's explicit approval |
 
-### Why four, not six to eight?
-
-The four roles map one-to-one onto the workflow stages: research, drafting and illustration, review and distribution, and editorial coordination. Splitting illustration or social promotion into separate bots adds handoffs without adding independence. Review and growth sit with one role because they happen at different times (before launch vs. after launch) and share the same "does this match the published text?" check.
-
-Consider a fifth bot only when the workload genuinely changes shape, for example a separate high-frequency vertical column that needs daily paper and news tracking, or video / podcast production.
-
 ## Diagrams
 
 ### Organization architecture
