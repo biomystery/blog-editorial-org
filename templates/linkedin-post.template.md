@@ -26,6 +26,9 @@ Scheduled time confirmed by owner: <date/time or pending>
 
 ## Checks
 
+- [ ] Post is high-signal enough for LinkedIn (curated, not every blog post)
+- [ ] Uses a natural governance / production-engineering bridge for technical leaders; no forced tie-in
+
 - [ ] Blank lines separate paragraphs and bullets
 - [ ] Link is on its own line
 - [ ] Claims match the reviewed, published post (watch for wording softened during review)

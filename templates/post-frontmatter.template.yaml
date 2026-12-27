@@ -4,9 +4,9 @@
 # contributions: and revisions: are rendered only if the post layout supports them.
 layout: post
 title: "<Post title>"
-date: YYYY-MM-DD HH:MM:SS -0000
+date: YYYY-MM-DD HH:MM:SS -0000   # must match the actual publish date
 permalink: /<title-slug>/
-tags: [<existing-site-tag>, <existing-site-tag>]
+tags: [<up to 3 from the owner's controlled tag list>]
 image: /assets/posts/<slug>/banner.png   # text-free 3.6:1 banner; do not repeat it in the body
 description: "<One- or two-sentence summary.>"
 
@@ -22,7 +22,8 @@ contributions:
   - role: "Banner"
     name: "<Model or tool name exact version>"
 
-# Optional. Append an entry whenever a published post is updated.
+# Optional. Append an entry only for a substantive update (content, thesis, figures/banner,
+# or factual corrections). Skip minor cosmetic polish (typos, icons, link styling, punctuation).
 # Rendered as a collapsible revision history if the post layout supports it.
 revisions:
   - version: "1.0"

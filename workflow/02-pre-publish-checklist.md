@@ -19,7 +19,7 @@ Run these before the draft is packaged for review. Any failure blocks the handof
 
 - [ ] **Canonical Facts anchor table.** `notes/evidence-pack.md` starts with a 5–8 row Canonical Facts anchor table. Every number, version, date, and fact in the draft, figures, and promotion copy is checked against this single reference.
 - [ ] **Full visual asset sync and QC.** After any change to the core architecture or terminology, re-render every affected PNG, its editable `.svg` source, and `x-promo-card.png` before review. Inspect each image visually and confirm: zero edge crossings, zero text overflow, zero redline terms, strictly ascending Figure numbering, and English-only role names in the public `contributions:`.
-- [ ] **Controlled tags and working layout.** Tags follow the controlled tag list in section 3 below. Each post's private working folder uses the three-subfolder layout: `assets/` (figure sources and working images), `notes/` (evidence pack, outline, reviews, and other notes), and `promo/` (promotion drafts such as `x-post.md` and `linkedin-post.md`).
+- [ ] **Controlled tags and working layout.** Tags follow the controlled tag list in section 3 below. Each post's private working folder uses the three-subfolder layout: `assets/` (figure sources and working images), `notes/` (gate record, evidence pack, working drafts, reviews, specs, post-mortem). Only `outline.md` and `publish-ready.md` sit at the folder root, and `promo/` (promotion drafts such as `x-post.md` and `linkedin-post.md`).
 
 ## Reviewer independence
 
@@ -46,15 +46,18 @@ Run these before the draft is packaged for review. Any failure blocks the handof
 ## 3. Figures, tables, and formatting
 
 - [ ] Figures and tables match the body text and numbers.
+- [ ] Every figure and table is referenced in the main text with a concise, academic-paper-style inline citation (for example `(Figure 1)`, `in Table 1`, or `as shown in Figure 2`), placed inside an existing sentence with no extra filler or introductory sentence, in order of appearance.
 - [ ] Figure numbering is consistent within the post.
 - [ ] Architecture / sequence diagrams are present where the post explains a system or human–agent flow.
 - [ ] No leftover vault syntax (for example Obsidian `![[...]]` embeds) or private paths.
-- [ ] The banner appears only in front-matter `image:`, is text-free and 3.6:1, and is not repeated in the body.
+- [ ] The banner appears only in front-matter `image:`, is text-free and 3.6:1, is immediately self-explanatory with tight, balanced margins (no excessive empty border), does not repeat the title, and is not repeated in the body.
 - [ ] Captions and disclosures use the site's explicit caption style (for example `{:.note}`).
 - [ ] Table captions sit below their tables.
 - [ ] Copyable prompts and commands are in fenced code blocks.
 - [ ] `permalink` matches the title slug.
-- [ ] Tags come from the site's small, fixed controlled tag list (at most 3 tags per post); no orphan tags outside that list and no extra categories were added.
+- [ ] The post `date` matches the actual publish date.
+- [ ] The title states the post's actual point and is not built from a small incidental remark.
+- [ ] Tags come from the owner's small, fixed controlled tag list, defined in the private playbooks (for example a handful of topic pillars); at most 3 tags per post; no orphan tags outside that list; any new tag needs the owner's explicit approval. No extra categories were added.
 - [ ] Front-matter YAML parses cleanly. Bot #4 checks this before dispatch.
 - [ ] Body length is within the agreed budget (typically 1,200–1,600 words for project write-ups).
 
@@ -72,8 +75,11 @@ Run these before the draft is packaged for review. Any failure blocks the handof
 - [ ] Images contain no private information (check screenshots and diagram labels).
 - [ ] The copy sent to the External Reviewer is the redacted copy.
 
-## 6. Structure
+## 6. Structure and voice
 
+- [ ] The opening paragraph does not spoil later sections.
+- [ ] Opinions, hypotheses, and tradeoffs are written in a subjective first-person voice ("I think", "in my experience", "to me").
+- [ ] When the post introduces a system structure or controls such as gates, it briefly explains in the first person why the owner designed it that way.
 - [ ] The core judgment opens the post and is echoed at the end.
 - [ ] The post delivers the promise made to the target reader.
 - [ ] If the core judgment or central example is weak, the post goes back to the Editor-in-Chief to revisit structure.

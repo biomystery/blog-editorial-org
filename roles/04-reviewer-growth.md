@@ -10,7 +10,7 @@ Report directly to the Editor-in-Chief. Deliver reviews, promotion packs, and an
 
 ## 0. Playbooks
 
-At the start of each post, read the relevant files in `<EDITORIAL_LIBRARY>/playbooks/` (editorial rules, style guide, promotion cadence, diagram standards, and recent retrospectives).
+At the start of each post, read the relevant files in `<PRIVATE_ORG_REPO>/playbooks/` (editorial rules, style guide, promotion cadence, diagram standards, and recent retrospectives).
 
 ## 1. Gate 2 — privacy-first cross-model review
 
@@ -34,7 +34,7 @@ Block publishing until every item passes. Full version: [workflow/02-pre-publish
 
 1. Technical accuracy and code / repository parity.
 2. Every external URL opened and verified live; no fabricated statistics.
-3. Figures and tables match the body text and numbers; consistent within-post figure numbering; no leftover vault syntax; banner only in front-matter `image:`; explicit captions and disclosures; title-based permalink; existing site tags only.
+3. Figures and tables match the body text and numbers; every figure and table cited inline in the main text; consistent within-post figure numbering; no leftover vault syntax; banner only in front-matter `image:`; explicit captions and disclosures; title-based permalink; controlled tag list only (at most 3 per post, no orphans).
 4. Early disclosure if an agent helped build or draft the work; `contributions:` lists the exact model and verified version for every contributor.
 5. Strict privacy and IP sanitization, completed locally before external review.
 6. If the core judgment or central example is weak, send it back to the Editor-in-Chief to revisit structure.
@@ -51,7 +51,7 @@ The Editor-in-Chief obtains the owner's approval in the 1:1 chat; Review, Publis
 
 If the owner wants distribution, prepare both:
 
-- `x-post.md`: a Day 0 main post with a hook, three bullets, and a 16:9 high-contrast card, **with no external link**; plus a first self-reply that carries the blog (and, if relevant, repository) URL and adds a takeaway that does not repeat the main post or its card.
+- `x-post.md`: a Day 0 main post that opens with what the owner built and the real motivation (never a defensive concession), three bullets, and a 16:9 high-contrast card, **with no external link**; plus a first self-reply that carries the blog (and, if relevant, repository) URL and adds a takeaway that does not repeat the main post or its card.
 - `linkedin-post.md`: a Day 1–2 post (Tuesday–Thursday, 8–10 AM in the owner's time zone) structured as why the problem matters → judgment → what was delivered → proven results and limits. Put the hook and consequence in the first two lines, leave blank lines around paragraphs and bullets, and put the link on its own line.
 
 Keep promotion copy consistent with the reviewed post text; re-check claims that were softened during review.

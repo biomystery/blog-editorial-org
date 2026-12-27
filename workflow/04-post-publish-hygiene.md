@@ -12,7 +12,7 @@ After the post is published and the live page is verified:
 3. The Editor-in-Chief writes one consolidated proposal. **"No change" is a valid outcome.**
 4. The Editor-in-Chief brings that proposal to the owner in the 1:1 chat.
 5. Only approved updates are written to `playbooks/` or to the skills / toolbox.
-6. If the approved change meets the [version-bump criteria](../CHANGELOG.md), bump the organization version (`v1.0` → `v1.1`, or a major bump such as `v2.0`) and record it in the changelog.
+6. If the approved change meets the [version-bump criteria](../CHANGELOG.md), bump the organization version with a three-part `vX.Y.Z` tag and record it in the changelog.
 
 Bots do not update the external library on their own.
 
@@ -26,7 +26,7 @@ Bots do not update the external library on their own.
 2. **Archive the private draft folder.** After publishing succeeded, Review, Publish & Growth moves `<EDITORIAL_LIBRARY>/drafts/<slug>/` to `<EDITORIAL_LIBRARY>/archive/<slug>/`.
 3. **Prune one-off intermediate files.** Remove temporary renders, QC crops, and superseded intermediate drafts. Keep:
    - `publish-ready.md` / `draft.md`
-   - `gate.md`
+   - `notes/gate.md`
    - `outline.md`
    - `evidence-pack.md`
    - `x-post.md` and `linkedin-post.md`
@@ -40,7 +40,7 @@ Bots do not update the external library on their own.
 | File in `archive/<slug>/` | Created by | When |
 |---|---|---|
 | `publish-ready.md` | Review, Publish & Growth (from the approved draft) | At publishing |
-| `gate.md` | Editor-in-Chief | At the pre-draft gate; kept when the folder is archived |
+| `notes/gate.md` | Editor-in-Chief | At the pre-draft gate; kept when the folder is archived |
 | `outline.md` | Editor-in-Chief | Drafted before Gate 1 and revised until the owner explicitly finalizes it; kept when archived |
 | `evidence-pack.md` | Evidence & Radar | Before the pre-draft gate; kept when archived |
 | `x-post.md`, `linkedin-post.md` | Review, Publish & Growth | Prepared before launch; final posted versions kept after promotion |
@@ -54,7 +54,7 @@ Bots do not update the external library on their own.
 
 - [ ] Before replacing existing figures, show the owner a comparison of current and proposed figures.
 - [ ] New figures continue the post's existing numbering.
-- [ ] Append a new entry to front-matter `revisions:` with date, version, and a short description.
+- [ ] For a substantive update (content, thesis, figures/banner, or factual corrections), append a new entry to front-matter `revisions:` with date, version, and a short description. Skip minor cosmetic polish (typos, icons, link styling, punctuation).
 - [ ] Update `contributions:` if a different model or version contributed to the update.
 - [ ] Re-run the relevant parts of the [pre-publish checklist](02-pre-publish-checklist.md), including the privacy scan.
 - [ ] Remove unreferenced legacy image files from `assets/posts/<slug>/`.

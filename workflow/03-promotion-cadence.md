@@ -2,14 +2,14 @@
 
 **Not a gate.** These notes are optional distribution guidance. Gate 3 is the post-publish evolution gate: team retrospective plus human approval before playbook or skill changes. See [gates-and-approvals.md](gates-and-approvals.md).
 
-**Owner:** Review, Publish & Growth prepares; the Editor-in-Chief presents; the human owner approves every post. Before preparing promotion copy, read the promotion cadence and recent retrospectives in `<EDITORIAL_LIBRARY>/playbooks/`.
+**Owner:** Review, Publish & Growth prepares; the Editor-in-Chief presents; the human owner approves every post. Before preparing promotion copy, read the promotion cadence and recent retrospectives in `<PRIVATE_ORG_REPO>/playbooks/`.
 
 ## Platform roles
 
 | Platform | Audience | Format |
 |---|---|---|
-| **X** (`<X_HANDLE>`) | Builders and the open-source community | One pain-point hook + three short bullets + a 16:9 high-contrast card. Blog and repository links go in the **first self-reply**, not the main post. |
-| **LinkedIn** | Technical leads, potential clients, peers | A complete short post: why the problem matters → judgment → what was delivered → proven results and limits. |
+| **X** (`<X_HANDLE>`) | Builders and the open-source community | All technical and agent write-ups, from a builder angle. Open with what the owner built and the real motivation, never with a defensive concession that a competing approach is better. Then short bullets + a 16:9 high-contrast card. Blog and repository links go in the **first self-reply**, not the main post. |
+| **LinkedIn** | Technical leads, hiring managers, potential clients, peers | Curated high-signal posts only (for example domain + AI, data infrastructure, or flagship agent governance / architecture posts), using a natural governance or production-engineering bridge rather than a forced tie-in. A complete short post: why the problem matters → judgment → what was delivered → proven results and limits. |
 
 ## Suggested frequency
 
@@ -45,3 +45,7 @@ flowchart LR
 Every X and LinkedIn post, reply, and scheduled post requires the owner's explicit approval. Prepare drafts; never publish them on the owner's behalf without that approval.
 
 Templates: [x-post.template.md](../templates/x-post.template.md), [linkedin-post.template.md](../templates/linkedin-post.template.md).
+
+## Promo card content
+
+Shareable promo diagrams express shared memory, versioning, and evolution as general concepts with generic `vX.Y.Z` labels. Do not put the owner's personal version numbers on the image. For the editorial-org card, make the four-bot team and the closed evolution loop obvious, and include the keyword **Evolvable**.

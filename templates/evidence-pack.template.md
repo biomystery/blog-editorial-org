@@ -1,5 +1,17 @@
 # <Post title> — evidence pack
 
+## Canonical Facts (anchor table, 5–8 rows)
+
+Single reference for every number, version, date, and fact in the body, figures, tables, and promotion copy.
+
+| # | Fact | Canonical value | Source | Verified? |
+|---|---|---|---|---|
+| 1 | <fact> | <value> | <source> | yes / no |
+| 2 | <fact> | <value> | <source> | yes / no |
+| 3 | <fact> | <value> | <source> | yes / no |
+| 4 | <fact> | <value> | <source> | yes / no |
+| 5 | <fact> | <value> | <source> | yes / no |
+
 - Slug: `<slug>`
 - Prepared by: Evidence & Radar
 - Date: YYYY-MM-DD

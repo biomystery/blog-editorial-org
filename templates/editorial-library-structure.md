@@ -2,47 +2,42 @@
 
 The **External Persistence Layer** is a shared editorial library that holds the team's durable memory outside any bot's chat context and outside any single model vendor. The four bots are the skeleton. The rules in `playbooks/` are decoupled from those bots, so each author can tailor them to their own writing habits, the way a fitted set of clothes belongs to one person. It can live in an Obsidian / Markdown vault, a Google Drive folder, or a private Git repository. The folder conventions below are the same on all three.
 
-Placeholder: `<EDITORIAL_LIBRARY>` is the root of the library. It is always **private**.
+Placeholders: `<PRIVATE_ORG_REPO>` is the Private Org Git Repo (Layers 1–2) and `<PRIVATE_VAULT>` is the Private Vault (Layer 3). Both are always **private**. The older placeholder `<EDITORIAL_LIBRARY>` referred to the library as a whole.
 
 ## Folder layout
 
+The Layer 1 and Layer 2 files live in the **Private Org Git Repo** (`<PRIVATE_ORG_REPO>`):
+
 ```text
-<EDITORIAL_LIBRARY>/
-├── VERSION                         Organization version, for example v1.0 or v2.0
-├── CHANGELOG.md                    Approved organization version history
+<PRIVATE_ORG_REPO>/
+├── CHANGELOG.md                    Approved organization version history (vX.Y.Z)
+├── roles/                          Layer 1 role prompts
+├── workflow/                       Layer 1 gates, checklists, pipeline
 ├── playbooks/
 │   ├── editorial-rules.md          Gates, review rules, formatting rules, privacy boundary
-│   ├── style-guide.md              Voice, length targets, tables, captions, code blocks
+│   ├── style-guide.md              Voice, length targets, tables, captions, inline figure/table citations
 │   ├── promotion-cadence.md        Optional distribution notes, not a gate
-│   ├── diagram-standards.md        Site palette, 2x rendering, visual QC, figure numbering
+│   ├── diagram-standards.md        Site palette, 2x rendering, visual QC, figure numbering, banners
 │   └── retrospectives/
 │       └── YYYY-MM-DD-<topic>.md   What failed, what was fixed, which rule changed
-├── skills/
-│   └── blog-vector-diagrams/       Reusable toolbox: site-matched SVG, 2x render, visual QC
+└── skills/
+    └── blog-vector-diagrams/       Reusable toolbox: site-matched SVG, 2x render, visual QC
+```
+
+The Layer 3 per-post files live in the **Private Vault** (`<PRIVATE_VAULT>`). Each post folder uses the three-subfolder layout, with only `outline.md` and `publish-ready.md` at the folder root:
+
+```text
+<PRIVATE_VAULT>/
 ├── drafts/
 │   ├── idea-inbox.md               Candidate topics with angle and evidence links
 │   └── <slug>/
-│       ├── gate.md                 Locked core judgment, reader + promise, and outline sign-off
-│       ├── outline.md              Section-by-section outline; iterated until the owner finalizes it at Gate 1
-│       ├── evidence-pack.md        Verified sources and first-hand measurements
-│       ├── draft.md                Current working draft
-│       ├── review-<model>.md       Independent review files (one per reviewer model)
-│       ├── x-post.md               X main post + first self-reply (draft)
-│       ├── linkedin-post.md        LinkedIn post (draft)
-│       └── assets/                 Figure sources (SVG, scripts), working images
+│       ├── outline.md              Gate 1 outline; iterated section by section until finalized
+│       ├── publish-ready.md        Gate 2 final copy
+│       ├── assets/                 Banner, figures, SVG sources, working images
+│       ├── notes/                  gate.md, evidence-pack.md, draft.md, review-<model>.md, specs, post-mortem
+│       └── promo/                  x-post.md, linkedin-post.md, x-promo-card.png
 └── archive/
-    └── <slug>/
-        ├── publish-ready.md        Final published copy
-        ├── x-post.md               Social copy as posted
-        ├── linkedin-post.md
-        ├── evidence-pack.md
-        ├── outline.md              Finalized outline signed off at the pre-draft gate
-        ├── gate.md                 Gate record, including the outline sign-off
-        ├── attribution-ledger.md   Exact model + version per step (mirrors contributions:)
-        ├── revisions.md            Post-publish changes (mirrors revisions:)
-        ├── day7-analytics.md       Pageviews, referrers, second-wave decision
-        ├── post-mortem.md          Lessons learned
-        └── assets/                 Live images and editable sources
+    └── <slug>/                     Same layout after publishing, plus attribution and analytics notes
 ```
 
 ## Two compounding layers
@@ -52,7 +47,7 @@ Retrospectives deposit durable material in two places:
 1. **Externalized memory and decoupled `playbooks/`.** Rules, decisions, and lessons stay in files the author owns, tailored to that author's habits.
 2. **Reusable skills / toolbox.** Repeated procedures, such as the vector-diagram skill, are packaged so the next post can run them again.
 
-Organization versions (`v1.0`, `v2.0`) record approved evolution of these layers. See the blueprint [CHANGELOG.md](../CHANGELOG.md).
+Organization versions (`vX.Y.Z`) record approved evolution of these layers. See the blueprint [CHANGELOG.md](../CHANGELOG.md).
 
 ## The buckets
 

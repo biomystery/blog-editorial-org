@@ -6,7 +6,7 @@ Planned: Day 0 (launch day)
 
 ## Main post (no external link)
 
-<One-line pain-point hook.>
+<One-line builder-angle opening: what you built and your real motivation. Never open with a defensive concession that a competing approach is better.>
 
 - <Key point 1>
 - <Key point 2>
@@ -27,6 +27,7 @@ Full write-up: <blog post URL>
 
 ## Checks
 
+- [ ] Main post opens with what was built and the real motivation
 - [ ] Main post contains no external link
 - [ ] Self-reply leads with the blog and adds new information
 - [ ] Claims match the reviewed, published post

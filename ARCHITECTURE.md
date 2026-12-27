@@ -121,7 +121,7 @@ flowchart TD
 Each published post carries front matter that records who did what:
 
 - `contributions:` lists each step (idea / data, draft, review, figures, banner) with the **exact model name and version**. Figures and banner are attributed separately. If a version is unknown, ask the owner; never guess.
-- `revisions:` is an optional list rendered by the post layout as a collapsible revision history. Append a new entry whenever a published post is updated, and show "Updated YYYY-MM-DD" in the header if the layout supports it.
+- `revisions:` is an optional list rendered by the post layout as a collapsible revision history. Append a new entry only for a substantive update (content, thesis, figures/banner, or factual corrections), not for minor cosmetic polish, and show "Updated YYYY-MM-DD" in the header if the layout supports it.
 
 See [templates/post-frontmatter.template.yaml](templates/post-frontmatter.template.yaml).
 

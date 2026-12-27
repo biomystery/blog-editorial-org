@@ -17,7 +17,7 @@ This blueprint is platform-agnostic. It requires no SSH and no local coding CLI.
    - the target reader and the promise to that reader;
    - a section-by-section `outline.md`, backed by a verified evidence pack.
 3. Optional: a stateless External Reviewer may review the outline under the same isolation rules as Gate 2. This does not replace the owner's sign-off.
-4. Iterate until the owner explicitly signs off the finalized outline. Record the sign-off in `gate.md`.
+4. Iterate until the owner explicitly signs off the finalized outline. Record the sign-off in `notes/gate.md`. Review the outline section by section, and do not draft or revise a draft while the outline is still being settled.
 5. Only then does the Editor-in-Chief dispatch Draft & Visuals.
 
 Details: [01-pre-draft-gate.md](01-pre-draft-gate.md).
@@ -48,7 +48,7 @@ Details: [02-pre-publish-checklist.md](02-pre-publish-checklist.md).
 2. The Editor-in-Chief consolidates the discussion into **one proposal**: additions or pruning for `playbooks/`, and/or a new or revised reusable skill. **"No change" is a valid outcome.**
 3. The proposal goes to the owner in the 1:1 chat.
 4. Only approved updates are written into the external library.
-5. An approved change that meets the version criteria bumps the organization version (`v1.0` → `v1.1`, or a major bump such as `v2.0`). See [../CHANGELOG.md](../CHANGELOG.md).
+5. An approved change that meets the version criteria bumps the organization version with a three-part `vX.Y.Z` tag. See [../CHANGELOG.md](../CHANGELOG.md).
 
 Bots must not rewrite `playbooks/` or skills on their own.
 

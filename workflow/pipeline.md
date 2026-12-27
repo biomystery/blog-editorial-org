@@ -6,7 +6,7 @@ Seven stages, with three human gates. Files in `<EDITORIAL_LIBRARY>` are the han
 |---|---|---|---|
 | 1 | Collect | Source notes, logs, and candidate material in `drafts/<slug>/` | |
 | 2 | Distill | Core judgment candidates; first-hand evidence separated from external claims | |
-| 3 | Structure | `evidence-pack.md` and draft `outline.md` | **Gate 1** before drafting |
+| 3 | Structure | `notes/evidence-pack.md` and draft `outline.md` | **Gate 1** before drafting |
 | 4 | Draft & Illustrate | `draft.md`, figures, banner | Starts only after Gate 1 sign-off |
 | 5 | Independent Review | Local privacy scan, packaged review set, stateless external review, fixes | **Gate 2** before publish |
 | 6 | Publish | Published post and assets in `<PUBLIC_BLOG_REPO>`; draft folder moved to `archive/<slug>/` | |

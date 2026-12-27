@@ -4,6 +4,21 @@ Organization versions describe the editorial blueprint itself: gates, roles, pla
 
 New releases use three-part `vX.Y.Z` tags. The earlier entries below were first recorded with two-part labels; `v1.0` corresponds to `v1.0.0`, and `v2.0` corresponds to `v2.0.0`.
 
+## v2.2.0 — 2026-12-27
+
+Minor release: Layer 2 writing, visual, metadata, and promotion rules consolidated, and layout drift fixed. Approved by the owner.
+
+- Pointed Layer 2 references to the private org repo's `playbooks/`; the public blueprint stays a sanitized export.
+- Added the inline citation rule: every figure and table is referenced in the main text with a concise academic-paper-style citation (`(Figure 1)`, `in Table 1`, `as shown in Figure 2`) inside an existing sentence, with no filler introductory sentences.
+- Added voice and framing rules: first-person subjective voice for opinions, hypotheses, and tradeoffs; first-person design rationale when introducing structures or gates; no titles built from incidental remarks.
+- Added metadata checks: post date matches the actual publish date; the opening paragraph does not spoil later sections; banner is self-explanatory with tight, balanced margins.
+- Limited `revisions:` entries to substantive updates.
+- Added promotion rules: X builder-angle opening with what was built and the real motivation; generic `vX.Y.Z` labels on shareable promo diagrams; curated LinkedIn posts with a natural governance / production-engineering bridge.
+- Clarified Gate 1: research-article outline reviewed section by section; no drafting or revising while the outline is unsettled.
+- Fixed layout drift: three-subfolder per-post layout (`assets/`, `notes/`, `promo/`) with only `outline.md` and `publish-ready.md` at the root; gate record in `notes/gate.md`; Canonical Facts anchor table added to the evidence-pack template.
+- Unified version labels on the three-part `vX.Y.Z` scheme and updated the README version to `v2.2.0`.
+- Replaced `docs/promo-card.svg` with the SVG source of the approved v3 promo card (renders pixel-identical to `docs/promo-card.png`).
+
 ## v2.1.0 — 2026-12-26
 
 Minor release: Layer 2 checklist update and figure caption alignment, approved after the post-publish Gate 3 retrospective.

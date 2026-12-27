@@ -10,7 +10,7 @@ A small multi-agent **blog editorial organization**: four bots, one human owner,
 
 This repository packages the roles, reporting lines, workflow checklists, templates, and diagram skill used to run a personal technical blog (a static site such as GitHub Pages). Optional X and LinkedIn distribution notes are included, but distribution is not a gate. Everything here is a sanitized template: private paths, hostnames, account names, and identifiers are replaced with placeholders such as `<EDITORIAL_LIBRARY>`, `<PUBLIC_BLOG_REPO>`, `<ANALYTICS_URL>`, and `<X_HANDLE>`.
 
-Current blueprint version: **v2.0** (2026-12-25). The **v1.0** baseline (2026-12-24) is recorded in [CHANGELOG.md](CHANGELOG.md).
+Current blueprint version: **v2.2.0** (2026-12-27). The **v1.0** baseline (2026-12-24) is recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## The core idea
 
@@ -122,7 +122,7 @@ See [workflow/02-pre-publish-checklist.md](workflow/02-pre-publish-checklist.md)
 
 After the post is published, the Editor-in-Chief leads a short retrospective with the four bots in the group chat. The Editor-in-Chief then brings **one consolidated proposal** to the 1:1 chat: rule additions or pruning for `playbooks/`, or a new reusable skill. **"No change" is a valid outcome.**
 
-Only owner-approved updates enter the external library. An approved structural or behavioral change bumps the organization version (`v1.0` → `v1.1` or `v2.0`). See [workflow/04-post-publish-hygiene.md](workflow/04-post-publish-hygiene.md) and [CHANGELOG.md](CHANGELOG.md).
+Only owner-approved updates enter the external library. An approved structural or behavioral change bumps the organization version with a three-part `vX.Y.Z` tag. See [workflow/04-post-publish-hygiene.md](workflow/04-post-publish-hygiene.md) and [CHANGELOG.md](CHANGELOG.md).
 
 Approvals happen in the 1:1 chat, not the group chat.
 
@@ -193,6 +193,8 @@ Distribution is optional and is **not** Gate 3. If the owner wants X or LinkedIn
 | Placeholder | Meaning |
 |---|---|
 | `<EDITORIAL_LIBRARY>` | Root of the private external editorial library (Obsidian / Markdown vault, Google Drive, or private Git repo) |
+| `<PRIVATE_ORG_REPO>` | The Private Org Git Repo: source of truth for Layer 1 (`roles/`, `workflow/`) and Layer 2 (`playbooks/`, `skills/`) |
+| `<PRIVATE_VAULT>` | The Private Vault: source of truth for Layer 3 per-post files (`drafts/<slug>/` and the published archive) |
 | `<PUBLIC_BLOG_REPO>` | Public static-site repository that holds only published posts and assets |
 | `<ANALYTICS_URL>` | Optional analytics dashboard for the blog |
 | `<X_HANDLE>` | The owner's X account handle, used only in optional distribution notes |
@@ -206,7 +208,7 @@ Distribution is optional and is **not** Gate 3. If the owner wants X or LinkedIn
 .
 ├── README.md
 ├── ARCHITECTURE.md
-├── CHANGELOG.md                      Organization versions v1.0 and v2.0
+├── CHANGELOG.md                      Organization versions (vX.Y.Z)
 ├── roles/
 │   ├── 01-editor-in-chief.md
 │   ├── 02-evidence-radar.md

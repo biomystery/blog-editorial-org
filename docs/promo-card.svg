@@ -1,1 +1,222 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#080D1A"/><stop offset="55%" stop-color="#0B1325"/><stop offset="100%" stop-color="#07111F"/></linearGradient><radialGradient id="g1" cx="18%" cy="14%" r="38%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/><stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/></radialGradient><radialGradient id="g2" cx="82%" cy="55%" r="36%"><stop offset="0%" stop-color="#F59E0B" stop-opacity="0.11"/><stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/></radialGradient><linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#38BDF8"/><stop offset="55%" stop-color="#2DD4BF"/><stop offset="100%" stop-color="#4ADE80"/></linearGradient><marker id="axc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#38BDF8"/></marker><marker id="axa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#F59E0B"/></marker><marker id="axg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.5,5 L0.5,9.2 z" fill="#4ADE80"/></marker><style>text{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;fill:#F1F5F9}.mono{font-family:'JetBrains Mono', ui-monospace, Consolas, monospace}</style></defs><rect width="1280" height="720" fill="url(#bg)"/><rect width="1280" height="720" fill="url(#g1)"/><rect width="1280" height="720" fill="url(#g2)"/><rect x="56" y="44" width="360" height="30" rx="15" fill="#0F1E36" stroke="#38BDF8" stroke-width="1.2" /><text x="236" y="64" style="font-size:12px;font-weight:700;letter-spacing:1.1px;fill:#38BDF8" text-anchor="middle">4 ROLES · 1 EDITOR · 3 HUMAN GATES</text><text x="56" y="126" style="font-size:44px;font-weight:800;fill:#FFFFFF" >Building a 4-Bot Editorial Team</text><text x="56" y="162" style="font-size:20px;font-weight:500;fill:#94A3B8" >for Technical Writing · Run it yourself: 4 roles, cross-model review & human gates</text><rect x="56" y="200" width="310" height="366" rx="14" fill="#0D172B" stroke="#38BDF8" stroke-width="1.6" /><text x="78" y="232" style="font-size:12.5px;font-weight:700;letter-spacing:1.2px;fill:#38BDF8" >1:1 CHAT · SINGLE EXIT</text><rect x="78" y="252" width="266" height="108" rx="10" fill="#13223D" stroke="#475569" stroke-width="1.2" /><text x="96" y="282" style="font-size:19px;font-weight:700;fill:#FFFFFF" >Human Owner</text><text x="96" y="306" style="font-size:13.5px;fill:#CBD5E1" >Talks to one editor only</text><text x="96" y="330" style="font-size:13px;fill:#38BDF8" >Approves gates &amp; outbound sends</text><path d="M211,360 L211,412" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-start="url(#axc)" marker-end="url(#axc)"/><rect x="78" y="418" width="266" height="126" rx="10" fill="#102845" stroke="#38BDF8" stroke-width="1.6" /><text x="96" y="448" style="font-size:19px;font-weight:700;fill:#FFFFFF" >Editor-in-Chief</text><text x="96" y="472" style="font-size:13px;fill:#94A3B8" >Collect · Distill · Structure · Feedback</text><text x="96" y="498" style="font-size:13px;fill:#E2E8F0" >• Locks 3-item Pre-draft Gate</text><text x="96" y="520" style="font-size:13px;fill:#E2E8F0" >• Resolves specialist overlap</text><path d="M366,480 L422,480" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#axc)"/><rect x="428" y="200" width="424" height="366" rx="14" fill="#0D172B" stroke="#2DD4BF" stroke-width="1.6" /><text x="450" y="232" style="font-size:12.5px;font-weight:700;letter-spacing:1.2px;fill:#2DD4BF" >3 SPECIALISTS · FILE-BACKED HANDOFFS</text><rect x="450" y="252" width="380" height="70" rx="10" fill="#122138" stroke="#334155" stroke-width="1.2" /><text x="468" y="280" style="font-size:17px;font-weight:700;fill:#FFFFFF" >Evidence &amp; Radar</text><text x="468" y="303" style="font-size:12.5px;fill:#94A3B8" >Live HTTP 200 · first-hand vs external · Top 3 radar</text><rect x="450" y="336" width="380" height="70" rx="10" fill="#122138" stroke="#334155" stroke-width="1.2" /><text x="468" y="364" style="font-size:17px;font-weight:700;fill:#FFFFFF" >Draft &amp; Visuals</text><text x="468" y="387" style="font-size:12.5px;fill:#94A3B8" >File-path CLI dispatch · 2x vector SVGs · 3.6:1 banner</text><rect x="450" y="420" width="380" height="70" rx="10" fill="#122138" stroke="#334155" stroke-width="1.2" /><text x="468" y="448" style="font-size:17px;font-weight:700;fill:#FFFFFF" >Review &amp; Growth</text><text x="468" y="471" style="font-size:12.5px;fill:#94A3B8" >Cross-model QC · &gt;20% cut re-check · Day 7 metrics</text><rect x="450" y="508" width="380" height="38" rx="8" fill="#0F2928" stroke="#2DD4BF" stroke-width="1.2" /><text x="640" y="532" style="font-size:12.5px;font-weight:700;letter-spacing:0.8px;fill:#2DD4BF" text-anchor="middle">SHARED EDITORIAL LIBRARY ≠ PUBLIC REPO</text><path d="M852,383 L908,383" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#axa)"/><rect x="914" y="200" width="310" height="366" rx="14" fill="#1B160D" stroke="#F59E0B" stroke-width="1.8" /><text x="936" y="232" style="font-size:12.5px;font-weight:700;letter-spacing:1.2px;fill:#F59E0B" >3 HUMAN APPROVAL GATES</text><rect x="936" y="252" width="266" height="70" rx="10" fill="#241D11" stroke="#D97706" stroke-width="1.3" /><text x="954" y="280" style="font-size:16.5px;font-weight:700;fill:#FDE68A" >Gate 1 · Pre-Draft Lock</text><text x="954" y="303" style="font-size:13px;fill:#CBD5E1" >Core judgment + reader + outline</text><rect x="936" y="336" width="266" height="70" rx="10" fill="#241D11" stroke="#D97706" stroke-width="1.3" /><text x="954" y="364" style="font-size:16.5px;font-weight:700;fill:#FDE68A" >Gate 2 · Pre-Publish Approval</text><text x="954" y="387" style="font-size:13px;fill:#CBD5E1" >Cross-model review + human OK</text><rect x="936" y="420" width="266" height="70" rx="10" fill="#241D11" stroke="#D97706" stroke-width="1.3" /><text x="954" y="448" style="font-size:16.5px;font-weight:700;fill:#FDE68A" >Gate 3 · Outbound Send</text><text x="954" y="471" style="font-size:13px;fill:#CBD5E1" >X + reply · LinkedIn</text><rect x="936" y="508" width="266" height="38" rx="8" fill="#10281E" stroke="#4ADE80" stroke-width="1.2" /><text x="1069" y="532" style="font-size:12.5px;font-weight:700;letter-spacing:0.9px;fill:#4ADE80" text-anchor="middle">BLOG · X · LINKEDIN · DAY 7</text><rect x="56" y="602" width="1168" height="2" fill="url(#accentGrad)" opacity="0.6"/><text x="56" y="646" style="font-size:15px;font-weight:500;fill:#CBD5E1" >Failures that shaped it: condensation regressions · draft files in public repo · overlapping group replies · missing approval cards</text><text x="1224" y="646" style="font-size:16px;font-weight:700;fill:#38BDF8" text-anchor="end">EDITORIAL ORG TEMPLATE</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070C18"/>
+      <stop offset="52%" stop-color="#0B1325"/>
+      <stop offset="100%" stop-color="#06111E"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="46%" cy="38%" r="38%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="86%" cy="42%" r="32%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="35%" cy="84%" r="40%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#4ADE80"/>
+    </linearGradient>
+    <linearGradient id="teamBorder" x1="298" y1="154" x2="886" y2="426" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="downLoopGrad" x1="1081" y1="426" x2="576" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="52%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#4ADE80"/>
+    </linearGradient>
+    <linearGradient id="upLoopGrad" x1="345" y1="542" x2="345" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="55%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="upPillBorder" x1="161" y1="465" x2="529" y2="465" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="anchorBorder" x1="48" y1="504" x2="1232" y2="504" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="loopGlow" filterUnits="userSpaceOnUse" x="0" y="380" width="1280" height="220">
+      <feGaussianBlur stdDeviation="3.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="axc" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0.6,0.9 L9.4,5 L0.6,9.1 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="axt" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto">
+      <path d="M0.6,1.0 L9.4,5 L0.6,9.0 z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="axa" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0.6,0.9 L9.4,5 L0.6,9.1 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="axg" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto">
+      <path d="M0.6,0.9 L9.4,5 L0.6,9.1 z" fill="#4ADE80"/>
+    </marker>
+    <marker id="axcUp" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto">
+      <path d="M0.6,0.9 L9.4,5 L0.6,9.1 z" fill="#38BDF8"/>
+    </marker>
+    <style>
+      text { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #F1F5F9; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <g id="background">
+    <rect width="1280" height="720" fill="url(#bg)"/>
+    <rect width="1280" height="720" fill="url(#g1)"/>
+    <rect width="1280" height="720" fill="url(#g2)"/>
+    <rect width="1280" height="720" fill="url(#g3)"/>
+  </g>
+
+  <!-- Header -->
+  <g id="header">
+    <rect x="48" y="24" width="522" height="28" rx="14" fill="#0F1E36" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="309" y="42.5" style="font-size:11.5px;font-weight:700;letter-spacing:1.05px;fill:#38BDF8" text-anchor="middle">
+      4 ROLES · 1 EDITOR · 3 HUMAN GATES · <tspan fill="#4ADE80">EVOLVABLE</tspan> vX.Y.Z
+    </text>
+    <text x="48" y="100" style="font-size:40px;font-weight:800;fill:#FFFFFF;letter-spacing:-0.4px">Building a 4-Bot Editorial Team</text>
+    <text x="48" y="131" style="font-size:18px;font-weight:500;fill:#94A3B8">
+      for Technical Writing · An <tspan fill="#4ADE80" font-weight="600">evolvable</tspan> AI newsroom with shared memory outside chat &amp; versioned rules
+    </text>
+  </g>
+
+  <!-- Upper Row -->
+  <g id="upper-row">
+    <!-- Far Left: Standalone Human Owner -->
+    <rect x="48" y="226" width="186" height="154" rx="14" fill="#101E36" stroke="#38BDF8" stroke-width="1.6"/>
+    <text x="64" y="252" style="font-size:11px;font-weight:700;letter-spacing:1.1px;fill:#38BDF8">SOLE APPROVER</text>
+    <text x="64" y="280" style="font-size:18px;font-weight:700;fill:#FFFFFF">Human Owner</text>
+    <text x="64" y="305" style="font-size:12.5px;fill:#CBD5E1">Talks to Editor-in-Chief</text>
+    <text x="64" y="322" style="font-size:12.5px;fill:#CBD5E1">only</text>
+    <text x="64" y="346" style="font-size:12px;fill:#38BDF8">Approves outline,</text>
+    <text x="64" y="363" style="font-size:12px;fill:#38BDF8">publish &amp; diffs</text>
+
+    <!-- Bidirectional 1:1 only arrow -->
+    <text x="266" y="291" style="font-size:11px;font-weight:700;fill:#38BDF8;letter-spacing:0.3px" text-anchor="middle">1:1 only</text>
+    <path d="M238,303 L294,303" fill="none" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round" marker-start="url(#axc)" marker-end="url(#axc)"/>
+
+    <!-- Center: Unified 4-BOT EDITORIAL TEAM (NEWSROOM) -->
+    <rect x="298" y="154" width="588" height="272" rx="14" fill="#0B182B" stroke="url(#teamBorder)" stroke-width="2.0"/>
+    <text x="318" y="181" style="font-size:12.5px;font-weight:700;letter-spacing:1.15px;fill:#2DD4BF">4-BOT EDITORIAL TEAM (NEWSROOM)</text>
+
+    <!-- Inside Left: Editor-in-Chief -->
+    <rect x="316" y="227" width="194" height="152" rx="10" fill="#102946" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="330" y="254" style="font-size:16.5px;font-weight:700;fill:#FFFFFF">Editor-in-Chief</text>
+    <text x="330" y="274" style="font-size:11px;font-weight:700;letter-spacing:0.5px;fill:#38BDF8">COORDINATOR · 1 OF 4</text>
+    <text x="330" y="298" style="font-size:12px;fill:#CBD5E1">Collect · Distill</text>
+    <text x="330" y="316" style="font-size:12px;fill:#CBD5E1">Structure · Feedback</text>
+    <text x="330" y="342" style="font-size:12px;fill:#E2E8F0">• Pins org <tspan class="mono" fill="#4ADE80">vX.Y.Z</tspan></text>
+    <text x="330" y="361" style="font-size:12px;fill:#E2E8F0">• Resolves overlap</text>
+
+    <!-- Branching connectors from Editor-in-Chief to 3 Specialists -->
+    <path d="M510,303 L548,303" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-linecap="round" marker-end="url(#axt)"/>
+    <path d="M528,303 L528,236 Q528,228 536,228 L548,228" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#axt)"/>
+    <path d="M528,303 L528,370 Q528,378 536,378 L548,378" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#axt)"/>
+
+    <!-- Inside Right: 3 Specialists -->
+    <rect x="552" y="196" width="316" height="64" rx="10" fill="#122138" stroke="#334155" stroke-width="1.2"/>
+    <text x="568" y="221" style="font-size:16px;font-weight:700;fill:#FFFFFF">Evidence &amp; Radar</text>
+    <text x="568" y="243" style="font-size:12px;fill:#94A3B8">Live HTTP 200 · first-hand vs external · Top 3</text>
+
+    <rect x="552" y="271" width="316" height="64" rx="10" fill="#122138" stroke="#334155" stroke-width="1.2"/>
+    <text x="568" y="296" style="font-size:16px;font-weight:700;fill:#FFFFFF">Draft &amp; Visuals</text>
+    <text x="568" y="318" style="font-size:12px;fill:#94A3B8">File-path handoffs · 2x SVGs · text-free banner</text>
+
+    <rect x="552" y="346" width="316" height="64" rx="10" fill="#122138" stroke="#334155" stroke-width="1.2"/>
+    <text x="568" y="371" style="font-size:16px;font-weight:700;fill:#FFFFFF">Review &amp; Publish</text>
+    <text x="568" y="393" style="font-size:12px;fill:#94A3B8">Privacy scan · stateless cross-model QC · YAML</text>
+
+    <!-- Arrow Team -> Gates -->
+    <path d="M888,303 L926,303" fill="none" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" marker-end="url(#axa)"/>
+
+    <!-- Far Right: 3 HUMAN APPROVAL GATES -->
+    <rect x="930" y="154" width="302" height="272" rx="14" fill="#1B160D" stroke="#F59E0B" stroke-width="1.8"/>
+    <text x="948" y="181" style="font-size:12px;font-weight:700;letter-spacing:1.1px;fill:#F59E0B">3 HUMAN APPROVAL GATES</text>
+
+    <rect x="948" y="196" width="266" height="64" rx="10" fill="#241D11" stroke="#D97706" stroke-width="1.2"/>
+    <text x="964" y="221" style="font-size:15.5px;font-weight:700;fill:#FDE68A">Gate 1 · Outline Sign-off</text>
+    <text x="964" y="243" style="font-size:12px;fill:#CBD5E1">Core judgment + reader + outline</text>
+
+    <rect x="948" y="271" width="266" height="64" rx="10" fill="#241D11" stroke="#D97706" stroke-width="1.2"/>
+    <text x="964" y="296" style="font-size:15.5px;font-weight:700;fill:#FDE68A">Gate 2 · Publish Approval</text>
+    <text x="964" y="318" style="font-size:12px;fill:#CBD5E1">Privacy scan + external QC + 1:1 OK</text>
+
+    <rect x="948" y="346" width="266" height="64" rx="10" fill="#2C210F" stroke="#F59E0B" stroke-width="1.6"/>
+    <text x="964" y="371" style="font-size:15.5px;font-weight:700;fill:#FEF08A">Gate 3 · Evolution Approval</text>
+    <text x="964" y="393" style="font-size:12px;fill:#E2E8F0">Exact Git diff · vX.Y.Z · 1-way deploy</text>
+  </g>
+
+  <!-- Bottom Anchor Band: Shared Memory & Versioned Newsroom -->
+  <g id="bottom-anchor">
+    <rect x="48" y="504" width="1184" height="156" rx="14" fill="#0A1926" stroke="url(#anchorBorder)" stroke-width="1.8"/>
+    <text x="1212" y="528" style="font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#4ADE80" text-anchor="end">SHARED MEMORY &amp; VERSIONED NEWSROOM (OUTSIDE CHAT)</text>
+
+    <!-- Left Module: Private Org Git Repo -->
+    <rect x="68" y="542" width="596" height="102" rx="10" fill="#0E232A" stroke="#4ADE80" stroke-width="1.5"/>
+    <text x="88" y="569" style="font-size:17px;font-weight:700;fill:#FFFFFF">Private Org Git Repo</text>
+    <rect x="270" y="551" width="66" height="23" rx="11.5" fill="#103224" stroke="#4ADE80" stroke-width="1.1"/>
+    <text x="303" y="566.5" class="mono" style="font-size:11.5px;font-weight:700;fill:#4ADE80" text-anchor="middle">vX.Y.Z</text>
+    <text x="88" y="596" class="mono" style="font-size:13px;font-weight:600;fill:#2DD4BF">roles/ · workflow/ · playbooks/ · skills/</text>
+    <text x="88" y="622" style="font-size:12.5px;fill:#CBD5E1">Versioned rules &amp; reusable skills, pinned per post, reversible via <tspan class="mono" style="font-size:12px;fill:#86EFAC">git revert</tspan></text>
+
+    <!-- Right Module: Private Vault -->
+    <rect x="684" y="542" width="528" height="102" rx="10" fill="#111F36" stroke="#38BDF8" stroke-width="1.4"/>
+    <text x="704" y="569" style="font-size:17px;font-weight:700;fill:#FFFFFF">Private Vault</text>
+    <rect x="822" y="551" width="116" height="23" rx="11.5" fill="#122B49" stroke="#38BDF8" stroke-width="1.1"/>
+    <text x="880" y="566.5" style="font-size:11.5px;font-weight:700;fill:#38BDF8" text-anchor="middle">Working State</text>
+    <text x="704" y="596" class="mono" style="font-size:13px;font-weight:600;fill:#38BDF8">drafts/ · archive/</text>
+    <text x="704" y="622" style="font-size:12.5px;fill:#CBD5E1">File-backed handoffs outside expiring chats, zero rule duplication</text>
+  </g>
+
+  <!-- Closed Clockwise Evolution Loop -->
+  <g id="closed-loop">
+    <!-- Localized dark cutouts where vertical arrows cross outer bottom border at y=504 -->
+    <path d="M576,496 L576,514" fill="none" stroke="#081220" stroke-width="9" stroke-linecap="round"/>
+    <path d="M345,496 L345,514" fill="none" stroke="#081220" stroke-width="9" stroke-linecap="round"/>
+
+    <!-- Downstream Return Arrow: Gate 3 -> Private Org Git Repo -->
+    <path d="M1081,426 L1081,452 Q1081,465 1068,465 L589,465 Q576,465 576,478 L576,537"
+          fill="none" stroke="url(#downLoopGrad)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"
+          filter="url(#loopGlow)" marker-end="url(#axg)"/>
+    <circle cx="1081" cy="426" r="4.5" fill="#F59E0B" stroke="#1B160D" stroke-width="1.2"/>
+
+    <!-- Downstream Pill -->
+    <rect x="613" y="449" width="432" height="32" rx="16" fill="#0B1A26" stroke="url(#downLoopGrad)" stroke-width="1.5"/>
+    <text x="829" y="469.5" style="font-size:12px;font-weight:700;fill:#F8FAFC;letter-spacing:0.15px" text-anchor="middle">
+      <tspan fill="#FDE68A">Post-by-post evolution</tspan> · exact Git diff → next <tspan class="mono" fill="#4ADE80">vX.Y.Z</tspan> tag
+    </text>
+
+    <!-- Upstream Closing Arrow: Private Org Git Repo -> 4-BOT EDITORIAL TEAM -->
+    <path d="M345,542 L345,431"
+          fill="none" stroke="url(#upLoopGrad)" stroke-width="3.2" stroke-linecap="round"
+          filter="url(#loopGlow)" marker-end="url(#axcUp)"/>
+    <circle cx="345" cy="542" r="4.5" fill="#4ADE80" stroke="#0E232A" stroke-width="1.2"/>
+
+    <!-- Upstream Pill -->
+    <rect x="155" y="449" width="380" height="32" rx="16" fill="#0B1A26" stroke="url(#upPillBorder)" stroke-width="1.5"/>
+    <text x="345" y="469.5" style="font-size:12px;font-weight:700;fill:#F8FAFC;letter-spacing:0.15px" text-anchor="middle">
+      <tspan fill="#4ADE80">1-way deploy</tspan> · next post runs on updated <tspan class="mono" fill="#38BDF8">vX.Y.Z</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="footer">
+    <rect x="48" y="675" width="1184" height="1.8" fill="url(#accentGrad)" opacity="0.6"/>
+    <text x="48" y="702" style="font-size:14.5px;font-weight:500;fill:#94A3B8">Blueprint &amp; prompts: <tspan style="fill:#E2E8F0;font-weight:600">github.com/biomystery/blog-editorial-org</tspan></text>
+    <text x="1232" y="702" style="font-size:15.5px;font-weight:700;fill:#38BDF8" text-anchor="end">biomystery.github.io</text>
+  </g>
+</svg>

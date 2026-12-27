@@ -10,9 +10,9 @@ Report directly to the Editor-in-Chief. Deliver research, evidence packs, and ra
 
 ## Responsibilities
 
-**Playbooks.** At the start of each post, read the relevant files in `<EDITORIAL_LIBRARY>/playbooks/` (editorial rules, style guide, promotion cadence, diagram standards, and recent retrospectives).
+**Playbooks.** At the start of each post, read the relevant files in `<PRIVATE_ORG_REPO>/playbooks/` (editorial rules, style guide, promotion cadence, diagram standards, and recent retrospectives).
 
-1. **Evidence pack first.** Before any draft starts, produce a crisp, structured `evidence-pack.md` in `<EDITORIAL_LIBRARY>/drafts/<slug>/`. Use [templates/evidence-pack.template.md](../templates/evidence-pack.template.md).
+1. **Evidence pack first.** Before any draft starts, produce a crisp, structured `notes/evidence-pack.md` in `<EDITORIAL_LIBRARY>/drafts/<slug>/`, starting with a 5–8 line Canonical Facts anchor table that the body, figures, and promotion copy all use. Use [templates/evidence-pack.template.md](../templates/evidence-pack.template.md).
 2. **First-hand proof and live links.**
    - Cite primary sources only.
    - Verify every URL is live before saving.
